@@ -561,6 +561,7 @@ In the figure 3, the integrators are gathered in two grouped:
         -  The two-stage, third-order singly diagonal implicit Runge-Kutta method  (`SLOTH` object `TimeScheme::SDIRK23`),
         -  The three-stage, third-order singly diagonal implicit Runge-Kutta method  (`SLOTH` object `TimeScheme::SDIRK33`),
         -  The variable-step, second-order backward differentiation formula (`SLOTH` object `TimeScheme::BDF2`), see [How to use the BDF2 time scheme?](#bdf2),
+        -  The $`\theta`$-scheme (Crank-Nicolson for $`\theta = 1/2`$), defined per integrator on top of `TimeScheme::EulerImplicit`, see [How to use the $`\theta`$-scheme?](#theta),
     - explicit methods (only the mass matrix is inverted):
         -  The forward Euler method  (`SLOTH` object `TimeScheme::EulerExplicit`),
         -  The Runge-Kutta 4 method (`SLOTH` object `TimeScheme::RungeKutta4`).
@@ -869,6 +870,111 @@ An extrapolated value may leave the physical range of the variable (e.g. $`\tild
 
 !!! warning "Time derivatives of auxiliary variables"
     Integrators computing the time derivative of an auxiliary variable (e.g. [`LatentHeat`](#integrators)) use a first-order approximation: a coupling involving such integrators is first order, even with `TimeScheme::BDF2`.
+
+#### __How to use the $`\theta`$-scheme (Crank-Nicolson)?__ {#theta}
+
+The $`\theta`$-scheme is defined **per integrator**: each term of the equation can be treated with its own weight $`\theta \in [0, 1]`$ ($`\theta = 1`$: implicit Euler, $`\theta = 1/2`$: Crank-Nicolson). It is used with the time scheme `TimeScheme::EulerImplicit` and costs one nonlinear solve per time step.
+
+Combined with the [average vector field](../../../Coefficients/index.md#average) of the free energy, the $`\theta`$-scheme with $`\theta = 1/2`$ gives an **unconditionally energy-stable, second-order** time scheme for the Allen-Cahn and Cahn-Hilliard equations. Its order of convergence is verified in the [time integration example 2](../../../../../Started/Examples/TimeIntegration/example2/index.md).
+
+!!! example "Crank-Nicolson for the Allen-Cahn integrator, implicit Euler for the source term"
+    ```c++
+    SPAS spatials{&spatial};
+    TransientOPE phasefield_ope(spatials, {"AllenCahn", "SourceTerm"},
+                                Parameters(Parameter("AllenCahn.theta", 0.5)),
+                                TimeScheme::EulerImplicit, "TimeDerivative");
+    ```
+    The source term keeps the default value $`\theta = 1`$.
+
+##### __Principle__ {#theta-principle}
+
+The unknown of the nonlinear solve is $`U^{n+1}`$, as with the implicit Euler method. The terms of an integrator treated by the $`\theta`$-scheme are evaluated with
+
+```math
+
+\begin{align}
+U^{n+\theta} = \theta\, U^{n+1} + (1-\theta)\, U^n
+\end{align}
+
+```
+
+while the coefficients keep their own [scheme](../../../Coefficients/index.md#scheme) (`Scheme::Implicit`: $`U^{n+1}`$, `Scheme::Explicit`: $`U^n`$, `Scheme::SemiImplicit`: both). For the Cahn-Hilliard equations in mixed form:
+
+```math
+
+\begin{align}
+\frac{\varphi^{n+1}-\varphi^n}{\Delta t} = \nabla\cdot\left(M\nabla\mu\right),
+\qquad
+\mu = \overline{f'}(\varphi^n, \varphi^{n+1}) - \lambda\,\Delta\varphi^{n+\theta}
+\end{align}
+
+```
+
+The $`\theta`$-scheme applies to the gradient term of the equation of $`\mu`$. The chemical potential is **not** interpolated: it is the unknown of the algebraic equation, at the half time step with Crank-Nicolson. 
+
+| Integrator | Terms treated by the $`\theta`$-scheme |
+| --- | --- |
+| `AllenCahn` | gradient term $`\lambda\,\Delta\varphi`$ |
+| `CahnHilliard` | gradient term of the equation of $`\mu`$ (classic and isotropic variational forms, $`n`$ concentrations) |
+| `Fick`, `Fourier` | diffusion term |
+| `Advection`, `SplitAdvection` | advected unknown, $`\nabla\cdot(\mathbf{v}\,U^{n+\theta})`$ |
+| `AdvectionBoundary`, `AdvectionBoundaryCH` | outflow term, inflow value at $`t^{n+\theta}`$ ($`\theta`$ of the volume advection integrator) |
+| `SourceTerm` | source term evaluated at the time $`t^{n+\theta}`$ |
+
+: Table 4 - integrators implementing the $`\theta`$-scheme
+
+The other integrators can only be used with $`\theta = 1`$: the execution stops with an error message otherwise.
+
+##### __Parameters__ {#theta-parameters}
+
+The parameters are given to the operator (`Parameters` of `TransientOPE`):
+
+| Object | Parameter Name | Type | Default Value | Description |
+|------|----------------|------|---------------|---------------|
+| `TransientOPE` | `"<integrator>.theta"` | `double` | `1.` | Weight $`\theta`$ of the integrator `<integrator>` (e.g. `"CahnHilliard.theta"`), in $`[0, 1]`$ |
+| `TransientOPE` | `"theta_implicit_first_step"` | `bool` | `true` | First time step with $`\theta = 1`$ for all the integrators |
+
+: Table 5 - parameters of the $`\theta`$-scheme
+
+- A parameter `"<integrator>.theta"` must refer to an integrator of the operator: a misspelt name stops the execution.
+- A value different from $`1`$ requires `TimeScheme::EulerImplicit`.
+- Write the values as `double` (`0.5`, `1.0`).
+
+##### __Energy stability and order__ {#theta-energy}
+
+Table 6 gives the order and the energy stability of the time scheme of the Allen-Cahn and Cahn-Hilliard equations, depending on the discretization of the free energy $`f`$ and on the weight $`\theta`$ of the gradient term.
+
+| Free energy | $`\theta`$ | Order | Energy stability |
+| --- | :---: | :---: | --- |
+| `Scheme::Implicit` | $`1`$ | 1 | conditional (non-convex free energy) |
+| [convex splitting](../../../Coefficients/index.md#productfonctioncoefficient) (implicit convex part, explicit concave part) | $`\geq 1/2`$ | 1 | unconditional |
+| [average vector field](../../../Coefficients/index.md#average) | $`1/2`$ | 2 | unconditional (equality) |
+| [average vector field](../../../Coefficients/index.md#average) | $`> 1/2`$ | 1 | unconditional |
+| `Scheme::Implicit` | $`1/2`$ | 2 | conditional: not recommended |
+
+: Table 6 - discretizations of the free energy combined with the $`\theta`$-scheme
+
+The second order also requires the coefficients depending on the unknowns (e.g. the mobility) at the midpoint, see [`AverageCoefficient`](../../../Coefficients/index.md#average).
+
+
+##### __First time step__ {#theta-first-step}
+
+The Crank-Nicolson scheme is A-stable but not L-stable: the stiff components of the solution are not damped. With an initial condition which is not smooth (noise of a spinodal decomposition, sharp interface, nuclei), they produce oscillations from one time step to the next and the order of convergence is lost. By default, the first time step is therefore an implicit Euler step (Rannacher's start-up procedure[@rannacher1984finite], analysed for the Crank-Nicolson scheme in [@giles2006convergence]): the order 2 is kept, with a larger error constant for large time steps. It can be disabled with `"theta_implicit_first_step"` set to `false`.
+
+##### __$`\theta`$-scheme or BDF2?__ {#theta-bdf2}
+
+Both schemes are second order with one nonlinear solve per time step:
+
+- `TimeScheme::BDF2` is L-stable: on stiff and smooth problems, it is often more accurate (see the Cahn-Hilliard and diffusion tests of the [time integration example 2](../../../../../Started/Examples/TimeIntegration/example2/index.md)). Its energy stability is not guaranteed.
+- The $`\theta`$-scheme with the average vector field guarantees the decrease of the energy for any time step, and the Crank-Nicolson scheme is not dissipative: it is well suited to the transport of interfaces (no numerical diffusion) and to large time steps.
+
+##### __Limitations__ {#theta-limitations}
+
+!!! warning "Limitations of the $`\theta`$-scheme"
+    - Only with `TimeScheme::EulerImplicit`.
+    - Variational free energies: isotropic gradient terms only (no $`\theta`$-scheme with an anisotropic gradient energy).
+    - Coefficients depending explicitly on the time are evaluated at the end of the time step, except the source terms (`SourceTerm`, at $`t^{n+\theta}`$), the inflow values (`AdvectionBoundary`) and the [`AverageCoefficient`](../../../Coefficients/index.md#average) objects (average in time over the time step). Other time-dependent data limit the order to 1.
+    - With Crank-Nicolson, the chemical potential of the Cahn-Hilliard equations is at the half time step: an equation which needs $`\mu^{n+1}`$ (partitioned coupling) sees it with a lag of half a time step.
 
 #### __How to set auxiliary variables after construction?__ {#set-auxvariables}
 

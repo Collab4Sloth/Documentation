@@ -119,6 +119,8 @@ nav:
           - Started/Examples/CahnHilliard/example5/index.md
         - Example 6:
           - Started/Examples/CahnHilliard/example6/index.md
+        - Example 7:
+          - Started/Examples/CahnHilliard/example7/index.md
       - Allen-Cahn:
         - Started/Examples/AllenCahn/index.md
         - Example 1:
@@ -153,6 +155,8 @@ nav:
         - Started/Examples/TimeIntegration/index.md
         - Example 1:
           - Started/Examples/TimeIntegration/example1/index.md
+        - Example 2:
+          - Started/Examples/TimeIntegration/example2/index.md
       - CALPHAD:
         - Started/Examples/Calphad/index.md
     - Code quality: Started/Quality/quality.md
