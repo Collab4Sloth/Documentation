@@ -418,6 +418,15 @@ Each term of a `SumCoefficient`, or each factor of a `ProductCoefficient`, can b
 
     Here, the gradient term is implicit and the double well is evaluated with the values at the beginning of the time step (see `tests/AllenCahn/2D/test1_variational`).
 
+!!! example "Convex splitting of a free energy"
+    With $`f = f_c + f_e`$, $`f_c`$ convex and $`f_e`$ concave, the convex part is implicit and the concave part explicit (Eyre's scheme[@eyre1998unconditionally]):
+    ```c++
+      Coefficient free_energy(Glossary::FreeEnergy, Scheme::SemiImplicit,
+                              SumCoefficient({{&convex_part, Scheme::Implicit},
+                                              {&concave_part, Scheme::Explicit}}));
+    ```
+    The energy is non-increasing whatever the time step, with a first-order error in time. For a second-order, energy-stable scheme, see the [average vector field](#average).
+
 **Rules for the schemes of terms and factors:**
 
 - The scheme of a term or of a factor is `Scheme::Implicit`, `Scheme::Explicit` or `Scheme::SemiImplicit`.
@@ -430,6 +439,66 @@ Each term of a `SumCoefficient`, or each factor of a `ProductCoefficient`, can b
     `SumCoefficient` together with the prefactor of `FunctionCoefficient` enable the definition of differences between coefficients. 
         
     In addition, the ratio of a coefficient can be also defined by considering the inverse of a `FunctionCoefficient` in a JSON file. 
+
+#### Defining an average over the time step {#average}
+
+An `AverageCoefficient` averages a `FunctionCoefficient` $`g`$ over the segment $`[U^n, U^{n+1}]`$ with a quadrature rule `QuadRule` on $`[0, 1]`$:
+
+```math
+
+\begin{align}
+\int_0^1 g\left(U^n + s\,(U^{n+1}-U^n)\right) ds \approx \sum_q w_q\, g\left(U^n + s_q\,(U^{n+1}-U^n)\right)
+\end{align}
+
+```
+
+It is the building block of the energy-stable, second-order time schemes, combined with the [θ-scheme](../MultiPhysicsCouplingScheme/Problems/PDEs/index.md#theta).
+
+| Rule | Points $`s_q`$ | Description |
+| --- | --- | --- |
+| `QuadRule::end_point()` | $`1`$ | value at $`U^{n+1}`$ (implicit) |
+| `QuadRule::midpoint()` | $`1/2`$ | value at $`(U^n + U^{n+1})/2`$ |
+| `QuadRule::trapezoid()` | $`0, 1`$ | $`(g(U^n) + g(U^{n+1}))/2`$ |
+| `QuadRule::gauss(order)` | Gauss-Legendre | exact for polynomials in $`s`$ of degree lower than or equal to `order` |
+
+: Table 3 - quadrature rules of `AverageCoefficient`
+
+The averaged quantity is given by `Average`:
+
+- `Average::Value`: average of the value of $`g`$, e.g. a mobility at the midpoint. Its first and second derivatives with respect to $`U^{n+1}`$ are $`\sum_q w_q s_q\, g'`$ and $`\sum_q w_q s_q^2\, g''`$, with $`g'`$ and $`g''`$ evaluated at the quadrature points.
+- `Average::Gradient`: average of the derivatives of $`g`$, i.e. the **average vector field** (discrete gradient) of a free energy[@celledoni2012preserving]. With an exact rule, $`\sum_i \overline{\partial_i g}\,(U^{n+1}_i - U^n_i) = g(U^{n+1}) - g(U^n)`$: combined with $`\theta = 1/2`$, the time scheme is second order and the energy is non-increasing whatever the time step. Its first and second derivatives are $`\sum_q w_q\, g'`$ (the average vector field) and $`\sum_q w_q s_q\, g''`$ (derivative of the average vector field with respect to $`U^{n+1}`$, for the Newton solver). The value of the coefficient is $`g(U^{n+1})`$ (energy of the system at the end of the time step).
+
+!!! example "Average vector field of a double-well free energy"
+    ```c++
+      Fw fw(omega);  // (phi^2 - 1)^2 / 4: cubic derivative, Gauss rule of order 3
+      Coefficient free_energy(Glossary::FreeEnergy, Scheme::SemiImplicit,
+                              AverageCoefficient(&fw, QuadRule::gauss(3), Average::Gradient));
+    ```
+    For a free energy of degree $`p`$, `QuadRule::gauss(p - 1)` is exact. For a non-polynomial free energy (logarithmic, CALPHAD...), the rule is approximate and the energy equality holds up to the quadrature error.
+
+!!! example "Mobility at the midpoint"
+    ```c++
+      MyMobility M;
+      Coefficient mobility(Glossary::Mobility, Scheme::SemiImplicit,
+                           AverageCoefficient(&M, QuadRule::midpoint(), Average::Value));
+    ```
+
+**Rules for `AverageCoefficient`:**
+
+- It must be used in a `Coefficient` with `Scheme::SemiImplicit`, which gives the values at the beginning of the time step. Otherwise, the execution stops with an error message.
+- A variational coefficient cannot be averaged.
+- Average in time: the point $`s_q`$ is evaluated at the time $`t^n + s_q\,\Delta t`$ (the time step is given by the operator). A coefficient independent of the time is not affected.
+- An `AverageCoefficient` can be a term of a [variational sum](#variational): the gradient terms are variational, the averaged bulk energy is not. The averaged coefficient must then be [generated from a JSON file](#coef_sympy) (evaluation by batch), with the variables of the variational term (see the [liquid lens example](../../../Started/Examples/CahnHilliard/example7/index.md)).
+
+!!! example "Variational free energy: gradient terms and average vector field of the bulk energy"
+    ```c++
+      TernaryGradientEnergy gradient_energy;  // variational, isotropic (JSON file)
+      TernaryBulkEnergy bulk_energy;          // generated from a JSON file, 3 variables
+      AverageCoefficient bulk_avf(&bulk_energy, QuadRule::gauss(5), Average::Gradient);
+      Coefficient free_energy(
+          Glossary::FreeEnergy, Scheme::SemiImplicit,
+          SumCoefficient({{&gradient_energy, Scheme::Implicit}, {&bulk_avf, Scheme::Implicit}}));
+    ```
 
 #### Defining a conditional coefficient {#condcoef}
 
@@ -580,7 +649,7 @@ In the _expression_, the gradients are written with the following functions:
 | `A[k]` | component `k` ($`0 \le k <`$ `dimension`) of `A` = `grad(.)` or `n(.)` |
 | `sdot(a(i..j))` | `dot(grad(ai), grad(ai)) + ... + dot(grad(aj), grad(aj))` |
 
-: Table 3 - Gradients in the expression of a variational coefficient
+: Table 4 - Gradients in the expression of a variational coefficient
 
 `grad(.)` and `n(.)` are always used in `dot(.,.)` or with a component `[k]`.
 
