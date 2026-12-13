@@ -157,6 +157,20 @@ nav:
           - Started/Examples/TimeIntegration/example1/index.md
         - Example 2:
           - Started/Examples/TimeIntegration/example2/index.md
+      - Mechanics:
+        - Started/Examples/Mechanics/index.md
+        - Example 1:
+          - Started/Examples/Mechanics/example1/index.md
+        - Example 2:
+          - Started/Examples/Mechanics/example2/index.md
+        - Example 3:
+          - Started/Examples/Mechanics/example3/index.md
+        - Example 4:
+          - Started/Examples/Mechanics/example4/index.md
+        - Example 5:
+          - Started/Examples/Mechanics/example5/index.md
+        - Example 6:
+          - Started/Examples/Mechanics/example6/index.md
       - CALPHAD:
         - Started/Examples/Calphad/index.md
     - Code quality: Started/Quality/quality.md
