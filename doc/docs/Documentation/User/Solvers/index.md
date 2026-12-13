@@ -91,8 +91,26 @@ Nonlinear solvers are selected with the enumeration `NLSolverType`.
     | `abs_tol` | `double` | 1.e-13 | absolute tolerance |
     | `iterative_mode` | `bool` | false | use the input vector as initial guess |
     | `print_level` | `int` | -1 | `MFEM` print level |
+    | `round_off_control` | `bool` | false | stop the iterations at the round-off floor of the residual (transient problems, see below) |
+    | `round_off_factor` | `double` | 100 | last Newton correction accepted, in multiples of the rounding of the unknowns |
+    | `round_off_residual_ratio` | `double` | 1.e-6 | minimal decrease of the residual, relative to the first iteration, before an early stop |
+    | `round_off_stagnation` | `double` | 0.5 | ratio of two consecutive residuals above which the residual is considered stagnant |
+    | `round_off_print` | `bool` | false | print, at each iteration, the last correction of each variable relative to its rounding |
 
     : Table 3 - parameters allowed with `NLSolverType::NEWTON`
+
+    !!! note "Stop at the round-off floor of the residual"
+        For transient problems, the unknown at the end of the time step is computed as $`U = U^n + \delta t\, K`$ and is rounded at the machine precision. The residual cannot decrease below the error induced by this rounding, which may be larger than `abs_tol`: this is typical of conservative time derivatives $`(\rho(U) - \rho(U^n))/\delta t`$ with large densities. The Newton iterations then stagnate up to `iter_max`.
+
+        With `round_off_control` set to `true`, the iterations also stop once the residual has decreased by `round_off_residual_ratio` and either it stagnates (`round_off_stagnation`) or the last correction of each variable is at the level of its rounding (`round_off_factor`). The tolerances `rel_tol` and `abs_tol` are unchanged: this option can only stop the iterations earlier. It has no effect for steady problems.
+
+        In the following example, the Newton solver of the operator `oper` keeps its tolerances and also stops at the round-off floor of the residual.
+
+        ```c++
+        auto newton = Parameters(Parameter("iter_max", 100), Parameter("rel_tol", 1.e-10),
+                                 Parameter("abs_tol", 1.e-14), Parameter("round_off_control", true));
+        oper.overload_nl_solver(NLSolverType::NEWTON, newton);
+        ```
 
 
 === "LBFGS"

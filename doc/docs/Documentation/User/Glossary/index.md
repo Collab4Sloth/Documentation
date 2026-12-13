@@ -38,6 +38,7 @@ Here, these quantities are grouped by physical problems.
     | GradEnergy            | GradientEnergy      | -                             | Gradient energy function $`g(\nabla u)`$, only used for the [energies of the system](../PostProcessing/index.md#energies) |
     | InterpolationFunction | PhaseFieldPotential | -                             | Interpolation function      |
     | Nucleus               | PhaseField          | -                             | Nucleus seed                |
+    | GrandPotential        | GrandPotential      | -                             | Grand-potential density $`\omega(\eta, \mu)`$ of the [grand-potential model](../MultiPhysicsCouplingScheme/Problems/PDEs/index.md#grand-potential) |
 
 
 
