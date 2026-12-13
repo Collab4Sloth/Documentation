@@ -159,17 +159,31 @@ The functions `face_center_sites`, `face_sites`, `triple_line_center_sites`, `tr
     const auto bubbles = Bubbles<3>::place(box, {on_corners, on_triple_lines, on_faces}, options);
     ```
 
-Without Voro++, the topology can be filled by hand, for instance for a regular lattice of grains. Figures 3 and 4 show a cell of four hexagonal grains whose faces and triple lines are given by hand: the bubbles are placed on the triple lines, then on the faces.
+Figures 3 and 4 show the bubbles placed by this example.
+
+<figure markdown="span">
+    ![voronoi_3d_slices](img/test4_micro.png){  width=1000px}
+    <figcaption>Figure 3: bubbles on the corners, the triple lines and the faces of a periodic 3D tessellation of 8 grains, slices at z = 300, 600 and 900 nm (test4 of the fission gas examples)
+    </figcaption>
+</figure>
+
+<figure markdown="span">
+    ![voronoi_3d_view](img/test4_view.png){  width=600px}
+    <figcaption>Figure 4: 3D view of the same microstructure, with transparent grain boundaries
+    </figcaption>
+</figure>
+
+Without Voro++, the topology can be filled by hand, for instance for a regular lattice of grains. Figures 5 and 6 show a cell of four hexagonal grains whose faces and triple lines are given by hand: the bubbles are placed on the triple lines, then on the faces.
 
 <figure markdown="span">
     ![honeycomb_slices](img/test3_micro.png){  width=1000px}
-    <figcaption>Figure 3: bubbles on the triple lines and on the faces of a cell of four hexagonal grains, slices at z = 70, 140 and 210 nm (test3 of the fission gas examples)
+    <figcaption>Figure 5: bubbles on the triple lines and on the faces of a cell of four hexagonal grains, slices at z = 70, 140 and 210 nm (test3 of the fission gas examples)
     </figcaption>
 </figure>
 
 <figure markdown="span">
     ![honeycomb_view](img/test3_view.png){  width=600px}
-    <figcaption>Figure 4: 3D view of the same cell, with transparent grain boundaries (option --render of plot_microstructure.py)
+    <figcaption>Figure 6: 3D view of the same cell, with transparent grain boundaries (option --render of plot_microstructure.py)
     </figcaption>
 </figure>
 

@@ -163,6 +163,16 @@ nav:
           - Started/Examples/FissionGas/example1/index.md
         - Example 2:
           - Started/Examples/FissionGas/example2/index.md
+        - Example 3:
+          - Started/Examples/FissionGas/example3/index.md
+        - Example 4:
+          - Started/Examples/FissionGas/example4/index.md
+        - Example 5:
+          - Started/Examples/FissionGas/example5/index.md
+        - Example 6:
+          - Started/Examples/FissionGas/example6/index.md
+        - Example 7:
+          - Started/Examples/FissionGas/example7/index.md
       - CALPHAD:
         - Started/Examples/Calphad/index.md
     - Code quality: Started/Quality/quality.md
