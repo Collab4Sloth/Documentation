@@ -12,6 +12,7 @@ The examples are organized into the following categories:
 - [Heat Transfer](HeatTransfer/index.md)
 - [Time integration](TimeIntegration/index.md)
 - [Fission gas](FissionGas/index.md)
+- [Mechanics](Mechanics/index.md)
 - [CALPHAD](Calphad/index.md)
 
 All examples are automatically executed as part of the `SLOTH` continuous integration (CI) pipeline. 
