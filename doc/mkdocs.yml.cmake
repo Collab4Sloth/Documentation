@@ -157,6 +157,12 @@ nav:
           - Started/Examples/TimeIntegration/example1/index.md
         - Example 2:
           - Started/Examples/TimeIntegration/example2/index.md
+      - Fission gas:
+        - Started/Examples/FissionGas/index.md
+        - Example 1:
+          - Started/Examples/FissionGas/example1/index.md
+        - Example 2:
+          - Started/Examples/FissionGas/example2/index.md
       - CALPHAD:
         - Started/Examples/Calphad/index.md
     - Code quality: Started/Quality/quality.md
