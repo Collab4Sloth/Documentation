@@ -66,7 +66,17 @@ The model is solved with two schemes:
 
 === "Staged scheme (default)"
 
-    Three problems are solved in sequence at each time step: the order parameters (`AllenCahn` integrator), then $`\mu_v`$, then $`\mu_g`$. Each problem sees the unknowns of the other ones as auxiliary variables. The equation of each species is written for its chemical potential:
+    Three problems are solved in sequence at each time step: the order parameters (`AllenCahn` integrator), then $`\mu_v`$, then $`\mu_g`$. Each problem sees the unknowns of the other ones as auxiliary variables. The equation of each species is written for its chemical potential. Since $`\rho_s`$ depends on $`\mu_s`$ and on the order parameters, the chain rule gives:
+
+    ```math
+
+    \begin{align}
+    \frac{\partial \rho_s}{\partial t} &= \chi\,\frac{\partial \mu_s}{\partial t} + \sum_{i}\frac{\partial\rho_s}{\partial\eta_i}\frac{\partial\eta_i}{\partial t}
+    \end{align}
+
+    ```
+
+    and, injected in equation (2):
 
     ```math
 
@@ -85,11 +95,13 @@ The model is solved with two schemes:
 
     : Table 1 - integrators of the equation of each species in the staged scheme
 
+    Equations (2) and (8) are the same equation, written for $`\rho_s`$ or for $`\mu_s`$: the two schemes solve the same problem.
+
     With an explicit density, the sum of the first two terms is exactly the time variation of $`\rho_s`$ over the time step: the inventory of each species only varies through the production.
 
 === "Monolithic scheme"
 
-    All the unknowns are solved in the same Newton iterations (option `-mono`, with the fully implicit free energy `-fi`), with the [`GrandPotentialTimeDerivative`](../../../../Documentation/User/MultiPhysicsCouplingScheme/Problems/PDEs/index.md#grand-potential) integrator: implicit Euler, or conservative BDF2 (option `-mbdf2`). The inventory of each species only varies through the production, by construction of the time scheme.
+    All the unknowns are solved in the same Newton iterations (option `-mono`, with the fully implicit free energy `-fi`), with the [`GrandPotentialTimeDerivative`](../../../../Documentation/User/MultiPhysicsCouplingScheme/Problems/PDEs/index.md#grand-potential) integrator, which discretizes the time derivative of $`\rho_s`$ in equation (2): implicit Euler, or conservative BDF2 (option `-mbdf2`). The inventory of each species only varies through the production, by construction of the time scheme.
 
 ### __Initial condition__
 
