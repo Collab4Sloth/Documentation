@@ -11,6 +11,7 @@ The examples are organized into the following categories:
 - [Mass Diffusion](MassDiffusion/index.md)
 - [Heat Transfer](HeatTransfer/index.md)
 - [Time integration](TimeIntegration/index.md)
+- [Fission gas](FissionGas/index.md)
 - [Mechanics](Mechanics/index.md)
 - [CALPHAD](Calphad/index.md)
 

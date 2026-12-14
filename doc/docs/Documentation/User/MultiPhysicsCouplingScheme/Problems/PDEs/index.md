@@ -60,7 +60,7 @@ As illustrated in the figure 3, these operators are associated with `NonLinearFo
 All `SLOTH` integrators inherit from the `MFEM` `BlockNonlinearFormIntegrator` class. 
 In the figure 3, the integrators are gathered in two grouped:
 
-- Time Derivative Integrators (see $`F`$ in the equation (1)): `TimeDerivative`, `SplitTimeDerivative`, `HeatTimeDerivative`, `RelaxationTimeDerivative`. **They are only used for transient problems**. 
+- Time Derivative Integrators (see $`F`$ in the equation (1)): `TimeDerivative`, `SplitTimeDerivative`, `HeatTimeDerivative`, `RelaxationTimeDerivative`, `GrandPotentialTimeDerivative`. **They are only used for transient problems**. 
   
     === "TimeDerivative"
         This integrator concerns the following mathematical expression:
@@ -139,7 +139,21 @@ In the figure 3, the integrators are gathered in two grouped:
         where $`\rho`$ and $`C_p`$ are two `SLOTH` coefficients of type `GlossaryType::Concentration` and `GlossaryType::HeatCapacity`, respectively. 
         By default, coefficients are set to one. 
 
-- Differential Operators  (see $`G`$ in the equation (1)): `Fick`, `Fourier`, `MassFlux`, `AllenCahn`, `SplitAllenCahn`, `CahnHilliard`, `MeltingCalphad`, `MeltingConstant`, `MeltingTemperature`, `LatentHeat`, `SourceTerm`, `Advection`, `SplitAdvection`. **They can be combined as for example, `AllenCahn` and  `MeltingTemperature`**.
+    === "GrandPotentialTimeDerivative"
+        This integrator concerns the time derivatives of the grand-potential model, with $`p`$ order parameters $`\eta_1, \dots, \eta_p`$ followed by the chemical potentials $`\mu_1, \dots, \mu_s`$ of $`s`$ species:
+
+        ```math
+
+        \left(\frac{\partial \eta_1}{\partial t}, \dots, \frac{\partial \eta_p}{\partial t}, \frac{\partial \rho_1}{\partial t}, \dots, \frac{\partial \rho_s}{\partial t}\right)^T,
+        \qquad
+        \rho_k = -\frac{\partial \omega}{\partial \mu_k}
+
+        ```
+        where $`\omega(\eta_1, \dots, \eta_p, \mu_1, \dots, \mu_s)`$ is the grand-potential density and $`\rho_k`$ the density of the species $`k`$. $`\omega`$ is the implicit coefficient of type `GlossaryType::GrandPotential` of the first variable (`Glossary::GrandPotential`, see [Glossary](../../../Glossary/index.md)), and the number of species is given by the parameter `"species_number"` of the operator.
+
+        The densities are evaluated at the same integration points at the beginning and at the end of the time step: the inventory of each species is conserved exactly by the time scheme (implicit Euler or BDF2). See [How to use the monolithic grand-potential scheme?](#grand-potential).
+
+- Differential Operators  (see $`G`$ in the equation (1)): `Fick`, `Fourier`, `MassFlux`, `AllenCahn`, `SplitAllenCahn`, `CahnHilliard`, `MeltingCalphad`, `MeltingConstant`, `MeltingTemperature`, `LatentHeat`, `SourceTerm`, `Advection`, `SplitAdvection`. **They can be combined as for example, `AllenCahn` and  `MeltingTemperature`**. The grand-potential model uses the `AllenCahn` integrator (see the tab *Grand potential (AllenCahn)*).
   
     === "Fick"
         This integrator concerns the following mathematical expression:
@@ -226,6 +240,37 @@ In the figure 3, the integrators are gathered in two grouped:
 
         ```
         where $`M_i`$ is a **mandantory** coefficient of type `GlossaryType::Mobility` of each variable. The gradient terms are part of $`f`$: a coefficient of type `GlossaryType::Capillary` must not be given. The variables of $`f`$ are the $`n`$ variables of the problem, in the same order. An [isotropic](../../../Coefficients/index.md#variational) free energy $`\sum_i \frac{\kappa_i}{2}|\nabla\varphi_i|^2 + g(\varphi)`$ gives the same results as the classic form with $`\lambda_i = \kappa_i`$ and $`F_i = g`$ (see `tests/AllenCahn/2D/test1_variational`).
+    === "Grand potential (AllenCahn)"
+        !!! warning "Not an integrator"
+            There is no `GrandPotential` integrator: the spatial terms of the grand-potential model are those of the `AllenCahn` and `SourceTerm` integrators, with the block-dependent coefficients of Table 1. The time derivatives are those of the `GrandPotentialTimeDerivative` integrator.
+
+        In the grand-potential model[@aagesen2018grand], the unknowns are $`p`$ order parameters $`\eta_1, \dots, \eta_p`$ followed by the chemical potentials $`\mu_1, \dots, \mu_s`$ of $`s`$ species. With the grand-potential density $`\omega(\eta_1, \dots, \eta_p, \mu_1, \dots, \mu_s)`$, the spatial terms are:
+
+        ```math
+
+        \begin{align}
+        &L{\left(\nabla \cdot \left[\kappa \nabla \eta_i\right] - \displaystyle\frac{\partial \omega}{\partial \eta_i}\right)} && \text{for the order parameter } \eta_i
+        \\[6pt]
+        &\nabla \cdot \left(M_k \nabla \mu_k\right) + S_k && \text{for the chemical potential } \mu_k
+        \end{align}
+
+        ```
+        where $`L`$ is the Allen-Cahn mobility, $`\kappa`$ the gradient coefficient, $`M_k`$ the mobility of the species $`k`$ and $`S_k`$ its production rate. They are given as follows:
+
+        | Variables | `Mobility` | `Capillary` | `FreeEnergy` | `SourceTerm` |
+        | --- | --- | --- | --- | --- |
+        | $`\eta_i`$ | $`L`$ | $`\kappa`$ | $`\omega(\eta, \mu)`$ (implicit) | $`0`$ |
+        | $`\mu_k`$ | $`M_k(\eta, \mu)`$ (implicit) | $`1`$ | $`0`$ | $`S_k`$ |
+
+        : Table 1 - coefficients of the grand-potential model
+
+        The first order parameter also carries $`\omega`$ as the implicit coefficient `Glossary::GrandPotential`, read by `GrandPotentialTimeDerivative`. See [How to use the monolithic grand-potential scheme?](#grand-potential) for a complete example, the choice of the solvers and the conservative BDF2 scheme.
+
+        ```C++
+        TransientOPE oper(spatials, {"AllenCahn", "SourceTerm"}, Parameters(Parameter("species_number", 2)),
+                          TimeScheme::EulerImplicit, "GrandPotentialTimeDerivative");
+        ```
+
     === "SplitAllenCahn"
         This integrator concerns the following vectorial expression:
         
@@ -976,6 +1021,71 @@ Both schemes are second order with one nonlinear solve per time step:
     - Coefficients depending explicitly on the time are evaluated at the end of the time step, except the source terms (`SourceTerm`, at $`t^{n+\theta}`$), the inflow values (`AdvectionBoundary`) and the [`AverageCoefficient`](../../../Coefficients/index.md#average) objects (average in time over the time step). Other time-dependent data limit the order to 1.
     - With Crank-Nicolson, the chemical potential of the Cahn-Hilliard equations is at the half time step: an equation which needs $`\mu^{n+1}`$ (partitioned coupling) sees it with a lag of half a time step.
 
+#### __How to use the monolithic grand-potential scheme?__ {#grand-potential}
+
+In the grand-potential phase-field model[@aagesen2018grand], the order parameters $`\eta_i`$ evolve with an Allen-Cahn equation and the conserved species are described by their chemical potentials $`\mu_k`$:
+
+```math
+
+\begin{align}
+\frac{\partial \eta_i}{\partial t} &= -L\left(\frac{\partial \omega}{\partial \eta_i} - \kappa\Delta\eta_i\right)
+\\[6pt]
+\frac{\partial \rho_k}{\partial t} &= \nabla\cdot\left(M_k\nabla\mu_k\right) + S_k,
+\qquad \rho_k = -\frac{\partial \omega}{\partial \mu_k}
+\end{align}
+
+```
+
+These equations can be solved as a single problem, all the variables being unknowns of the same Newton iterations (monolithic scheme). This is more robust than a partitioned coupling when the time step is large compared with the relaxation time of the order parameters, at a higher cost per time step.
+
+The operator gathers the order parameters and then the chemical potentials. The spatial terms are those of the `AllenCahn` and `SourceTerm` integrators, with the block-dependent coefficients given in the tab [*Grand potential (AllenCahn)*](#integrators), and the time derivatives those of the `GrandPotentialTimeDerivative` integrator. The first order parameter also carries $`\omega`$ as the implicit coefficient `Glossary::GrandPotential`.
+
+!!! example "Monolithic grand-potential operator with two species"
+    In this example, the operator gathers `nb_order_parameters` order parameters (grains and bubbles) and two species (vacancies and gas atoms). All the order parameters have the same gradient coefficient `kappa` and mobility `L`; each species has its own mobility and source term, given in the vector `species`.
+
+    ```c++
+    std::vector<Coefficients> coefs;
+    for (int i = 0; i < nb_order_parameters; i++) {
+      Coefficients c(Coefficient(Glossary::FreeEnergy, Scheme::Implicit, Omega()),
+                     Coefficient(Glossary::Capillary, kappa), Coefficient(Glossary::Mobility, L),
+                     Coefficient(Glossary::SourceTerm, 0.));
+      if (i == 0) c.add(Coefficient(Glossary::GrandPotential, Scheme::Implicit, Omega()));
+      coefs.push_back(c);
+    }
+    for (const auto& [mobility, source] : species) {
+      coefs.push_back(Coefficients(Coefficient(Glossary::FreeEnergy, 0.), Coefficient(Glossary::Capillary, 1.),
+                                   Coefficient(Glossary::Mobility, Scheme::Implicit, mobility),
+                                   Coefficient(Glossary::SourceTerm, Scheme::Explicit, source)));
+    }
+
+    TransientOPE oper(spatials, {"AllenCahn", "SourceTerm"}, Parameters(Parameter("species_number", 2)),
+                      TimeScheme::EulerImplicit, "GrandPotentialTimeDerivative");
+    ```
+    `Omega()` stands for a class generated from the expression of $`\omega`$ (see [Coefficients](../../../Coefficients/index.md)). With the BDF2 time scheme, replace `TimeScheme::EulerImplicit` by `TimeScheme::BDF2`.
+
+!!! tip "Solvers of the monolithic scheme"
+    The Jacobian is not symmetric positive definite ($`\omega`$ is convex in $`\eta`$ and concave in $`\mu`$). GMRES preconditioned by BoomerAMG is a good choice, with the Newton stop at the [round-off floor of the residual](../../../Solvers/index.md#nl-solvers) (`"round_off_control"`), since the densities are large compared with the corrections of the chemical potentials.
+
+##### __Conservative BDF2__ {#grand-potential-bdf2}
+
+With `TimeScheme::BDF2` (see [above](#bdf2)), the time derivative of the densities reads:
+
+```math
+
+\begin{align}
+\frac{\rho_k(U^{n+1}) - a\,\rho_k(U^n) + b\,\rho_k(U^{n-1})}{\beta\,\Delta t_n}
+\end{align}
+
+```
+
+the three densities being evaluated at the same integration points. Since $`a - b = 1`$, the inventory of each species is conserved exactly, as with the implicit Euler scheme. The first time step, and any time step without history, is an implicit Euler step.
+
+!!! warning "Source term with the BDF2 time scheme"
+    With `TimeScheme::BDF2`, the source term $`S_k`$ should be implicit (`Scheme::Implicit`): an explicit source term limits the scheme to the first order. With the implicit Euler scheme, an explicit source term is sufficient.
+
+!!! warning "Supported time schemes"
+    `GrandPotentialTimeDerivative` supports the implicit Euler and BDF2 time schemes only: the stages of the SDIRK methods do not conserve the inventory.
+
 #### __How to set auxiliary variables after construction?__ {#set-auxvariables}
 
 Auxiliary variables (see [Variables](../../../Variables/index.md)) can be set afterwards with `set_auxvariables`, exactly as `set_amr` is used above to attach an AMR driver:
@@ -1002,3 +1112,20 @@ In addition to the primary [Variables](../../../Variables/index.md), quantities 
     phase_field_pb.set_vtk_coefficients({squares});
     ```
     `set_vtk_coefficients` takes a `std::vector<Coefficient>`, so several coefficients can be registered at once. Each is projected onto a grid function and saved alongside the usual `Variables`, using its name (`"Squares"` here) as the field name in the VTK output.
+
+
+#### __How to integrate a `Coefficient` over the domain?__ {#set-integral-coefficients}
+
+The integral over the domain of a [`Coefficient`](../../../Coefficients/index.md), for instance the inventory of a conserved species, can be written at each specialized output in the `time_specialized.csv` file (see [Post-Processing](../../../PostProcessing/index.md)). The coefficient must first be given a name, then registered on the `Problem` with `set_integral_coefficients`. The integral is written in the column `<name>_integral[-]`.
+
+!!! example "Integrating a density over the domain"
+    In this example, the density of gas atoms, computed by the class `GasDensity`, is named `rho_g` and integrated at each specialized output: its integral is written in the column `rho_g_integral[-]`.
+
+    ```c++
+    Coefficient rho_g(Glossary::Density, Scheme::Implicit, GasDensity());
+    rho_g.set_name("rho_g");
+
+    phase_field_pb.set_integral_coefficients({rho_g});
+    ```
+
+The coefficient is integrated at the integration points used by the assembly of the problem, with the current values of the variables and of the auxiliary variables. Its integral is therefore exactly the quantity conserved by a conservative time derivative (see [`GrandPotentialTimeDerivative`](#grand-potential)), and not an interpolation of it.

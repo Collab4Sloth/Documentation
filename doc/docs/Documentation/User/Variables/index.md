@@ -37,6 +37,7 @@ The `Variable` object must be defined by:
 
 The initial condition can be defined by a constant, a C++ object of type `std::function` or a `SLOTH` object of type `AnalyticalFunctions`. 
 The latter enables to use pre-defined mathematical functions currently used in the studies conducted with `SLOTH`. If the mathematical expression is not yet available, the users can define it with a C++ object of type `std::function`.
+The initial conditions of polycrystals with bubbles (order parameters of the grains and of the bubbles, chemical potentials) are given by the [microstructure generator](../Microstructure/index.md).
 
 
 !!! example "Example of `Variable`objects with mandatory parameters"

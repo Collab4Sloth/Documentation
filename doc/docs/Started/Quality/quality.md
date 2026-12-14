@@ -40,6 +40,9 @@ Most of the tests compare the `CSV` files written by a simulation (for instance 
 
 where $`a`$ is the reference value and $`b`$ the computed one. A test fails if the error exceeds the criterion given in the `CMakeLists.txt` for one value of a compared column. With `relative` and `relativeEpsilon`, $`x/0`$ is a detected difference and $`0/0`$ is not.
 
+!!! warning "The first listed column is not compared"
+    The first column of the list given to `create_col_comparison` (for instance `"2;3;5"`) is the abscissa of the comparison (usually the time): it is not compared itself. To compare a column, list it after the abscissa.
+
 ### Updating the references {#update_references}
 
 When a development intentionally changes results (a new formula, a more accurate quadrature...), the script `tests/tools/update_references.py` reports and updates the references of the comparison tests, with the criterion of each test. Run the tests first, then:

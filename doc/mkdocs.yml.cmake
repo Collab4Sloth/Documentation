@@ -157,6 +157,22 @@ nav:
           - Started/Examples/TimeIntegration/example1/index.md
         - Example 2:
           - Started/Examples/TimeIntegration/example2/index.md
+      - Fission gas:
+        - Started/Examples/FissionGas/index.md
+        - Example 1:
+          - Started/Examples/FissionGas/example1/index.md
+        - Example 2:
+          - Started/Examples/FissionGas/example2/index.md
+        - Example 3:
+          - Started/Examples/FissionGas/example3/index.md
+        - Example 4:
+          - Started/Examples/FissionGas/example4/index.md
+        - Example 5:
+          - Started/Examples/FissionGas/example5/index.md
+        - Example 6:
+          - Started/Examples/FissionGas/example6/index.md
+        - Example 7:
+          - Started/Examples/FissionGas/example7/index.md
       - Mechanics:
         - Started/Examples/Mechanics/index.md
         - Example 1:
@@ -181,6 +197,7 @@ nav:
     - Documentation/User/Parameters/index.md
     - Documentation/User/Variables/index.md
     - Documentation/User/Coefficients/index.md
+    - Documentation/User/Microstructure/index.md
     - Spatial discretization:
       - Documentation/User/SpatialDiscretization/index.md
       - Documentation/User/SpatialDiscretization/Meshing/index.md

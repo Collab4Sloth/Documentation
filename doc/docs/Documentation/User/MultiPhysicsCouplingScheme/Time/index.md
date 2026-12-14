@@ -145,7 +145,7 @@ The parameters of the adaptive time-stepping are summarized in table 2.
 
 !!! note "Newton solver settings"
 
-    The criterion relies on the number of Newton iterations: the maximum number of iterations of the Newton solver (`"iter_max"`, see [solvers](../Solvers/index.md)) should be close to `"newton_iterations_high"`, so that a time-step that is too large is rejected rather than slowly converged.
+    The criterion relies on the number of Newton iterations: the maximum number of iterations of the Newton solver (`"iter_max"`, see [solvers](../../Solvers/index.md)) should be close to `"newton_iterations_high"`, so that a time-step that is too large is rejected rather than slowly converged.
 
 !!! warning "Current limitations"
 
