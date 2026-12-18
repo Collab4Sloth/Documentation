@@ -93,7 +93,6 @@ Build type (default: --release):
 
 Dependencies:
   --mfem=DIR         local MFEM build (instead of spack on Linux / Homebrew on macOS)
-  --exprtk=DIR       ExprTk (directory containing exprtk.hpp)
   --voro=DIR         Voro++ installation prefix
   --libtorch=DIR     LibTorch installation prefix
   --external=EXT_LIBDIR,EXT_LIBNAME
@@ -106,7 +105,7 @@ Other options:
   -h | --help        print this help
 
 Everything after "--" is passed unchanged to CMake, e.g.:
-  bash ../envSloth.sh --exprtk=../../exprtk -- -DMATOOLS_VERBOSITY_LEVEL_1=ON
+  bash ../envSloth.sh -- -DMATOOLS_VERBOSITY_LEVEL_1=ON
 ```
 The up-to-date list is printed by `bash ../envSloth.sh --help`.
 
