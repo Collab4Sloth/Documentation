@@ -5,33 +5,78 @@ on:
       - main
   pull_request:
     branches: [ "main" ]
+  # Manual build to generate the API documentation for a specific SLOTH
+  # version (e.g. the tag of the release being documented)
+  workflow_dispatch:
+    inputs:
+      sloth_ref:
+        description: "SLOTH ref to document (branch or tag)"
+        required: false
+        default: "master"
+
 permissions:
   contents: write
   pages: write
   id-token: write
- 
+
 jobs:
   build_mkdocs:
     runs-on: ubuntu-latest
-    if: github.event.pull_request.head.repo.full_name == github.repository
- 
+    # Run on push and manual dispatch; for PRs, only from branches of this repo
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+
     steps:
-      - name: Checkout code
+      - name: Checkout Documentation
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
+
+      - name: Checkout SLOTH (code to document)
+        uses: actions/checkout@v4
+        with:
+          repository: Collab4Sloth/SLOTH
+          ref: ${{ github.event.inputs.sloth_ref || 'master' }}
+          path: SLOTH-src
+
       - name: Python config
         uses: actions/setup-python@v5
         with:
             python-version: '3.10'
+
       - name: Install dependencies
-        run: pip install -r requirements.txt
+        run: |
+            sudo apt-get update
+            sudo apt-get install -y doxygen graphviz
+            pip install -r requirements.txt
+
+      - name: Build Doxygen API documentation (SLOTH)
+        run: |
+            SLOTH_VERSION=$(grep -oP 'project\(sloth VERSION \K[0-9.]+' SLOTH-src/CMakeLists.txt)
+            echo "Documenting SLOTH $SLOTH_VERSION"
+            # Fill in the Doxyfile template the same way CMake configure_file would
+            sed -e "s|@CMAKE_CURRENT_SOURCE_DIR@|$PWD/SLOTH-src/doc|g" \
+                -e "s|@CMAKE_SOURCE_DIR@|$PWD/SLOTH-src|g" \
+                -e "s|@CMAKE_BINARY_DIR@|$PWD/build-sloth|g" \
+                -e "s|@CMAKE_BIN_DIR@||g" \
+                -e "s|@OUTPUT_DOC_DIR@|$PWD/doxygen-out|g" \
+                -e "s|@PROJECT_NAME@|sloth|g" \
+                -e "s|@PROGRAM_NAME@|sloth|g" \
+                -e "s|@PROJECT_VERSION@|$SLOTH_VERSION|g" \
+                SLOTH-src/doc/Doxyfile.cmake > Doxyfile
+            doxygen Doxyfile
+
+      - name: Integrate Doxygen output into the MkDocs site
+        run: |
+            mkdir -p doc/docs/Documentation/Code/CodeDocumentation/html
+            cp -r doxygen-out/html/. doc/docs/Documentation/Code/CodeDocumentation/html/
+
       - name: Build documentation
         run: |
-            cmake -S doc -B build 
+            cmake -S doc -B build
             cmake --build build --target doc -- VERBOSE=1
-      - name: Deployment 
-        run:  |
+
+      - name: Deployment (never on pull requests)
+        if: github.event_name != 'pull_request'
+        run: |
             cd build
             mkdocs gh-deploy --force
- 

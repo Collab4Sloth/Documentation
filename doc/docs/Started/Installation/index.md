@@ -21,8 +21,7 @@ Once installed, `SLOTH` is used in your own projects through `find_package(Sloth
 
 __Sympy__
  
-`SLOTH` provides an advanced interface based on [Sympy](https://docs.sympy.org/latest/index.html) to manage physical properties. The basic procedure also includes [instructions for installing `SLOTH` with this dependency](exprtk_sympy.md). 
+`SLOTH` provides an advanced interface based on [Sympy](https://docs.sympy.org/latest/index.html) to manage physical properties. The basic procedure also includes [instructions for installing this dependency](sympy.md). 
 
 !!! note "Optional dependencies for building SLOTH"
     - `SLOTH` utilizes C++ APIs contained within the library [`libTorch`](https://pytorch.org/cppdocs/installing.html) to load `PyTorch` models. The basic procedure also includes [instructions for installing `libTorch`](libtorch.md).
-    - While `SLOTH` primarily uses Sympy to handle physical properties, it also provides an interface based on [ExprTk](https://www.partow.net/programming/exprtk/) ([see instructions for installing `SLOTH` with ExprTk](exprtk_sympy.md)).

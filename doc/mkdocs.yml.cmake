@@ -2,7 +2,6 @@ site_name: SLOTH
 repo_url: https://github.com/Collab4Sloth/
 use_directory_urls: false
 copyright: Copyright &copy; 2024 C. Introïni, R. Prat [(CEA.IRESNE.DEC)
-generate: true
 markdown_extensions:  
   - toc:
       toc_depth: 6
@@ -91,7 +90,7 @@ nav:
       - Started/Installation/cluster.md
       - Started/Installation/cluster_source.md
       - Started/Installation/libtorch.md
-      - Started/Installation/exprtk_sympy.md
+      - Started/Installation/sympy.md
       - Started/Installation/use_installed.md
     - HowTo: 
       - Started/HowTo/index.md
@@ -196,6 +195,7 @@ nav:
     - Documentation/User/Glossary/index.md
     - Documentation/User/Parameters/index.md
     - Documentation/User/Variables/index.md
+    - Documentation/User/AnalyticalFunctions/index.md
     - Documentation/User/Coefficients/index.md
     - Documentation/User/Microstructure/index.md
     - Spatial discretization:

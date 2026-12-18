@@ -90,7 +90,7 @@ You write the formulas in a JSON file. The script `GenerateCoefficient.py` (in t
     python3 GenerateCoefficient.py -r -f coefficients.json
     ```
 
-    The `-r` option overwrites existing files. Python 3 and `Sympy` are required (see the [ExprTk and Sympy installation](../../../Installation/exprtk_sympy.md) page).
+    The `-r` option overwrites existing files. Python 3 and `Sympy` are required (see the [Sympy installation](../../../Installation/sympy.md) page).
 
 === "With CMake"
 
@@ -413,7 +413,7 @@ TransientPB ch_pb("CahnHilliard", ch_oper, ch_vars, {ch_coef, ch_coef}, ch_pst, 
 |---|---|
 | [Coefficients](../../../../Documentation/User/Coefficients/index.md) page of the User Manual | every key of the JSON file |
 | [PDEs](../../../../Documentation/User/MultiPhysicsCouplingScheme/Problems/PDEs/index.md) page of the User Manual | the quantities read by each integrator |
-| [ExprTk and Sympy](../../../Installation/exprtk_sympy.md), [Using an installed SLOTH](../../../Installation/use_installed.md) | installing `Sympy`; generating coefficients with CMake |
+| [Sympy](../../../Installation/sympy.md), [Using an installed SLOTH](../../../Installation/use_installed.md) | installing `Sympy`; generating coefficients with CMake |
 | `tests/Studies/sintering/test1` | multiphase energy, gradient energy, mobility |
 | `tests/HeatTransfer/2D/test5` | coefficients depending on spatial coordinates |
 | `tests/Coefficients/test2` | constants |

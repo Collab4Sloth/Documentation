@@ -108,7 +108,7 @@ The initial conditions of polycrystals with bubbles (order parameters of the gra
         auto var_1 = VAR(&spatial, bcs, variable_name, variable_type, level_of_storage, initial_condition);
         ```
 
-        `SLOTH` provides several pre-implemented analytical functions, including the Heaviside function, sinusoidal profiles, hyperbolic tangent, and parabolic profiles. Each of these functions requires a set of parameters detailed in [a dedicated page of the user manual](../AnalyticalVariables/index.md).
+        `SLOTH` provides several pre-implemented analytical functions, including the Heaviside function, sinusoidal profiles, hyperbolic tangent, and parabolic profiles. Each of these functions requires a set of parameters detailed in [a dedicated page of the user manual](../AnalyticalFunctions/index.md).
 
     === "`File`"
 

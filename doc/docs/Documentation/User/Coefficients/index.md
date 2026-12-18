@@ -29,12 +29,9 @@ In the integrators of transient problems, the scheme of a coefficient defines th
 !!! note "Scheme of an energy coefficient"
     For a coefficient defining an energy, such as `Glossary::FreeEnergy`, the integrators use its derivatives: the scheme applies to these derivatives. For instance, an explicit free energy $`f`$ contributes with $`\partial f/\partial u\,(u^n)`$ to the residual and nothing to the Jacobian.
 
-The `FunctionCoefficient` object is not really managed by the user since `SLOTH` provides interfaces with 
+The `FunctionCoefficient` object is not really managed by the user since `SLOTH` provides an interface with the Python library for symbolic mathematics [Sympy](https://docs.sympy.org/latest/index.html), which generates the corresponding C++ classes.
 
-- the C++ Mathematical Expression Toolkit Library [ExprTk](https://www.partow.net/programming/exprtk/),
-- the Python library for symbolic mathematics [Sympy](https://docs.sympy.org/latest/index.html).
-
-The instructions for installing these dependencies are provided in a [dedicated page of the user manual](../../../Started/Installation/exprtk_sympy.md).
+The instructions for installing this dependency are provided in a [dedicated page of the user manual](../../../Started/Installation/sympy.md).
 
 ### __Sympy interface__ {#coef_sympy}
 
@@ -224,8 +221,7 @@ The spatial point used depends on where the coefficient is evaluated:
 
 !!! warning "Current limitations"
     - The `coordinates` key cannot be combined with `"gradient": true`. It can be combined with `"variational": true` (see [variational coefficients](#variational)).
-    - Spatial coordinates are only available with the `Sympy` interface, not with the [`ExprTk` interface](#coef_exprtk).
-    - Coefficients depending on spatial coordinates cannot yet be used as initial conditions or projected in post-processing. For tabulated fields, use a [file-based coefficient](#coef_file) instead.
+    - Coefficients depending on spatial coordinates can be used as the initial condition or the analytical solution of a variable, but they cannot yet be projected in post-processing (the physical point is not forwarded to the coefficient). For tabulated fields, use a [file-based coefficient](#coef_file) instead.
 
 #### Defining a summation {#summation}
 The script `GenerateCoefficient.py` is able to handle summations.
@@ -686,7 +682,7 @@ In the _expression_, the gradients are written with the following functions:
 - The `explicit_variables` define semi-implicit variational coefficients, used with `Scheme::SemiImplicit` (see [semi-implicit coefficients](#semiimplicit)). With `Scheme::Explicit`, the values and the gradients of the variables are taken at the beginning of the time step and the coefficient does not contribute to the Jacobian.
 - The keys `constants` (including the time `T`) and `coordinates` can be used.
 - A coefficient cannot be both `"gradient": true` and `"variational": true`, and conditional expressions are not available for variational coefficients.
-- A variational coefficient is evaluated only by the integrators, at all the integration points of an element: it cannot be evaluated at one point (initial condition, post-processing of a coefficient, `ExprTk` interface).
+- A variational coefficient is evaluated only by the integrators, at all the integration points of an element: it cannot be evaluated at one point (initial condition, post-processing of a coefficient).
 - The variables of the free energy are the first variables of the problem, in the same order (see [Use of coefficients](#pde_coefficient)).
 
 !!! note "Isotropic variational coefficients"
@@ -729,68 +725,11 @@ In the _expression_, the gradients are written with the following functions:
 
     See `tests/CahnHilliard/2D/test1_variational` and `tests/AllenCahn/2D/test1_variational`.
 
-### __ExprTk interface__ {#coef_exprtk}
-
-Unlike the `Sympy` interface, the `ExprTk` interface does not provides the C++ code for the analytical expression or its derivatives. 
-
-To use this interface, the user can define a `Coefficient` by passing the literal expression of the function (`std::string` type), the unknowns (`std::string` type), and optionally the derivatives (`std::vector<std::string>` type).
-
-!!! warning "Storage of the first and second-order derivatives" 
-    Derivatives are stored in `std::vector<std::string>`, considering a row-major index for the Hessian matrix ($`H(i,j)=H(i*n+j)`$ where $`n`$ is the number of unknowns).
-
-
-!!! example "Definition of a `Coefficient` using the `ExprTk` interface"
-    
-    The following example defines the temperature coefficient as a constant. In this case, the derivatives are zero.
-
-    ```c++
-    Coefficient coeffA(Glossary::Temperature, "2"); 
-    ```
-    
-    The following example defines the temperature coefficient as a multi-variables function. In this case, the derivatives are zero since they are not provided.
-
-    ```c++
-    Coefficient coeffA(Glossary::Temperature, Scheme::Implicit,"2*x+30*y+0.1*z", "x", "y", "z"); 
-    ```
-    
-    The following example defines the temperature coefficient as a multi-variables function with its first-order derivatives. In this case, the second-order derivatives are zero since they are not provided.
-
-    ```c++
-      std::string function = "2*x*x+30*x*y+0.1*z*x*y";
-      std::string gx = "4*x+30*y+0.1*z*y";
-      std::string gy = "30*x+0.1*z*x";
-      std::string gz = "0.1*x*y";
-      std::vector<std::string> grad_functions{gx, gy, gz};
-
-      Coefficient coeffA(Glossary::Temperature, Scheme::Implicit, grad_functions, function, "x", "y","z");
-    ```
-    
-    The following example defines the temperature coefficient as a multi-variables function with its first and second-order derivatives.
-
-    ```c++
-      std::string function = "2*x*x+30*x*y+0.1*z*x*y";
-      std::string gx = "4*x+30*y+0.1*z*y";
-      std::string gy = "30*x+0.1*z*x";
-      std::string gz = "0.1*x*y";
-      std::vector<std::string> grad_functions{gx, gy, gz};
-      std::string gxx = "4.0";
-      std::string gxy = "30+0.1*z";
-      std::string gxz = "0.1*y";
-      std::string gyx = "30+0.1*z";
-      std::string gyy = "0.0";
-      std::string gyz = "0.1*x";
-      std::string gzx = "0.1*y";
-      std::string gzy = "0.1*x";
-      std::string gzz = "0.0";
-      std::vector<std::string> hess_functions{gxx, gxy, gxz, gyx, gyy, gyz, gzx, gyz, gzz};
-
-      Coefficient coeffA(Glossary::Temperature, Scheme::Implicit, hess_functions, grad_functions, function, "x", "y","z");
-    ```
 ### __File interface__ {#coef_file}
 
 A `Coefficient` can also be defined from values tabulated in a CSV file, for instance a temperature profile or a heat flux computed by another code. The corresponding `FunctionCoefficient`-type object is `FileCoefficient`.
 
-Unlike the `Sympy` and `ExprTk` interfaces, a `FileCoefficient` does not depend on the unknowns of the problem: it depends only on time and on the position of the evaluation point in the mesh. When this dependence is known analytically, a `Sympy` coefficient with the [`coordinates` key](#coordcoef) can be used instead.
+Unlike the `Sympy` interface, a `FileCoefficient` does not depend on the unknowns of the problem: it depends only on time and on the position of the evaluation point in the mesh. When this dependence is known analytically, a `Sympy` coefficient with the [`coordinates` key](#coordcoef) can be used instead.
 
 #### CSV file format {#coef_file_format}
 
@@ -880,14 +819,14 @@ The C++ class `Coefficients` allows to define a collection of [`Coefficient` obj
 !!! example "Example of `Coefficients` definition"
 
     ```c++
-    Coefficient coeffA(Glossary::Temperature, Scheme::Implicit, "2*x+30*y+0.1*z", "x", "y", "z");
+    Coefficient coeffA(Glossary::Temperature, Scheme::Implicit, FunctionA());
     Coefficient coeffB(Glossary::Temperature, Scheme::Implicit, FunctionB());
     
     Coefficients coeffAB = Coefficients(coeffA, coeffB);
     ```
 
     This example shows the definition of two coefficients gathered within a `Coefficients` object.
-    The first coefficient is defined from the `ExprTk` interface and the second coefficient from the `Sympy` interface.
+    Both coefficients are defined from classes generated by the `Sympy` interface.
 
 ## __Use of coefficients in `SLOTH` problems__ {#pde_coefficient}
 `SLOTH` coefficients are used in `SLOTH` [integrators when solving PDEs](../MultiPhysicsCouplingScheme/Problems/PDEs/index.md). 

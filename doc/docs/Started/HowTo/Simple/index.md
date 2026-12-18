@@ -333,7 +333,7 @@ Whether it's an initial condition or an analytical solution, the users can defin
 It is recommended to read the [page dedicated to `Variables` in the user manual](../../../Documentation/User/Variables/index.md) for more details about the use and the different definitions of this `SLOTH` object.
 
 `AnalyticalFunctions` enable to use pre-defined mathematical functions currently used in the studies conducted with `SLOTH`. 
-<!-- A comprehensive overview of the analytical functions available in `SLOTH` is provided in [a dedicated page of the user manual](../../../Documentation/User/AnalyticalVariables/index.md).  -->
+<!-- A comprehensive overview of the analytical functions available in `SLOTH` is provided in [a dedicated page of the user manual](../../../Documentation/User/AnalyticalFunctions/index.md).  -->
 If the mathematical expression is not yet available, the users can define it with a C++ object of type `std::function`.
 
 !!! example "Extract of the test file with Variables"
