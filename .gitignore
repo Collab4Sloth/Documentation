@@ -1,2 +1,5 @@
 build
 sloth_doc
+
+# Doxygen HTML output: generated in CI by .github/workflows/build-and-deploy.yml
+doc/docs/Documentation/Code/CodeDocumentation/html/
