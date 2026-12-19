@@ -1,0 +1,9 @@
+<map id="DiffusionNLFormIntegrator&lt; VARS &gt;" name="DiffusionNLFormIntegrator&lt; VARS &gt;">
+<area shape="rect" id="Node000001" title="Nonlinear form integrator for diffusion&#45;type problems." alt="" coords="94,98,302,143"/>
+<area shape="rect" id="Node000003" href="$classFickNLFormIntegrator.html" title="Nonlinear form integrator for the right&#45;hand side of the mass diffusion equation (Fick&#39;s law)." alt="" coords="5,191,181,235"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="164,152,120,192,117,188,159,154"/>
+<area shape="rect" id="Node000004" href="$classFourierNLFormIntegrator.html" title="Nonlinear form integrator for the right&#45;hand side of the heat transfer equation (Fourier&#39;s law)." alt="" coords="205,191,402,235"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="236,150,281,190,276,190,234,155"/>
+<area shape="rect" id="Node000002" href="$classSlothNLFormIntegrator.html" title="Class prodiving common methods to all NLFormIntegrators." alt="" coords="107,5,290,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="200,63,201,99,196,97,197,68"/>
+</map>

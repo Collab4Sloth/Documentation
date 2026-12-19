@@ -1,0 +1,24 @@
+<map id="SolverBICGSTAB::create_solver" name="SolverBICGSTAB::create_solver">
+<area shape="rect" id="Node000001" title="Create a iterative solver based of the SolverType and a list of Parameters." alt="" coords="5,168,193,212"/>
+<area shape="rect" id="Node000002" href="$classSlothInfo.html#a854d3cafdb9f5a77f1063a27d2a27e04" title="Print information on Debug mode." alt="" coords="312,5,447,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="113,166,164,104,199,71,239,43,267,32,298,25,294,28,269,37,242,48,203,75,168,107,118,169"/>
+<area shape="rect" id="Node000003" href="$classSolverBase.html#a52edc30e08c2552f8ceb3d9ea928b059" title=" " alt="" coords="241,58,518,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="151,165,240,129,261,123,256,126,242,134,153,169"/>
+<area shape="rect" id="Node000004" href="$classParameters.html#ae3b314c5ebc3fde8684b0634b2406da6" title=" " alt="" coords="290,168,469,212"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="193,187,276,189,271,191,194,192"/>
+<area shape="rect" id="Node000009" href="$classParameters.html#a857c53fbe60d7bd2f91e91626f85b6d2" title=" " alt="" coords="290,261,469,306"/>
+<area shape="poly" id="edge10_Node000001_Node000009" title=" " alt="" coords="169,210,298,254,293,257,168,215"/>
+<area shape="rect" id="Node000010" href="$UtilsForData_8hpp.html#a624f01f99bc5aadf3d7c3b7c8c7c4ac7" title="Check the level of verbosity." alt="" coords="312,329,446,357"/>
+<area shape="poly" id="edge12_Node000001_Node000010" title=" " alt="" coords="119,210,171,265,205,292,242,315,269,326,299,336,294,336,267,331,239,320,202,297,167,268,117,215"/>
+<area shape="poly" id="edge4_Node000004_Node000004" title=" " alt="" coords="326,166,325,157,334,148,352,143,379,141,409,143,429,152,423,152,408,148,379,146,353,148,336,153,330,159,331,168"/>
+<area shape="rect" id="Node000005" href="$classParameters.html#afa76ba89e589858ec888bf252cd53017" title="Return the size of a Parameters." alt="" coords="590,99,751,126"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="463,164,565,137,601,130,596,132,567,142,464,169"/>
+<area shape="rect" id="Node000006" href="$classParameters.html#af00467aef4a7926ef1ec8cb8af35a11b" title="Return a vector of Parameter." alt="" coords="582,151,759,178"/>
+<area shape="poly" id="edge6_Node000004_Node000006" title=" " alt="" coords="469,179,569,173,563,174,470,185"/>
+<area shape="rect" id="Node000007" href="$classParameters.html#a2a6c7e020869c491b9ea17480dee7d93" title="Search a parameter by its name." alt="" coords="566,203,774,230"/>
+<area shape="poly" id="edge7_Node000004_Node000007" title=" " alt="" coords="469,195,553,205,548,206,470,201"/>
+<area shape="rect" id="Node000008" href="$classParameters.html#a0e13f094e597ed37a9329ae943ed610d" title=" " alt="" coords="578,279,762,306"/>
+<area shape="poly" id="edge8_Node000004_Node000008" title=" " alt="" coords="470,207,519,222,577,245,630,272,625,271,575,250,517,227,470,213"/>
+<area shape="poly" id="edge9_Node000008_Node000008" title=" " alt="" coords="621,277,613,270,619,260,639,254,670,252,705,255,725,264,719,264,704,260,670,257,640,259,623,264,618,269,626,279"/>
+<area shape="poly" id="edge11_Node000009_Node000009" title=" " alt="" coords="327,259,325,251,334,242,352,236,379,234,409,237,429,245,423,245,408,242,379,239,353,241,336,246,330,252,331,262"/>
+</map>

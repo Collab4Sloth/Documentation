@@ -1,0 +1,7 @@
+<map id="Fw::eval_batch" name="Fw::eval_batch">
+<area shape="rect" id="Node000001" title="Evaluation at a set of points with the evaluation structure (see eval_at_points)." alt="" coords="5,32,128,60"/>
+<area shape="rect" id="Node000002" href="$EvalAtPoints_8hpp.html#af123b2cb2db2ae0de9bbbd5a14fa336e" title="Evaluates a generated coefficient at npts points." alt="" coords="176,5,294,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="127,34,163,30,158,32,129,39"/>
+<area shape="rect" id="Node000003" href="$classFw.html#ab9f4b246f84dfc5f4e948f788a8b767e" title="Value of Fw (see FwEval)." alt="" coords="206,57,264,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="128,52,193,64,187,65,128,58"/>
+</map>

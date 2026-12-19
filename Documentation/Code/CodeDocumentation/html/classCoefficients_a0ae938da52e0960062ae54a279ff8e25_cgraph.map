@@ -1,0 +1,9 @@
+<map id="Coefficients::~Coefficients" name="Coefficients::~Coefficients">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,57,204,85"/>
+<area shape="rect" id="Node000002" href="$classCoefficients.html#a2939bada134818a5eaf8fc2dcdf2d5f9" title="Returns the glossary types of the coefficients, in the same order." alt="" coords="265,5,440,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="173,54,270,36,266,38,175,59"/>
+<area shape="rect" id="Node000003" href="$classCoefficients.html#a2677c97600128b09b9c5a0981f5f069c" title="Set the time value to each coefficients." alt="" coords="270,57,435,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="204,69,257,71,252,72,204,74"/>
+<area shape="rect" id="Node000004" href="$classCoefficients.html#a050b31f8b5e713030ce63434b587a36e" title="Set the time step of the current step for all the coefficients (see FunctionCoefficient::set_time_ste..." alt="" coords="252,109,453,137"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="174,83,271,105,265,106,174,88"/>
+</map>

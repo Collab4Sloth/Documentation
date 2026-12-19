@@ -1,0 +1,9 @@
+<map id="SumCoefficient::uses_auxiliary_gradients" name="SumCoefficient::uses_auxiliary_gradients">
+<area shape="rect" id="Node000001" title="True if a variational term reads the gradients of its auxiliary variables." alt="" coords="5,75,169,119"/>
+<area shape="rect" id="Node000002" href="$classFunctionCoefficient.html#af2e0ca5907426edd5d25b374bf1c9b17" title="Construct a new FunctionCoefficient::FunctionCoefficient object." alt="" coords="235,5,396,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="162,72,228,54,223,56,164,77"/>
+<area shape="rect" id="Node000003" href="$classFunctionCoefficient.html#a6503441dcf2513c4deaf8afd86df6f9a" title=" " alt="" coords="239,75,392,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="168,94,226,96,221,98,169,100"/>
+<area shape="rect" id="Node000004" href="$classFunctionCoefficient.html#a8ca46214f9336810e5ff77264303cb73" title="True if a variational coefficient reads the gradients of its auxiliary variables." alt="" coords="217,144,415,189"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="163,117,228,138,223,140,163,123"/>
+</map>

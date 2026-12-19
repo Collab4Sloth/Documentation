@@ -1,0 +1,7 @@
+<map id="ProductCoefficient::eval_batch" name="ProductCoefficient::eval_batch">
+<area shape="rect" id="Node000001" title="Evaluation by batch (see FunctionCoefficient::eval_batch): product rule applied factor after factor,..." alt="" coords="5,36,152,81"/>
+<area shape="rect" id="Node000002" href="$classProductCoefficient.html#a767ddbb9fdb6aece3a4a22bda98f1558" title="Number of variables of the evaluation by batch: the one of the factors, if all of them are evaluated ..." alt="" coords="201,5,362,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="152,45,188,41,182,43,153,50"/>
+<area shape="rect" id="Node000003" href="$classProductCoefficient.html#a575b982fe1d52faee392d51f5bb2cc43" title="Compute the value of the coefficient as a product of the value of coefficients." alt="" coords="200,74,363,102"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="152,66,187,73,181,74,152,72"/>
+</map>

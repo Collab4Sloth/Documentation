@@ -1,0 +1,6 @@
+<map id="SumCoefficient::batch_nb_variables" name="SumCoefficient::batch_nb_variables">
+<area shape="rect" id="Node000001" title="Number of variables of the evaluation by batch: the one of the terms, if all of them are evaluated by..." alt="" coords="214,29,384,74"/>
+<area shape="rect" id="Node000002" href="$classSumCoefficient.html#acf989ec45b3a598fb3bfec3cd8aa3988" title="Evaluation by batch (see FunctionCoefficient::eval_batch): sum of the outputs of the terms,..." alt="" coords="5,29,166,74"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="195,52,166,54,166,49,201,51"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="119,14,107,10,85,8,66,10,53,15,48,21,50,29,45,28,43,19,50,10,64,5,86,3,109,5,124,14"/>
+</map>

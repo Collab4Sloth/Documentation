@@ -1,0 +1,67 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" title=" " alt="" coords="5,525,215,570"/>
+<area shape="rect" id="Node000001" href="$classSlothNLFormIntegrator.html" title=" " alt="" coords="263,491,448,535"/>
+<area shape="poly" id="edge16_Node000000_Node000001" title=" " alt="" coords="229,529,264,524,260,528,232,533"/>
+<area shape="rect" id="Node000002" href="$classSlothNLFormIntegrator.html" title="Class prodiving common methods to all NLFormIntegrators." alt="" coords="264,560,446,605"/>
+<area shape="poly" id="edge17_Node000000_Node000002" title=" " alt="" coords="229,562,266,568,261,571,232,567"/>
+<area shape="rect" id="Node000003" href="$classAdvectionBoundaryNLFormIntegrator.html" title="Upwinded boundary term of the advection operator on boundary bdr_id:" alt="" coords="499,5,781,50"/>
+<area shape="poly" id="edge18_Node000002_Node000003" title=" " alt="" coords="445,547,446,546,456,528,463,505,471,447,471,378,467,304,464,229,465,160,474,102,482,79,494,61,510,48,507,53,498,64,487,81,479,104,470,161,470,229,473,303,476,378,476,447,469,506,461,530,450,549,449,550"/>
+<area shape="rect" id="Node000005" href="$classAdvectionNLFormIntegrator.html" title="Volume part of the conservative advection term div(v u_c), integrated by parts." alt="" coords="532,75,748,119"/>
+<area shape="poly" id="edge20_Node000002_Node000005" title=" " alt="" coords="444,548,446,546,464,519,475,492,482,466,484,440,478,389,466,338,454,286,450,235,453,209,461,183,474,156,494,130,511,115,534,105,530,109,514,120,498,133,479,159,466,185,458,210,455,235,459,285,471,336,484,388,489,440,487,467,480,494,468,522,450,549,449,551"/>
+<area shape="rect" id="Node000007" href="$classAllenCahnNLFormIntegrator.html" title="Right&#45;hand side of the Allen&#45;Cahn equations (see the TimeDerivative integrator for the left&#45;hand side..." alt="" coords="531,144,749,189"/>
+<area shape="poly" id="edge22_Node000002_Node000007" title=" " alt="" coords="444,548,446,546,461,524,471,502,479,458,476,415,467,373,458,330,455,287,465,243,477,221,494,199,510,185,532,176,529,180,513,190,498,203,482,224,470,245,461,287,463,329,472,371,481,415,484,459,476,503,466,526,450,549,449,551"/>
+<area shape="rect" id="Node000008" href="$classBlockAllenCahnNLFormIntegrator.html" title="Class dedicated to the VF of the AllenCahn equation (splitted form)." alt="" coords="512,213,768,258"/>
+<area shape="poly" id="edge23_Node000002_Node000008" title=" " alt="" coords="444,548,446,546,467,511,474,476,473,442,467,408,462,373,461,338,470,303,494,269,514,255,511,259,498,272,475,306,466,339,467,373,472,407,478,441,480,477,472,513,450,549,449,551"/>
+<area shape="rect" id="Node000009" href="$classCahnHilliardNLFormIntegrator.html" title="Class dedicated to the VF of the RHS of the Cahn&#45;Hilliard equation (splitted form) (see SplitTimeDeri..." alt="" coords="523,283,757,327"/>
+<area shape="poly" id="edge24_Node000002_Node000009" title=" " alt="" coords="444,548,446,546,463,520,470,494,470,468,468,442,465,416,467,390,475,364,494,338,524,319,521,323,498,342,480,366,472,391,471,416,473,442,476,468,475,495,468,522,450,549,448,551"/>
+<area shape="rect" id="Node000010" href="$classDiffusionFluxNLFormIntegrator.html" title="Class dedicated to the VF of an inter&#45;diffusion equation." alt="" coords="521,352,759,397"/>
+<area shape="poly" id="edge25_Node000002_Node000010" title=" " alt="" coords="443,549,446,546,459,529,465,512,468,477,472,442,480,424,494,407,522,391,519,395,498,411,484,427,477,443,474,477,470,513,463,531,450,549,447,552"/>
+<area shape="rect" id="Node000012" href="$classDiffusionNLFormIntegrator.html" title="Nonlinear form integrator for diffusion&#45;type problems." alt="" coords="536,421,744,466"/>
+<area shape="poly" id="edge27_Node000002_Node000012" title=" " alt="" coords="441,550,446,546,461,529,469,511,477,493,494,476,537,457,533,461,498,481,482,496,474,513,466,532,450,550,445,553"/>
+<area shape="rect" id="Node000015" href="$classElasticEnergyNLFormIntegrator.html" title="Nodal (lumped L2) projection q of a mechanical quantity q(u) of a displacement field." alt="" coords="519,491,761,535"/>
+<area shape="poly" id="edge30_Node000002_Node000015" title=" " alt="" coords="460,554,495,545,546,534,542,538,497,550,463,558"/>
+<area shape="rect" id="Node000016" href="$classLatentHeatNLFormIntegrator.html" title="Latent heat contribution for heat transfer equations, with the phase field phi as an auxiliary variab..." alt="" coords="528,560,752,605"/>
+<area shape="poly" id="edge31_Node000002_Node000016" title=" " alt="" coords="461,580,530,581,525,584,464,585"/>
+<area shape="rect" id="Node000017" href="$classLinearElasticityNLFormIntegrator.html" title="Class dedicated to the VF of the linear elasticity equations." alt="" coords="514,629,767,674"/>
+<area shape="poly" id="edge32_Node000002_Node000017" title=" " alt="" coords="461,606,497,614,546,628,541,630,495,620,462,611"/>
+<area shape="rect" id="Node000018" href="$classMeltingBaseNLFormIntegrator.html" title="Base class for melting integrators." alt="" coords="524,699,757,743"/>
+<area shape="poly" id="edge33_Node000002_Node000018" title=" " alt="" coords="392,613,441,650,497,684,528,697,523,699,495,689,438,655,393,618"/>
+<area shape="rect" id="Node000022" href="$classPhaseChangeSourceNLFormIntegrator.html" title="Phase&#45;change contribution to a conservation equation written in chemical potential (grand potential f..." alt="" coords="496,768,784,813"/>
+<area shape="poly" id="edge37_Node000002_Node000022" title=" " alt="" coords="376,615,426,687,459,723,497,753,521,767,516,768,495,758,456,727,422,690,375,621"/>
+<area shape="rect" id="Node000023" href="$classRobinNLFormIntegrator.html" title="Class dedicated to the Robin boundary condition integrator." alt="" coords="546,837,734,882"/>
+<area shape="poly" id="edge38_Node000002_Node000023" title=" " alt="" coords="368,617,388,666,415,722,451,777,473,801,498,823,521,837,549,848,543,849,519,841,494,827,469,805,447,780,410,724,383,668,367,622"/>
+<area shape="rect" id="Node000025" href="$classSourceTermNLFormIntegrator.html" title="Class dedicated to user&#45;defined source terms." alt="" coords="526,907,755,951"/>
+<area shape="poly" id="edge40_Node000002_Node000025" title=" " alt="" coords="363,618,379,680,404,754,421,792,443,829,468,863,498,892,528,912,522,912,494,896,464,866,438,832,417,795,399,756,374,681,362,623"/>
+<area shape="rect" id="Node000026" href="$classSystemEnergyNLFormIntegrator.html" title="Integrator of the energies of the system: SlothNLFormIntegrator::system_energies with the coefficient..." alt="" coords="516,976,764,1021"/>
+<area shape="poly" id="edge41_Node000002_Node000026" title=" " alt="" coords="360,618,372,693,394,785,412,834,434,881,463,924,498,962,519,978,513,978,494,966,459,927,430,883,407,836,389,787,366,694,358,623"/>
+<area shape="rect" id="Node000027" href="$classTimeCHNLFormIntegrator.html" title="Class dedicated to the VF of the time&#45;derivative (eg. LHS of Cahn&#45;Hilliard and Allen&#45;Cahn equations u..." alt="" coords="538,1045,742,1090"/>
+<area shape="poly" id="edge42_Node000002_Node000027" title=" " alt="" coords="357,618,365,705,373,759,385,816,402,875,426,932,458,985,498,1031,517,1045,541,1057,535,1057,514,1050,494,1035,453,988,422,934,397,877,379,817,367,760,360,706,356,623"/>
+<area shape="rect" id="Node000028" href="$classTimeNLFormIntegrator.html" title="Class dedicated to the VF of the time&#45;derivative (eg. LHS of Allen&#45;Cahn equation)." alt="" coords="550,1115,731,1159"/>
+<area shape="poly" id="edge43_Node000002_Node000028" title=" " alt="" coords="362,617,382,730,411,875,429,947,450,1012,473,1065,498,1100,522,1117,552,1130,546,1130,519,1122,494,1104,468,1068,445,1014,424,949,406,876,377,731,361,622"/>
+<area shape="rect" id="Node000004" href="$classAdvectionBoundaryCHNLFormIntegrator.html" title="Inflow/outflow boundary term of the advection operator for the split (phi, mu) Cahn&#45;Hilliard formulat..." alt="" coords="852,5,1087,50"/>
+<area shape="poly" id="edge19_Node000003_Node000004" title=" " alt="" coords="796,25,854,26,849,29,798,30"/>
+<area shape="rect" id="Node000006" href="$classSplitAdvectionNLFormIntegrator.html" title="Advection term for the split (phi, mu) Cahn&#45;Hilliard formulation." alt="" coords="846,75,1093,119"/>
+<area shape="poly" id="edge21_Node000005_Node000006" title=" " alt="" coords="763,95,849,96,844,98,765,99"/>
+<area shape="rect" id="Node000011" href="$classMassDiffusionFluxNLFormIntegrator.html" title="Class dedicated to the VF of diffusion flux (gradient of chemical potential) used in mass balance equ..." alt="" coords="832,352,1107,397"/>
+<area shape="poly" id="edge26_Node000010_Node000011" title=" " alt="" coords="774,372,834,373,829,375,776,377"/>
+<area shape="rect" id="Node000013" href="$classFickNLFormIntegrator.html" title="Nonlinear form integrator for the right&#45;hand side of the mass diffusion equation (Fick&#39;s law)." alt="" coords="882,421,1057,466"/>
+<area shape="poly" id="edge28_Node000012_Node000013" title=" " alt="" coords="759,441,884,442,879,445,761,446"/>
+<area shape="rect" id="Node000014" href="$classFourierNLFormIntegrator.html" title="Nonlinear form integrator for the right&#45;hand side of the heat transfer equation (Fourier&#39;s law)." alt="" coords="871,491,1068,535"/>
+<area shape="poly" id="edge29_Node000012_Node000014" title=" " alt="" coords="759,466,873,491,868,493,760,471"/>
+<area shape="rect" id="Node000019" href="$classMeltingCalphadNLFormIntegrator.html" title="Class dedicated to the VF of Calphad melting contribution found in Allen&#45;Cahn&#45;type equations." alt="" coords="841,629,1098,674"/>
+<area shape="poly" id="edge34_Node000018_Node000019" title=" " alt="" coords="764,692,863,673,858,676,766,697"/>
+<area shape="rect" id="Node000020" href="$classMeltingConstantNLFormIntegrator.html" title="Class dedicated to the VF of an ad&#45;hoc constant melting contribution found in Allen&#45;Cahn&#45;type equatio..." alt="" coords="839,699,1100,743"/>
+<area shape="poly" id="edge35_Node000018_Node000020" title=" " alt="" coords="771,718,841,720,836,722,773,724"/>
+<area shape="rect" id="Node000021" href="$classMeltingTemperatureNLFormIntegrator.html" title="Class dedicated to the VF of an ad&#45;hoc temperature melting contribution found in Allen&#45;Cahn&#45;type equa..." alt="" coords="860,768,1079,813"/>
+<area shape="poly" id="edge36_Node000018_Node000021" title=" " alt="" coords="764,744,863,767,858,768,765,750"/>
+<area shape="rect" id="Node000024" href="$classNeumannNLFormIntegrator.html" title="Class dedicated to the Neumann boundary condiiton integrator." alt="" coords="862,837,1077,882"/>
+<area shape="poly" id="edge39_Node000023_Node000024" title=" " alt="" coords="749,857,864,859,859,860,750,862"/>
+<area shape="rect" id="Node000029" href="$classGrandPotentialTimeNLFormIntegrator.html" title="Time derivative of the grand&#45;potential model." alt="" coords="862,1011,1077,1055"/>
+<area shape="poly" id="edge44_Node000028_Node000029" title=" " alt="" coords="745,1114,783,1100,807,1083,831,1065,859,1057,864,1055,834,1070,810,1087,786,1105,746,1119"/>
+<area shape="rect" id="Node000030" href="$classHeatTimeNLFormIntegrator.html" title="Class dedicated to the VF of the time&#45;derivativefor heat transfer equation." alt="" coords="862,1080,1077,1125"/>
+<area shape="poly" id="edge45_Node000028_Node000030" title=" " alt="" coords="746,1123,864,1113,859,1114,747,1129"/>
+<area shape="rect" id="Node000031" href="$classMassTimeNLFormIntegrator.html" title="Class dedicated to the VF of the time derivative of a conserved species, chi(u, aux) du/dt,..." alt="" coords="861,1149,1078,1194"/>
+<area shape="poly" id="edge46_Node000028_Node000031" title=" " alt="" coords="746,1145,863,1160,858,1160,746,1151"/>
+<area shape="rect" id="Node000032" href="$classRelaxationTimeNLFormIntegrator.html" title="Time derivative with a relaxation time (e.g. LHS of the Allen&#45;Cahn equation tau dphi/dt = &#45; dF/dphi):..." alt="" coords="843,1219,1096,1263"/>
+<area shape="poly" id="edge47_Node000028_Node000032" title=" " alt="" coords="714,1163,833,1204,876,1218,871,1218,832,1209,714,1168"/>
+</map>

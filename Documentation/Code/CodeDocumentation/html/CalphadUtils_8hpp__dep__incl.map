@@ -1,0 +1,22 @@
+<map id="CalphadUtils.hpp" name="CalphadUtils.hpp">
+<area shape="rect" id="Node000001" title="Class of methods usefull for to compute equilibrium state object." alt="" coords="430,5,571,33"/>
+<area shape="rect" id="Node000002" href="$AnalyticalIdealSolution_8hpp.html" title="Analytical thermodynamic description for an ideal solution." alt="" coords="5,157,215,184"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="430,39,366,59,295,83,206,123,135,158,132,154,204,118,293,79,364,54,435,36"/>
+<area shape="rect" id="Node000004" href="$CalphadBase_8hpp.html" title="Base class for Calphad objets." alt="" coords="306,81,448,109"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="463,43,400,83,397,78,468,40"/>
+<area shape="rect" id="Node000005" href="$CalphadInformedNeuralNetwork_8hpp.html" title="Calphad&#45;informed neuronal network used to predict Calphad contributions." alt="" coords="487,157,765,184"/>
+<area shape="poly" id="edge10_Node000001_Node000005" title=" " alt="" coords="522,42,618,156,612,156,520,47"/>
+<area shape="rect" id="Node000008" href="$KKS_8hpp.html" title="All needed for Calphad calculation including KKS model." alt="" coords="612,232,693,260"/>
+<area shape="poly" id="edge11_Node000001_Node000008" title=" " alt="" coords="586,35,638,52,691,76,740,110,761,131,779,155,784,170,782,184,775,196,762,207,730,224,694,237,693,232,728,220,759,203,771,193,777,182,779,171,774,158,757,135,737,115,689,81,636,57,586,40"/>
+<area shape="rect" id="Node000003" href="$sloth_8hpp.html" title="List of SLOTH header files." alt="" coords="267,308,353,336"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="140,191,295,306,290,309,138,196"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="313,115,159,159,157,154,316,111"/>
+<area shape="poly" id="edge9_Node000004_Node000003" title=" " alt="" coords="322,117,300,135,280,158,273,177,270,198,276,240,290,278,304,309,300,307,285,280,270,241,265,198,268,176,276,155,296,131,326,114"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="436,111,584,155,579,157,436,116"/>
+<area shape="rect" id="Node000006" href="$Calphad__problem_8hpp.html" title="Class used to defined a Calphad_Problem objet." alt="" coords="290,157,463,184"/>
+<area shape="poly" id="edge6_Node000004_Node000006" title=" " alt="" coords="378,122,379,157,374,155,375,127"/>
+<area shape="rect" id="Node000007" href="$ListProblems_8hpp.html" title=" " alt="" coords="298,232,439,260"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="375,198,372,233,368,230,372,202"/>
+<area shape="poly" id="edge8_Node000007_Node000003" title=" " alt="" coords="351,271,322,310,319,305,346,274"/>
+<area shape="poly" id="edge12_Node000008_Node000003" title=" " alt="" coords="600,259,354,314,353,309,594,259"/>
+</map>

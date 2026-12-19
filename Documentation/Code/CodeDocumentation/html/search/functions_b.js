@@ -1,0 +1,27 @@
+var searchData=
+[
+  ['make_5fmemory_5fcheckpoint_0',['make_memory_checkpoint',['../classUtilsForDebug.html#a0c9e6647080f12e92de0b323cc9af38c',1,'UtilsForDebug']]],
+  ['massdiffusionfluxnlformintegrator_1',['MassDiffusionFluxNLFormIntegrator',['../classMassDiffusionFluxNLFormIntegrator.html#a7d5a8f3a774fd4fff3cf4d95c3db44bc',1,'MassDiffusionFluxNLFormIntegrator']]],
+  ['masstimenlformintegrator_2',['MassTimeNLFormIntegrator',['../classMassTimeNLFormIntegrator.html#a7a2359a9b34ddb5236c5b9ef4aac5351',1,'MassTimeNLFormIntegrator']]],
+  ['max_5fauxiliary_5findex_3',['max_auxiliary_index',['../structMeltingCalphadPhaseChangeEval.html#acdb11c7b5aa6c2cfdfa85452e05370ff',1,'MeltingCalphadPhaseChangeEval::max_auxiliary_index()'],['../structMeltingTemperaturePhaseChangeEval.html#aa87e1822b0ca1862a86ee19ef75f6d7a',1,'MeltingTemperaturePhaseChangeEval::max_auxiliary_index()']]],
+  ['maxratio_4',['MaxRatio',['../classBDF2Solver.html#af94a2002970cc805b1ce4653b4009abc',1,'BDF2Solver']]],
+  ['meltingbasenlformintegrator_5',['MeltingBaseNLFormIntegrator',['../classMeltingBaseNLFormIntegrator.html#a3b1b0a3410284069dbfcfade58c291dd',1,'MeltingBaseNLFormIntegrator']]],
+  ['meltingcalphadnlformintegrator_6',['MeltingCalphadNLFormIntegrator',['../classMeltingCalphadNLFormIntegrator.html#a3502ba9a9f429014c021964c1d903175',1,'MeltingCalphadNLFormIntegrator']]],
+  ['meltingconstantnlformintegrator_7',['MeltingConstantNLFormIntegrator',['../classMeltingConstantNLFormIntegrator.html#a19ff7d7edd19bbb74c74c6ac95be41a1',1,'MeltingConstantNLFormIntegrator']]],
+  ['meltingtemperaturenlformintegrator_8',['MeltingTemperatureNLFormIntegrator',['../classMeltingTemperatureNLFormIntegrator.html#a3e94a34f84f48cd517f3753976116253',1,'MeltingTemperatureNLFormIntegrator']]],
+  ['memory_5fcheckpoint_9',['memory_checkpoint',['../classUtilsForDebug.html#a2322f494e26ce6dd564ded58719a9f59',1,'UtilsForDebug']]],
+  ['mesh_5fhas_5fchanged_10',['mesh_has_changed',['../classOperatorBase.html#a7fad9a09499fb5c4aec0ab25f41ca515',1,'OperatorBase']]],
+  ['mfemcoefficient_11',['MfemCoefficient',['../classMfemCoefficient.html#ad2bedeae11602554c433d399d391a6a9',1,'MfemCoefficient']]],
+  ['mfemfilecoefficient_12',['MfemFileCoefficient',['../classMfemFileCoefficient.html#ade39cf8aa4e485cbc6c6434315221481',1,'MfemFileCoefficient::MfemFileCoefficient(::Coefficient coef)'],['../classMfemFileCoefficient.html#a105f98b1df38f08c67cb153aa3f57db9',1,'MfemFileCoefficient::MfemFileCoefficient(::Coefficient coef, const std::vector&lt; mfem::ParGridFunction &gt; &amp;vu)'],['../classMfemFileCoefficient.html#a646899a454c1f20b277084104e8e943d',1,'MfemFileCoefficient::MfemFileCoefficient(::Coefficient coef, std::vector&lt; mfem::ParGridFunction &gt; &amp;&amp;vu)=delete']]],
+  ['mfemfromslothcoefficient_13',['MfemFromSlothCoefficient',['../classMfemFromSlothCoefficient.html#aeb685ad6a96c951e0c134c1b350b5a87',1,'MfemFromSlothCoefficient']]],
+  ['microstructure_14',['Microstructure',['../classMicrostructure.html#a7b740ffd0dd361ae1422dc5990f9e39f',1,'Microstructure']]],
+  ['midpoint_15',['midpoint',['../structQuadRule.html#a75559e0859e00ddf3d067f8219e627e4',1,'QuadRule']]],
+  ['mixture_16',['mixture',['../classMicrostructure.html#a0a4ad8347cc3d1bddb218700afee8ba1',1,'Microstructure']]],
+  ['mixture_5ffunction_17',['mixture_function',['../classMicrostructure.html#ac9ae38c0e022736f19f2ff23c2f5f9c6',1,'Microstructure']]],
+  ['mmap_18',['mmap',['../structPhaseFieldPrivate_1_1mmap.html#a3be4f3d68c43cbb39f631be3d3e2b0d0',1,'PhaseFieldPrivate::mmap']]],
+  ['mode_19',['mode',['../classVelocityField.html#a1e0ab38412679c1830d20bf3db83e126',1,'VelocityField']]],
+  ['monitorsolution_20',['MonitorSolution',['../classNewtonRoundOffController.html#abb1162434be0f07dbbd1b491cfc8e0d2',1,'NewtonRoundOffController']]],
+  ['mpi_5fproblem_21',['MPI_Problem',['../classMPI__Problem.html#a3eb47c56cfbe5679246cfa0110685b49',1,'MPI_Problem']]],
+  ['mult_22',['Mult',['../classPhaseFieldReducedOperator.html#a3ca66ba9df28451a8648e00db03222e1',1,'PhaseFieldReducedOperator::Mult()'],['../classSlothParBlockNonlinearForm.html#a9564cb2ec22de8f588cd96b510bd2135',1,'SlothParBlockNonlinearForm::Mult()'],['../classSteadyOperator.html#ad1e80b5bffcfeedd2c2157fa536f91a1',1,'SteadyOperator::Mult()'],['../classSteadyPhaseFieldReducedOperator.html#a10e9c0ab47cd8bc7917638a56dcf6f3c',1,'SteadyPhaseFieldReducedOperator::Mult()'],['../classTransientOperator.html#a69628506c46b5054247b683739c7d249',1,'TransientOperator::Mult()'],['../classSlothNewtonSolver.html#a75eb865b01a40da1892e405086a54793',1,'SlothNewtonSolver::Mult()']]],
+  ['multivariablemaxamr_23',['MultiVariableMaxAMR',['../classMultiVariableMaxAMR.html#afe8dd3c4af50952dd904b4919f6e1601',1,'MultiVariableMaxAMR::MultiVariableMaxAMR(mfem::ParMesh &amp;mesh, bool is_nc_simplices)'],['../classMultiVariableMaxAMR.html#aae2367056f82000385a14116ae2360d3',1,'MultiVariableMaxAMR::MultiVariableMaxAMR(mfem::ParMesh &amp;mesh, bool is_nc_simplices, const std::vector&lt; std::string &gt; &amp;pilot_names)']]]
+];

@@ -1,0 +1,9 @@
+<map id="toUpperCase" name="toUpperCase">
+<area shape="rect" id="Node000001" title="Put string in uppercase." alt="" coords="249,65,359,93"/>
+<area shape="rect" id="Node000002" href="$classVelocityField.html#a6096b670036a3666a0a5e66f7e1b5097" title="Configure the velocity of a block from its coefficients." alt="" coords="13,5,193,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="245,60,200,47,162,36,162,31,201,42,251,59"/>
+<area shape="rect" id="Node000003" href="$classInterDiffusionCoefficient.html#a99a377a541f3e4caf9e6dd5517607279" title="Get the values of the property." alt="" coords="9,57,197,102"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="230,80,198,82,197,77,236,78"/>
+<area shape="rect" id="Node000004" href="$classInterDiffusionCoefficient.html#a9539e97cca32bd9d570872eef5f43983" title="Construct a new InterDiffusionCoefficient::InterDiffusionCoefficient object." alt="" coords="5,126,201,171"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="250,98,171,128,169,123,245,99"/>
+</map>

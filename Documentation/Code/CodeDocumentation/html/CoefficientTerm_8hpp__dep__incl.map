@@ -1,0 +1,16 @@
+<map id="CoefficientTerm.hpp" name="CoefficientTerm.hpp">
+<area shape="rect" id="Node000001" title="Term of a sum or of a product of FunctionCoefficient objects, with its own scheme." alt="" coords="264,5,424,33"/>
+<area shape="rect" id="Node000002" href="$ProductFunctionCoefficients_8hpp.html" title=" " alt="" coords="94,81,338,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="306,42,240,83,237,78,310,39"/>
+<area shape="rect" id="Node000006" href="$SumFunctionCoefficients_8hpp.html" title=" " alt="" coords="362,81,584,109"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="380,38,453,80,448,81,380,44"/>
+<area shape="rect" id="Node000003" href="$ListCoefficients_8hpp.html" title="List of header files contained in the Coefficients directory." alt="" coords="272,157,429,184"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="253,114,329,156,324,157,252,119"/>
+<area shape="rect" id="Node000005" href="$ProductFunctionCoefficients_8cpp.html" title=" " alt="" coords="5,157,248,184"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="190,117,144,158,141,154,186,120"/>
+<area shape="rect" id="Node000004" href="$sloth_8hpp.html" title="List of SLOTH header files." alt="" coords="308,232,393,260"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="352,198,353,234,348,230,349,202"/>
+<area shape="poly" id="edge6_Node000006_Node000003" title=" " alt="" coords="441,116,373,159,371,154,436,118"/>
+<area shape="rect" id="Node000007" href="$SumFunctionCoefficients_8cpp.html" title="Class defining analytical expression, first and second derivatives of a sum of FunctionCoefficient ob..." alt="" coords="452,157,673,184"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="502,116,549,157,544,156,500,121"/>
+</map>

@@ -1,0 +1,25 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" href="$classFunctionCoefficient.html" title="Base class defining analytical expression, first and second derivatives of a Coefficient." alt="" coords="5,282,159,310"/>
+<area shape="rect" id="Node000001" href="$classAuxiliaryCoefficient.html" title="Coefficient of one variable whose value depends only on auxiliary variables." alt="" coords="207,5,361,50"/>
+<area shape="poly" id="edge5_Node000000_Node000001" title=" " alt="" coords="89,267,105,222,129,168,162,111,205,60,224,48,221,53,209,64,167,114,134,170,110,224,94,268"/>
+<area shape="rect" id="Node000002" href="$classAverageCoefficient.html" title="Average of a FunctionCoefficient g over the segment [u_n, u_{n+1}]." alt="" coords="209,74,358,102"/>
+<area shape="poly" id="edge6_Node000000_Node000002" title=" " alt="" coords="93,267,111,232,135,190,167,149,205,112,229,100,226,104,208,116,171,152,140,193,115,234,98,269"/>
+<area shape="rect" id="Node000003" href="$classConstantCoefficient.html" title="Constant&#45;valued coefficient implementation." alt="" coords="207,126,361,154"/>
+<area shape="poly" id="edge7_Node000000_Node000003" title=" " alt="" coords="100,268,144,216,173,188,205,164,233,152,229,156,208,169,177,192,148,219,104,271"/>
+<area shape="rect" id="Node000004" href="$classFileCoefficient.html" title="FunctionCoefficient defined by a tabulated function read from a CSV file." alt="" coords="225,178,343,206"/>
+<area shape="poly" id="edge8_Node000000_Node000004" title=" " alt="" coords="113,271,157,243,206,216,238,204,234,208,208,221,159,247,117,275"/>
+<area shape="rect" id="Node000005" href="$classFw.html" title="C++ function of the analytical expression." alt="" coords="263,230,304,258"/>
+<area shape="poly" id="edge9_Node000000_Node000005" title=" " alt="" coords="152,275,264,247,261,251,155,280"/>
+<area shape="rect" id="Node000006" href="$classGradientEnergy.html" title="C++ function of the analytical expression." alt="" coords="218,282,350,310"/>
+<area shape="poly" id="edge10_Node000000_Node000006" title=" " alt="" coords="173,293,220,294,216,297,175,298"/>
+<area shape="rect" id="Node000007" href="$classH.html" title="C++ function of the analytical expression." alt="" coords="265,334,303,362"/>
+<area shape="poly" id="edge11_Node000000_Node000007" title=" " alt="" coords="153,311,267,341,262,344,154,317"/>
+<area shape="rect" id="Node000008" href="$classLog.html" title="C++ function of the analytical expression." alt="" coords="260,386,308,414"/>
+<area shape="poly" id="edge12_Node000000_Node000008" title=" " alt="" coords="115,316,159,344,208,371,263,392,258,394,206,375,157,348,116,321"/>
+<area shape="rect" id="Node000009" href="$classProductCoefficient.html" title="Define a product of FunctionCoefficient objects as a FunctionCoefficient." alt="" coords="211,438,357,466"/>
+<area shape="poly" id="edge13_Node000000_Node000009" title=" " alt="" coords="102,319,148,372,177,399,208,423,233,437,228,438,205,427,173,403,144,376,102,324"/>
+<area shape="rect" id="Node000010" href="$classSumCoefficient.html" title="Define a summation of FunctionCoefficient objects as a FunctionCoefficient." alt="" coords="222,490,346,518"/>
+<area shape="poly" id="edge14_Node000000_Node000010" title=" " alt="" coords="96,321,115,357,140,398,171,439,208,475,230,489,225,489,205,479,167,443,135,401,111,360,95,326"/>
+<area shape="rect" id="Node000011" href="$classW.html" title="C++ function of the analytical expression." alt="" coords="265,542,303,570"/>
+<area shape="poly" id="edge15_Node000000_Node000011" title=" " alt="" coords="91,322,109,368,132,423,165,479,186,504,208,527,236,543,267,553,262,553,234,548,205,531,182,508,161,482,127,425,104,370,91,327"/>
+</map>

@@ -1,0 +1,7 @@
+<map id="MfemFromSlothCoefficient::requires_dependencies" name="MfemFromSlothCoefficient::requires_dependencies">
+<area shape="rect" id="Node000001" title="True if the wrapped coefficient may depend on other variables, i.e. if it is neither a constant nor f..." alt="" coords="5,40,210,85"/>
+<area shape="rect" id="Node000002" href="$classMfemFromSlothCoefficient.html#aa0eedb34b114ddd63267369f4db11a21" title="True if the wrapped coefficient is file&#45;based (Scheme::File)." alt="" coords="258,5,462,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="209,46,245,43,240,44,211,51"/>
+<area shape="rect" id="Node000003" href="$classMfemFromSlothCoefficient.html#a22dd6f8ab2e358525b0ba8330831923f" title="True if the wrapped coefficient is a constant." alt="" coords="258,75,462,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="210,74,245,81,239,81,210,79"/>
+</map>

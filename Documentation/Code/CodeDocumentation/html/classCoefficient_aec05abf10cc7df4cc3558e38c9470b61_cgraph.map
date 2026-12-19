@@ -1,0 +1,5 @@
+<map id="Coefficient::Coefficient" name="Coefficient::Coefficient">
+<area shape="rect" id="Node000001" title="Builds a coefficient from a FileCoefficient (scheme is implicitly Scheme::File)." alt="" coords="5,5,179,33"/>
+<area shape="rect" id="Node000002" href="$classCoefficient.html#a5784080d714e15c5622d4eea382ebf28" title="Builds a coefficient from a non&#45;file FunctionCoefficient passed as an rvalue. The object is moved int..." alt="" coords="227,5,400,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="179,17,214,19,208,19,179,22"/>
+</map>

@@ -1,0 +1,7 @@
+<map id="Log::eval_batch" name="Log::eval_batch">
+<area shape="rect" id="Node000001" title="Evaluation at a set of points with the evaluation structure (see eval_at_points)." alt="" coords="5,32,134,60"/>
+<area shape="rect" id="Node000002" href="$EvalAtPoints_8hpp.html#af123b2cb2db2ae0de9bbbd5a14fa336e" title="Evaluates a generated coefficient at npts points." alt="" coords="182,5,300,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="134,33,169,30,164,31,135,38"/>
+<area shape="rect" id="Node000003" href="$classLog.html#a329089bbeb1f371728586419b23a880d" title="Value of Log (see LogEval)." alt="" coords="209,57,273,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="134,53,196,64,190,65,134,58"/>
+</map>

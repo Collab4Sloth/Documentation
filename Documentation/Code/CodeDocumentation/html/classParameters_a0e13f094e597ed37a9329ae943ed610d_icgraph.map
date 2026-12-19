@@ -1,0 +1,58 @@
+<map id="Parameters::Parameters" name="Parameters::Parameters">
+<area shape="rect" id="Node000001" title=" " alt="" coords="728,563,912,591"/>
+<area shape="poly" id="edge34_Node000001_Node000001" title=" " alt="" coords="859,548,846,544,820,542,795,544,782,549,778,554,784,563,779,562,773,554,778,545,794,539,820,537,848,539,864,548"/>
+<area shape="rect" id="Node000002" href="$classParameters.html#ae3b314c5ebc3fde8684b0634b2406da6" title=" " alt="" coords="494,443,673,487"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="780,555,679,502,652,491,652,485,681,497,786,555"/>
+<area shape="rect" id="Node000018" href="$classParameters.html#a42de532cc5e78176aa5295eaf625be94" title="Add a parameter inside a Parameters. If param already exists, the given parameters overwrites the exi..." alt="" coords="496,511,671,539"/>
+<area shape="poly" id="edge31_Node000001_Node000018" title=" " alt="" coords="736,560,650,542,650,537,741,559"/>
+<area shape="rect" id="Node000019" href="$classParameters.html#acbdca27088ed24bd41b70c7773e44050" title="Add two Parameters with a priority given to the second Parameters to overwrite Parameter objets in th..." alt="" coords="496,563,671,591"/>
+<area shape="poly" id="edge32_Node000001_Node000019" title=" " alt="" coords="710,578,672,580,671,574,715,576"/>
+<area shape="rect" id="Node000020" href="$classParameters.html#ac6fe41c4d864f6e68216e9cd62506c70" title="Remove a parameter inside a Parameters if exists." alt="" coords="498,615,668,643"/>
+<area shape="poly" id="edge33_Node000001_Node000020" title=" " alt="" coords="736,596,651,617,649,612,741,594"/>
+<area shape="rect" id="Node000021" href="$classParameters.html#a293df3e5895b71ef112a790983477d0d" title=" " alt="" coords="486,667,680,695"/>
+<area shape="poly" id="edge35_Node000001_Node000021" title=" " alt="" coords="787,598,737,630,681,657,646,669,644,664,679,652,735,625,782,600"/>
+<area shape="poly" id="edge30_Node000002_Node000002" title=" " alt="" coords="620,428,607,424,583,421,561,423,547,428,542,434,543,443,538,441,537,433,544,424,560,418,583,416,609,419,626,427"/>
+<area shape="rect" id="Node000003" href="$classPrecondDSmoother.html#a286f01fb24a1d08cc00950b04e9e0bfc" title="Create preconditioner based of the PreconditionerType and a list of Parameters." alt="" coords="230,5,434,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="577,426,566,352,542,254,524,203,501,153,472,106,436,64,423,53,422,48,440,60,476,103,505,150,529,201,547,253,571,351,582,428"/>
+<area shape="rect" id="Node000005" href="$classPrecondHypreBoomerAMG.html#a9274064ab381792bf2f034344d2d621d" title="Create preconditioner based of the PreconditionerType and a list of Parameters." alt="" coords="228,75,436,119"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="573,427,559,364,533,285,515,244,493,204,467,167,436,134,422,122,421,117,440,130,471,163,497,201,520,242,538,283,564,363,579,428"/>
+<area shape="rect" id="Node000006" href="$classPrecondHypreDiagScale.html#addd6474561b2dc1caef97fbf187bae91" title="Create preconditioner based of the PreconditionerType and a list of Parameters." alt="" coords="238,144,426,189"/>
+<area shape="poly" id="edge6_Node000002_Node000006" title=" " alt="" coords="569,427,551,378,523,317,485,256,462,228,436,203,421,192,420,186,440,199,466,224,489,253,528,315,556,376,574,428"/>
+<area shape="rect" id="Node000007" href="$classPrecondHypreILU.html#a7e7defa37401cea9cac7183a5994b13b" title="Create preconditioner based of the PreconditionerType and a list of Parameters." alt="" coords="235,213,430,258"/>
+<area shape="poly" id="edge8_Node000002_Node000007" title=" " alt="" coords="561,428,540,393,512,350,477,309,436,272,419,261,417,256,440,268,481,305,516,347,545,390,567,429"/>
+<area shape="rect" id="Node000008" href="$classPrecondHypreSmoother.html#aadca5acda7af3396285f385654c24a1b" title="Create preconditioner based of the PreconditionerType and a list of Parameters." alt="" coords="239,283,426,327"/>
+<area shape="poly" id="edge10_Node000002_Node000008" title=" " alt="" coords="548,431,499,386,437,342,414,331,413,325,439,337,502,382,553,431"/>
+<area shape="rect" id="Node000009" href="$classSolverBICGSTAB.html#a088138ab2b4e2295192b98abd8e4eefc" title="Create a iterative solver based of the SolverType and a list of Parameters." alt="" coords="239,352,426,397"/>
+<area shape="poly" id="edge12_Node000002_Node000009" title=" " alt="" coords="508,437,437,412,405,400,403,395,439,406,514,436"/>
+<area shape="rect" id="Node000010" href="$classSolverCG.html#a22bb7e38585bc24764881aa0f5aa200c" title=" " alt="" coords="241,420,424,448"/>
+<area shape="poly" id="edge14_Node000002_Node000010" title=" " alt="" coords="476,453,425,448,424,443,481,451"/>
+<area shape="rect" id="Node000011" href="$classSolverGMRES.html#aea5f0ae2948f5e66d2ef5d508ce61f68" title=" " alt="" coords="248,472,416,517"/>
+<area shape="poly" id="edge16_Node000002_Node000011" title=" " alt="" coords="476,479,418,487,416,482,481,476"/>
+<area shape="rect" id="Node000012" href="$classSolverHypreFGMRES.html#a54588ca870f9439ec8f4bccd7d8615a8" title="Create a iterative solver based of the SolverType and a list of Parameters." alt="" coords="243,541,422,586"/>
+<area shape="poly" id="edge18_Node000002_Node000012" title=" " alt="" coords="497,495,487,502,463,517,439,531,411,543,408,538,437,527,461,512,485,497,502,492"/>
+<area shape="rect" id="Node000013" href="$classSolverHypreGMRES.html#a94293cedbdd903adcd5866ce3554ef10" title="Create a iterative solver based of the SolverType and a list of Parameters." alt="" coords="227,611,438,655"/>
+<area shape="poly" id="edge20_Node000002_Node000013" title=" " alt="" coords="488,498,488,501,471,525,465,550,458,575,440,600,423,612,419,608,436,596,453,573,460,549,466,523,484,498,492,495"/>
+<area shape="rect" id="Node000014" href="$classSolverHyprePCG.html#af4a480332bac2a5014c3e2a84f3403ba" title="Create a iterative solver based of the SolverType and a list of Parameters." alt="" coords="239,680,426,725"/>
+<area shape="poly" id="edge22_Node000002_Node000014" title=" " alt="" coords="490,495,488,501,473,522,466,542,465,584,463,626,456,648,440,670,425,682,422,677,436,666,451,645,458,625,460,584,461,541,469,520,484,498,487,499"/>
+<area shape="rect" id="Node000015" href="$classSolverLBFGS.html#a507c2bb2c75c19d0304b42dc8f9159de" title="Create non linear solver based of the NLSolverType and a list of Parameters." alt="" coords="251,749,414,794"/>
+<area shape="poly" id="edge24_Node000002_Node000015" title=" " alt="" coords="490,496,488,501,469,531,462,560,461,589,465,618,469,648,468,678,460,708,440,739,415,757,412,753,436,735,455,706,463,677,463,648,460,619,456,589,456,559,464,529,484,498,486,499"/>
+<area shape="rect" id="Node000016" href="$classSolverMINRES.html#ace4d6324acb77a33354204e692a2463f" title=" " alt="" coords="245,819,420,863"/>
+<area shape="poly" id="edge26_Node000002_Node000016" title=" " alt="" coords="489,496,488,501,465,540,457,578,458,615,465,653,472,691,473,729,465,768,440,808,421,824,419,819,436,805,460,766,468,729,467,691,460,654,453,616,451,577,460,538,484,498,486,500"/>
+<area shape="rect" id="Node000017" href="$classSolverNewton.html#ac34b1de15feb99f5539ab9007cf37800" title="Create non linear solver based of the NLSolverType and a list of Parameters." alt="" coords="249,888,416,933"/>
+<area shape="poly" id="edge28_Node000002_Node000017" title=" " alt="" coords="489,496,488,501,472,525,461,549,454,573,452,596,455,642,465,688,475,734,479,781,476,804,469,828,457,853,440,877,417,896,415,891,436,874,453,850,464,827,471,803,473,780,470,735,460,689,450,643,446,596,449,572,456,547,467,523,484,498,486,500"/>
+<area shape="rect" id="Node000004" href="$classSlothSolver.html#aa9c78d816c02f2d4ab70af64cb3f7791" title="Create the linear solver depending on SolverType." alt="" coords="5,451,179,479"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="228,62,229,64,190,111,160,165,137,221,121,279,102,382,96,451,91,450,97,381,115,277,132,220,155,162,186,108,225,61,231,57"/>
+<area shape="poly" id="edge5_Node000005_Node000004" title=" " alt="" coords="228,131,229,134,195,171,168,215,146,261,129,308,107,393,97,451,92,450,102,392,124,306,141,259,163,212,191,168,225,130,231,127"/>
+<area shape="poly" id="edge7_Node000006_Node000004" title=" " alt="" coords="230,200,228,203,200,232,175,265,137,337,112,404,99,451,94,450,107,402,132,335,171,262,196,229,225,199,233,195"/>
+<area shape="poly" id="edge9_Node000007_Node000004" title=" " alt="" coords="231,268,228,272,183,317,146,368,118,416,102,452,97,450,114,414,141,365,179,313,225,268,235,264"/>
+<area shape="poly" id="edge11_Node000008_Node000004" title=" " alt="" coords="235,336,228,342,190,369,156,399,107,452,102,450,152,395,187,364,225,337,238,332"/>
+<area shape="poly" id="edge13_Node000009_Node000004" title=" " alt="" coords="244,404,228,411,127,453,124,449,226,407,247,400"/>
+<area shape="poly" id="edge15_Node000010_Node000004" title=" " alt="" coords="223,450,181,456,178,452,227,446"/>
+<area shape="poly" id="edge17_Node000011_Node000004" title=" " alt="" coords="231,484,180,478,178,473,235,481"/>
+<area shape="poly" id="edge19_Node000012_Node000004" title=" " alt="" coords="242,537,226,531,121,482,120,477,228,527,247,535"/>
+<area shape="poly" id="edge21_Node000013_Node000004" title=" " alt="" coords="233,604,225,601,186,572,151,538,104,482,104,477,155,535,189,567,228,596,239,603"/>
+<area shape="poly" id="edge23_Node000014_Node000004" title=" " alt="" coords="230,672,225,670,200,648,178,623,140,569,113,518,99,482,99,476,118,515,145,566,182,619,204,644,228,666,235,671"/>
+<area shape="poly" id="edge25_Node000015_Node000004" title=" " alt="" coords="235,746,225,739,195,708,170,673,131,598,106,529,96,482,96,477,111,527,136,596,174,671,199,705,228,735,241,745"/>
+<area shape="poly" id="edge27_Node000016_Node000004" title=" " alt="" coords="230,811,225,808,190,769,162,724,140,676,123,627,101,539,94,482,95,477,106,538,128,626,145,674,167,721,195,765,229,804,235,812"/>
+<area shape="poly" id="edge29_Node000017_Node000004" title=" " alt="" coords="233,883,225,878,185,829,154,773,131,715,114,656,96,550,93,482,94,477,101,549,120,655,136,713,159,771,190,826,229,874,238,884"/>
+</map>

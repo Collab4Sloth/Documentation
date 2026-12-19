@@ -1,0 +1,20 @@
+var searchData=
+[
+  ['elasticenergydensity_0',['ElasticEnergyDensity',['../namespaceGlossary.html#afdc6c26fe523db4fdd45612aede83418',1,'Glossary']]],
+  ['elem_5fmole_5ffraction_5fby_5fphase_5f_1',['elem_mole_fraction_by_phase_',['../classCalphadBase.html#a0966a137a20b8cbf43a7f357de844020',1,'CalphadBase']]],
+  ['element_5fremoved_5ffrom_5fic_2',['element_removed_from_ic',['../namespaceCalphadDefaultConstant.html#a7bf55ec3d28069a2034b1d090ba12d7c',1,'CalphadDefaultConstant']]],
+  ['element_5fremoved_5ffrom_5fic_5f_3',['element_removed_from_ic_',['../classCalphadBase.html#ab3fbaf3fbe7509fc67cde1a23a4ba5a4',1,'CalphadBase::element_removed_from_ic_'],['../classKKS.html#afd844e42d718bc3fef379cc72f61c2d9',1,'KKS::element_removed_from_ic_']]],
+  ['enable_5fnc_5fmesh_5f_4',['enable_nc_mesh_',['../classSpatialDiscretization.html#afa8d8d5c181895831674fdb1bbea83aa',1,'SpatialDiscretization']]],
+  ['enable_5ftime_5fspecialized_5f_5',['enable_time_specialized_',['../classProblemBase.html#ab88e5d9e3ac4c642ac2e85f1aa3e5ec3',1,'ProblemBase']]],
+  ['energies_5fof_5fphases_5f_6',['energies_of_phases_',['../classCalphadBase.html#a465074d012f80b51f7421062910c57d4',1,'CalphadBase']]],
+  ['enthalpy_7',['Enthalpy',['../namespaceGlossary.html#ab269df2cb92df84db6ee8c1b0ae79b89',1,'Glossary']]],
+  ['eps_8',['eps',['../structLogEval.html#ad3c04f1e938344b56d092c7974838326',1,'LogEval']]],
+  ['error_5fequilibrium_5f_9',['error_equilibrium_',['../classCalphadBase.html#a71146d1cbed4399df0674108a00c260c',1,'CalphadBase']]],
+  ['error_5fmax_10',['error_max',['../namespaceCalphadDefaultConstant.html#aa38015bbb232ebfb13089f0944814a38',1,'CalphadDefaultConstant']]],
+  ['ess_5ftdof_5flist_5f_11',['ess_tdof_list_',['../classOperatorBase.html#abf3bcd0d2da25e5d17f838571a3911ae',1,'OperatorBase']]],
+  ['expected_5flist_5f_12',['expected_list_',['../classDiffusionFluxNLFormIntegrator.html#a88d7018caa9bc9a7756e4b62ffb806f4',1,'DiffusionFluxNLFormIntegrator::expected_list_'],['../classDiffusionNLFormIntegrator.html#a85cd640fd9fa64eed47e23ac478a2ddf',1,'DiffusionNLFormIntegrator::expected_list_'],['../classTimeCHNLFormIntegrator.html#a794296e06732cb39a0a42ed828123672',1,'TimeCHNLFormIntegrator::expected_list_'],['../classTimeNLFormIntegrator.html#af91147d5848bb7a31f976077f4ff17cf',1,'TimeNLFormIntegrator::expected_list_']]],
+  ['explicit_5fgradients_13',['explicit_gradients',['../structSlothNLFormIntegrator_1_1VariationalAtPoints.html#adc41e1bbb20b9c017c7d2ab625ef1b17',1,'SlothNLFormIntegrator::VariationalAtPoints']]],
+  ['explicit_5fvalues_14',['explicit_values',['../structSlothNLFormIntegrator_1_1CoefficientAtPoints.html#a6176dc7ce3337505470140b133e99232',1,'SlothNLFormIntegrator::CoefficientAtPoints::explicit_values'],['../structSlothNLFormIntegrator_1_1VariationalAtPoints.html#a8d5c56de9c69819b312765a4bc73e251',1,'SlothNLFormIntegrator::VariationalAtPoints::explicit_values']]],
+  ['explicittime_5fa_15',['ExplicitTime_A',['../namespaceGlossary.html#abf11aef48499241dcaf8d936719893a8',1,'Glossary']]],
+  ['explicittime_5fb_16',['ExplicitTime_B',['../namespaceGlossary.html#a484644f3a784503702993b317d65bec0',1,'Glossary']]]
+];

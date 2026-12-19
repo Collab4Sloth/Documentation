@@ -1,0 +1,7 @@
+<map id="BDF2Solver::MaxRatio" name="BDF2Solver::MaxRatio">
+<area shape="rect" id="Node000001" title="Maximal ratio dt_n / dt_{n&#45;1}: 1 + sqrt(2) (std::sqrt is not constexpr before C++26)." alt="" coords="419,5,594,33"/>
+<area shape="rect" id="Node000002" href="$classBDF2Solver.html#a24455ee7fcdd3899e5f598d2b1d7271e" title="One BDF2 step (backward Euler if there is no previous state)." alt="" coords="230,5,371,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="400,19,371,22,371,17,406,19"/>
+<area shape="rect" id="Node000003" href="$classSlothBDF2Solver.html#a1cea5f22ffe1ad685ca42dd6340dd5a0" title=" " alt="" coords="5,5,182,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="211,19,182,22,182,17,217,19"/>
+</map>

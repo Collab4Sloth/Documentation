@@ -1,0 +1,9 @@
+<map id="MfemFromSlothCoefficient::is_scalar" name="MfemFromSlothCoefficient::is_scalar">
+<area shape="rect" id="Node000001" title="True if the wrapped coefficient is a constant." alt="" coords="258,75,462,119"/>
+<area shape="rect" id="Node000002" href="$classMfemFromSlothCoefficient.html#a6716cf760a04df3cd97f3562eb562109" title="Evaluate the wrapped coefficient at an integration point." alt="" coords="5,5,210,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="259,71,191,53,191,48,264,69"/>
+<area shape="rect" id="Node000003" href="$classMfemFromSlothCoefficient.html#aa080089779631cb5935e0a83c06bbae1" title="True if the wrapped coefficient may depend on other variables, i.e. if it is neither a constant nor f..." alt="" coords="5,75,210,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="240,98,211,100,210,94,245,96"/>
+<area shape="rect" id="Node000004" href="$classMfemFromSlothCoefficient.html#aa9b58830e6eb0845214dc50ec661de28" title="Set the time of both the mfem::Coefficient and the wrapped SLOTH coefficient." alt="" coords="5,144,210,189"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="264,123,192,146,191,141,259,125"/>
+</map>

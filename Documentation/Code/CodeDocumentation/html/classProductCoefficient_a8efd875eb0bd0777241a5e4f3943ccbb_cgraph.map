@@ -1,0 +1,13 @@
+<map id="ProductCoefficient::eval_variational_batch" name="ProductCoefficient::eval_variational_batch">
+<area shape="rect" id="Node000001" title="Evaluation of a variational product (see FunctionCoefficient::eval_variational_batch): product rule w..." alt="" coords="5,109,187,154"/>
+<area shape="rect" id="Node000002" href="$classProductCoefficient.html#ad3fae7e324010ca33ef4cbb31fb1c7ae" title="True if at least one factor is variational: the product is then evaluated by eval_variational_batch o..." alt="" coords="259,40,406,85"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="174,106,246,87,242,89,175,111"/>
+<area shape="rect" id="Node000005" href="$classProductCoefficient.html#abe195bca81908fe5cdb55b423ce82da9" title="Dimension of the gradients of the variational factors, 0 if there is none." alt="" coords="243,109,422,154"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="187,129,230,131,225,132,187,134"/>
+<area shape="rect" id="Node000006" href="$classProductCoefficient.html#aa92a73f141e777969b3cd0367d076de5" title="Number of variables of the variational factors, 0 if there is none." alt="" coords="235,179,430,223"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="175,152,242,173,236,174,174,157"/>
+<area shape="rect" id="Node000003" href="$classFunctionCoefficient.html#af2e0ca5907426edd5d25b374bf1c9b17" title="Construct a new FunctionCoefficient::FunctionCoefficient object." alt="" coords="478,5,639,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="405,49,465,42,460,43,406,54"/>
+<area shape="rect" id="Node000004" href="$classFunctionCoefficient.html#a6503441dcf2513c4deaf8afd86df6f9a" title=" " alt="" coords="482,75,635,119"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="406,71,470,83,464,83,406,76"/>
+</map>

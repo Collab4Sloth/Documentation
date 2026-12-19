@@ -1,0 +1,5 @@
+<map id="AverageCoefficient::F" name="AverageCoefficient::F">
+<area shape="rect" id="Node000001" title="Value: average of g (Value), g(u_{n+1}) (Gradient)." alt="" coords="203,14,369,42"/>
+<area shape="rect" id="Node000002" href="$classAverageCoefficient.html#ab75fad7b56137334436de62ac8639339" title="Evaluation by batch (see FunctionCoefficient::eval_batch): g evaluated by batch at each point of the ..." alt="" coords="5,5,155,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="185,28,155,30,155,25,190,27"/>
+</map>

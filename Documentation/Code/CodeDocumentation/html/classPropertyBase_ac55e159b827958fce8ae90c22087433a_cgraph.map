@@ -1,0 +1,7 @@
+<map id="PropertyBase::compute" name="PropertyBase::compute">
+<area shape="rect" id="Node000001" title="Compute the variables (properties) as functions of auxiliary variables." alt="" coords="5,44,186,72"/>
+<area shape="rect" id="Node000002" href="$classPropertyBase.html#ab961eb9a43da3fa94de7e979ca8da928" title="Check the consistency of the inputs and outputs of the property problem." alt="" coords="250,5,426,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="186,44,238,40,233,41,187,50"/>
+<area shape="rect" id="Node000003" href="$classPropertyBase.html#aba45b0503317f197f46451799306a119" title="Get the values of the property." alt="" coords="234,74,443,102"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="186,67,221,73,216,73,186,72"/>
+</map>

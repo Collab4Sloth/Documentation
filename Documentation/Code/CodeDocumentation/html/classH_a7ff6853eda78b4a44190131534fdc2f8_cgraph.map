@@ -1,0 +1,7 @@
+<map id="H::eval_batch" name="H::eval_batch">
+<area shape="rect" id="Node000001" title="Evaluation at a set of points with the evaluation structure (see eval_at_points)." alt="" coords="5,32,120,60"/>
+<area shape="rect" id="Node000002" href="$EvalAtPoints_8hpp.html#af123b2cb2db2ae0de9bbbd5a14fa336e" title="Evaluates a generated coefficient at npts points." alt="" coords="168,5,286,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="119,34,155,30,150,32,121,39"/>
+<area shape="rect" id="Node000003" href="$classH.html#aab5ca08f3fd76b725b19495d87189968" title="Value of H (see HEval)." alt="" coords="202,57,252,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="120,52,189,64,184,66,120,57"/>
+</map>

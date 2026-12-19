@@ -1,0 +1,37 @@
+<map id="SlothErrorEstimators.hpp" name="SlothErrorEstimators.hpp">
+<area shape="rect" id="Node000001" title="Base class used to build MFEM (or custom) error estimators at runtime, selected via an ErrorEstimator..." alt="" coords="146,5,343,33"/>
+<area shape="rect" id="Node000002" href="$AMRBase_8hpp.html" title="Base class orchestrating adaptive mesh refinement (AMR): defines the common criteria (error estimator..." alt="" coords="185,81,304,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="245,46,247,81,242,80,244,51"/>
+<area shape="rect" id="Node000003" href="$ListAMR_8hpp.html" title="List of header files contained in the AMR directory." alt="" coords="121,232,232,260"/>
+<area shape="poly" id="edge20_Node000001_Node000003" title=" " alt="" coords="178,40,136,59,89,84,47,116,28,136,13,158,8,173,11,187,20,198,35,208,76,224,123,236,118,239,74,230,33,213,17,202,6,189,3,173,9,155,24,133,43,113,87,79,134,54,181,36"/>
+<area shape="rect" id="Node000014" href="$SlothErrorEstimators_8cpp.html" title="Base class used to build MFEM (or custom) error estimators at runtime, selected via an ErrorEstimator..." alt="" coords="329,81,523,109"/>
+<area shape="poly" id="edge21_Node000001_Node000014" title=" " alt="" coords="291,37,396,80,391,82,291,42"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="240,121,234,154,221,185,206,212,190,233,186,230,202,209,217,183,228,153,238,126"/>
+<area shape="rect" id="Node000005" href="$MultiVariableMaxAMR_8hpp.html" title="AMR strategy combining several variables into a single, shared mesh mutation: for each element,..." alt="" coords="282,157,489,184"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="283,113,363,155,358,157,283,119"/>
+<area shape="rect" id="Node000006" href="$ProblemBase_8hpp.html" title="Base class for building Problems." alt="" coords="513,157,656,184"/>
+<area shape="poly" id="edge6_Node000002_Node000006" title=" " alt="" coords="319,110,526,155,521,157,319,115"/>
+<area shape="rect" id="Node000013" href="$SingleVariableAMR_8hpp.html" title="AMR strategy driven by a single, designated variable: error estimation, refinement and derefinement d..." alt="" coords="23,157,207,184"/>
+<area shape="poly" id="edge18_Node000002_Node000013" title=" " alt="" coords="207,119,140,158,136,154,210,115"/>
+<area shape="rect" id="Node000004" href="$sloth_8hpp.html" title="List of SLOTH header files." alt="" coords="531,384,616,411"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="226,263,541,381,537,385,225,268"/>
+<area shape="poly" id="edge5_Node000005_Node000003" title=" " alt="" coords="332,191,215,234,213,229,336,188"/>
+<area shape="rect" id="Node000007" href="$Calphad__problem_8hpp.html" title="Class used to defined a Calphad_Problem objet." alt="" coords="256,232,430,260"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="524,190,387,234,385,229,529,188"/>
+<area shape="rect" id="Node000009" href="$MPIProblem_8hpp.html" title="Class used to defined a MPI_Problem objet." alt="" coords="454,232,592,260"/>
+<area shape="poly" id="edge10_Node000006_Node000009" title=" " alt="" coords="566,195,536,234,532,230,562,198"/>
+<area shape="rect" id="Node000010" href="$Problem_8hpp.html" title="Class used to defined a PDE Problem." alt="" coords="808,232,918,260"/>
+<area shape="poly" id="edge12_Node000006_Node000010" title=" " alt="" coords="649,186,816,231,811,232,648,191"/>
+<area shape="rect" id="Node000012" href="$PropertyProblem_8hpp.html" title="Class used to compute primary variables as a function of auxialiary variables." alt="" coords="616,232,785,260"/>
+<area shape="poly" id="edge16_Node000006_Node000012" title=" " alt="" coords="619,190,683,232,677,232,618,196"/>
+<area shape="rect" id="Node000008" href="$ListProblems_8hpp.html" title=" " alt="" coords="503,308,644,336"/>
+<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="399,262,535,307,530,308,399,268"/>
+<area shape="poly" id="edge9_Node000008_Node000004" title=" " alt="" coords="576,350,576,385,572,381,572,353"/>
+<area shape="poly" id="edge11_Node000009_Node000008" title=" " alt="" coords="542,271,567,308,562,307,540,276"/>
+<area shape="poly" id="edge13_Node000010_Node000008" title=" " alt="" coords="799,264,626,310,625,305,794,265"/>
+<area shape="rect" id="Node000011" href="$Time_8hpp.html" title="Main time loop." alt="" coords="769,308,856,336"/>
+<area shape="poly" id="edge14_Node000010_Node000011" title=" " alt="" coords="848,272,823,310,820,305,843,274"/>
+<area shape="poly" id="edge15_Node000011_Node000004" title=" " alt="" coords="758,340,617,386,616,380,753,341"/>
+<area shape="poly" id="edge17_Node000012_Node000008" title=" " alt="" coords="667,267,597,310,595,305,662,269"/>
+<area shape="poly" id="edge19_Node000013_Node000003" title=" " alt="" coords="136,194,168,231,163,232,135,199"/>
+</map>

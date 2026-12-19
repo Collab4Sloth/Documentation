@@ -1,0 +1,59 @@
+<map id="CommonCoefficients.cpp" name="CommonCoefficients.cpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="231,5,422,33"/>
+<area shape="rect" id="Node000002" href="$CommonCoefficients_8hpp.html" title="List of common coefficients." alt="" coords="290,81,565,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="345,31,400,71,395,72,344,36"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="176,157,263,184"/>
+<area shape="poly" id="edge30_Node000001_Node000003" title=" " alt="" coords="318,31,280,83,238,145,234,142,276,79,314,35"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="5,241,69,268"/>
+<area shape="poly" id="edge31_Node000001_Node000004" title=" " alt="" coords="264,35,214,55,164,83,127,117,96,156,52,228,47,226,91,153,123,114,161,79,212,50,268,32"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="144,241,234,268"/>
+<area shape="poly" id="edge32_Node000001_Node000005" title=" " alt="" coords="277,35,236,55,195,83,173,106,159,128,153,153,157,184,175,227,170,227,152,185,148,153,154,126,168,103,191,79,233,50,281,32"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="1064,157,1141,184"/>
+<area shape="poly" id="edge33_Node000001_Node000006" title=" " alt="" coords="399,31,683,83,1046,154,1052,158,1046,157,1044,159,682,89,399,36"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="258,241,312,268"/>
+<area shape="poly" id="edge34_Node000001_Node000007" title=" " alt="" coords="297,35,267,55,229,82,193,117,166,158,162,171,166,183,250,232,245,234,162,186,157,171,161,156,189,113,226,78,264,51,301,32"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="1567,241,1630,268"/>
+<area shape="poly" id="edge35_Node000001_Node000008" title=" " alt="" coords="422,30,749,78,979,111,1158,133,1244,147,1335,166,1437,193,1557,230,1564,235,1558,234,1555,235,1436,198,1334,171,1243,152,1157,138,978,116,749,84,422,36"/>
+<area shape="rect" id="Node000012" href="$FunctionCoefficient_8hpp.html" title="Base class defining analytical expression, first and second derivatives of a Coefficient." alt="" coords="722,157,989,184"/>
+<area shape="poly" id="edge36_Node000001_Node000012" title=" " alt="" coords="386,31,578,78,805,151,800,152,576,84,386,36"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="388,111,272,154,270,149,393,108"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="412,108,353,148,277,187,225,204,183,213,141,221,88,235,82,237,79,233,87,230,140,215,182,208,223,199,275,182,350,144,407,110"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="424,107,405,147,390,168,372,187,239,237,237,233,369,182,386,165,401,144,421,111"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="565,102,791,122,1045,154,1052,157,1046,157,1045,159,791,127,566,108"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="432,107,435,145,432,166,423,186,327,236,325,231,419,183,427,165,430,145,429,111"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="565,102,808,122,920,137,1002,154,1028,168,1053,182,1127,200,1191,208,1249,210,1303,207,1358,205,1416,206,1481,213,1556,230,1565,235,1559,234,1555,235,1480,218,1416,211,1358,210,1303,213,1249,215,1191,214,1126,205,1051,187,1025,173,1000,159,920,142,807,128,566,107"/>
+<area shape="rect" id="Node000009" href="$EvalAtPoints_8hpp.html" title="Evaluation of a generated coefficient at a set of points, on the host or on the device." alt="" coords="387,241,607,268"/>
+<area shape="poly" id="edge8_Node000002_Node000009" title=" " alt="" coords="440,107,458,129,474,156,487,191,495,227,490,224,482,193,469,158,454,132,439,112"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="378,325,469,353"/>
+<area shape="poly" id="edge29_Node000002_Node000011" title=" " alt="" coords="418,108,379,149,352,169,324,187,288,200,249,209,174,222,145,229,126,240,123,246,122,253,134,275,148,287,170,297,229,314,298,324,365,334,360,334,298,330,228,319,168,302,145,291,130,279,117,254,117,244,123,236,143,224,173,217,248,204,287,195,321,182,349,165,375,145,414,111"/>
+<area shape="poly" id="edge11_Node000002_Node000012" title=" " alt="" coords="505,107,766,153,761,154,505,112"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="689,325,750,353"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="533,266,677,321,672,321,532,272"/>
+<area shape="poly" id="edge10_Node000009_Node000011" title=" " alt="" coords="488,268,447,316,444,311,483,270"/>
+<area shape="poly" id="edge13_Node000012_Node000004" title=" " alt="" coords="719,179,449,199,290,214,132,235,85,244,83,239,131,230,289,209,448,193,724,177"/>
+<area shape="poly" id="edge15_Node000012_Node000005" title=" " alt="" coords="719,176,618,184,498,195,371,211,247,235,235,238,233,233,246,230,371,206,497,190,617,179,724,175"/>
+<area shape="poly" id="edge21_Node000012_Node000007" title=" " alt="" coords="719,176,634,184,535,195,432,211,331,235,324,237,322,232,330,230,431,206,534,190,633,179,724,175"/>
+<area shape="poly" id="edge24_Node000012_Node000008" title=" " alt="" coords="990,180,1556,230,1565,235,1559,234,1555,235,990,186"/>
+<area shape="poly" id="edge22_Node000012_Node000010" title=" " alt="" coords="990,180,1090,198,1129,212,1155,230,1163,243,1165,255,1163,267,1155,279,1127,298,1086,313,1036,324,979,332,862,340,766,341,766,336,862,334,978,327,1035,319,1085,308,1125,294,1151,275,1158,265,1160,255,1158,245,1151,234,1127,217,1089,204,990,185"/>
+<area shape="poly" id="edge28_Node000012_Node000011" title=" " alt="" coords="719,180,506,202,420,217,391,225,376,234,369,252,373,273,385,293,401,315,396,313,380,296,368,274,364,252,372,231,389,221,419,212,506,197,724,179"/>
+<area shape="rect" id="Node000013" title=" " alt="" coords="832,241,879,268"/>
+<area shape="poly" id="edge12_Node000012_Node000013" title=" " alt="" coords="857,183,858,227,854,224,854,187"/>
+<area shape="rect" id="Node000014" title=" " alt="" coords="903,241,984,268"/>
+<area shape="poly" id="edge14_Node000012_Node000014" title=" " alt="" coords="871,182,921,231,916,230,869,187"/>
+<area shape="rect" id="Node000015" title=" " alt="" coords="1008,241,1066,268"/>
+<area shape="poly" id="edge16_Node000012_Node000015" title=" " alt="" coords="888,182,998,230,1002,234,997,233,996,235,888,187"/>
+<area shape="rect" id="Node000016" title=" " alt="" coords="1090,241,1141,268"/>
+<area shape="poly" id="edge17_Node000012_Node000016" title=" " alt="" coords="921,182,998,202,1079,230,1084,234,1078,233,1077,235,996,207,920,188"/>
+<area shape="rect" id="Node000017" title=" " alt="" coords="1216,241,1293,268"/>
+<area shape="poly" id="edge18_Node000012_Node000017" title=" " alt="" coords="957,182,1073,202,1198,230,1210,236,1205,235,1196,235,1072,207,957,188"/>
+<area shape="rect" id="Node000018" title=" " alt="" coords="1318,241,1394,268"/>
+<area shape="poly" id="edge19_Node000012_Node000018" title=" " alt="" coords="981,182,1163,205,1245,217,1306,230,1316,235,1311,235,1304,235,1244,223,1162,210,981,188"/>
+<area shape="rect" id="Node000019" title=" " alt="" coords="1418,241,1459,268"/>
+<area shape="poly" id="edge20_Node000012_Node000019" title=" " alt="" coords="990,181,1241,205,1347,218,1407,230,1411,233,1406,233,1406,235,1346,223,1240,210,990,186"/>
+<area shape="rect" id="Node000020" title=" " alt="" coords="1483,241,1543,268"/>
+<area shape="poly" id="edge23_Node000012_Node000020" title=" " alt="" coords="990,181,1288,209,1472,230,1480,234,1475,234,1471,235,1287,214,990,186"/>
+<area shape="rect" id="Node000021" href="$VariationalEval_8hpp.html" title="Evaluation at a set of points of a variational coefficient f(u, grad u)." alt="" coords="632,232,808,277"/>
+<area shape="poly" id="edge25_Node000012_Node000021" title=" " alt="" coords="836,184,770,227,768,222,831,186"/>
+<area shape="poly" id="edge26_Node000021_Node000010" title=" " alt="" coords="722,276,722,311,718,308,718,279"/>
+<area shape="poly" id="edge27_Node000021_Node000011" title=" " alt="" coords="644,277,485,323,484,318,638,278"/>
+</map>

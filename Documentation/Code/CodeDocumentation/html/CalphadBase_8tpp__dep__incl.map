@@ -1,0 +1,17 @@
+<map id="CalphadBase.tpp" name="CalphadBase.tpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="272,5,410,33"/>
+<area shape="rect" id="Node000002" href="$CalphadBase_8hpp.html" title="Base class for Calphad objets." alt="" coords="270,81,412,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="342,46,343,82,338,80,339,51"/>
+<area shape="rect" id="Node000003" href="$AnalyticalIdealSolution_8hpp.html" title="Analytical thermodynamic description for an ideal solution." alt="" coords="5,232,215,260"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="301,118,235,159,129,234,126,230,233,154,305,115"/>
+<area shape="rect" id="Node000004" href="$sloth_8hpp.html" title="List of SLOTH header files." alt="" coords="210,308,295,336"/>
+<area shape="poly" id="edge8_Node000002_Node000004" title=" " alt="" coords="312,117,294,138,280,158,265,199,257,241,254,309,250,306,252,240,260,197,276,155,290,134,308,121"/>
+<area shape="rect" id="Node000005" href="$CalphadInformedNeuralNetwork_8hpp.html" title="Calphad&#45;informed neuronal network used to predict Calphad contributions." alt="" coords="290,157,567,184"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="368,116,416,156,410,156,367,121"/>
+<area shape="rect" id="Node000006" href="$Calphad__problem_8hpp.html" title="Class used to defined a Calphad_Problem objet." alt="" coords="591,157,765,184"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="416,110,620,155,615,157,416,115"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="150,265,230,307,225,308,148,270"/>
+<area shape="rect" id="Node000007" href="$ListProblems_8hpp.html" title=" " alt="" coords="449,232,590,260"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="638,190,548,234,547,229,633,192"/>
+<area shape="poly" id="edge7_Node000007_Node000004" title=" " alt="" coords="460,264,297,311,295,306,454,265"/>
+</map>

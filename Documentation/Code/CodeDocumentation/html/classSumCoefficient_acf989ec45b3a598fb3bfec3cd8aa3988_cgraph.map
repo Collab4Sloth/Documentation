@@ -1,0 +1,8 @@
+<map id="SumCoefficient::eval_batch" name="SumCoefficient::eval_batch">
+<area shape="rect" id="Node000001" title="Evaluation by batch (see FunctionCoefficient::eval_batch): sum of the outputs of the terms,..." alt="" coords="5,36,166,81"/>
+<area shape="poly" id="edge2_Node000001_Node000001" title=" " alt="" coords="45,35,43,26,50,17,64,11,86,9,109,12,124,20,119,21,107,17,85,15,66,17,53,21,48,27,50,36"/>
+<area shape="rect" id="Node000002" href="$classSumCoefficient.html#a61c14d0a68b25f0acb0394dda5f97612" title="Number of variables of the evaluation by batch: the one of the terms, if all of them are evaluated by..." alt="" coords="214,5,384,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="165,44,201,41,195,43,166,49"/>
+<area shape="rect" id="Node000003" href="$classSumCoefficient.html#a3c76f614a73291a7f6ada1ebd9fdcedd" title="Compute the value of the coefficient as a summation of the value of coefficients." alt="" coords="228,74,370,102"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="166,67,215,76,210,76,166,72"/>
+</map>

@@ -1,0 +1,75 @@
+<map id="BoundaryConditions.hpp" name="BoundaryConditions.hpp">
+<area shape="rect" id="Node000001" title="BoundaryConditions class used to build and manage boundary conditions." alt="" coords="660,5,852,33"/>
+<area shape="rect" id="Node000002" href="$BoundaryConditionsFactory_8hpp.html" title="BoundaryConditions factory to manage boundary conditions." alt="" coords="202,81,443,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="661,38,402,83,400,78,665,34"/>
+<area shape="rect" id="Node000006" href="$OperatorBase_8hpp.html" title="Base class for building Steady and TimeDependent PhaseFieldOperators." alt="" coords="1316,232,1462,260"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="867,29,964,44,1074,69,1189,105,1245,128,1299,154,1325,172,1348,192,1382,233,1377,231,1344,196,1321,176,1296,159,1243,133,1188,110,1073,74,963,49,868,34"/>
+<area shape="rect" id="Node000010" href="$Variable_8hpp.html" title="Variable class used to build and manage variables of model." alt="" coords="702,81,810,109"/>
+<area shape="poly" id="edge11_Node000001_Node000010" title=" " alt="" coords="757,47,758,82,754,79,755,51"/>
+<area shape="rect" id="Node000003" href="$ListFactory_8hpp.html" title="List of Factory used to simplify tests setup." alt="" coords="23,157,148,184"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="264,116,129,158,126,154,267,111"/>
+<area shape="rect" id="Node000004" href="$sloth_8hpp.html" title="List of SLOTH header files." alt="" coords="980,535,1065,563"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="59,198,33,234,13,275,8,321,8,399,10,407,16,415,40,431,79,446,131,460,263,485,420,504,746,531,982,546,977,546,746,536,420,509,262,490,130,465,78,451,38,436,12,419,5,409,3,399,3,320,8,274,28,231,60,193"/>
+<area shape="rect" id="Node000005" href="$tests_8hpp.html" title="Usefull aliases for tests depending on the dimension of space." alt="" coords="43,232,128,260"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="86,198,88,232,83,232,85,203"/>
+<area shape="rect" id="Node000007" href="$SteadyOperator_8hpp.html" title="Steady Operator." alt="" coords="1303,308,1462,336"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="1389,274,1386,309,1382,306,1385,278"/>
+<area shape="rect" id="Node000009" href="$TransientOperator_8hpp.html" title="Transient Operator." alt="" coords="1102,308,1279,336"/>
+<area shape="poly" id="edge9_Node000006_Node000009" title=" " alt="" coords="1342,265,1227,310,1225,305,1337,267"/>
+<area shape="rect" id="Node000008" href="$ListOperators_8hpp.html" title=" " alt="" coords="1118,384,1263,411"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="1337,341,1225,386,1224,381,1332,342"/>
+<area shape="poly" id="edge8_Node000008_Node000004" title=" " alt="" coords="1168,421,1039,537,1036,532,1162,422"/>
+<area shape="poly" id="edge10_Node000009_Node000008" title=" " alt="" coords="1192,349,1193,385,1189,382,1189,353"/>
+<area shape="poly" id="edge49_Node000010_Node000004" title=" " alt="" coords="825,96,1038,113,1168,130,1298,154,1342,160,1386,162,1468,163,1502,169,1529,182,1547,207,1553,245,1553,399,1551,421,1543,438,1531,451,1515,461,1477,474,1433,490,1384,507,1333,521,1231,539,1138,548,1066,551,1066,545,1137,543,1230,534,1332,516,1382,502,1431,484,1475,469,1513,456,1527,447,1538,435,1545,420,1548,399,1548,245,1542,209,1526,187,1500,174,1467,169,1386,167,1341,166,1297,159,1167,135,1037,118,826,102"/>
+<area shape="rect" id="Node000011" href="$AMRBase_8hpp.html" title="Base class orchestrating adaptive mesh refinement (AMR): defines the common criteria (error estimator..." alt="" coords="466,157,585,184"/>
+<area shape="poly" id="edge12_Node000010_Node000011" title=" " alt="" coords="698,115,568,159,566,154,703,113"/>
+<area shape="rect" id="Node000013" href="$MultiVariableMaxAMR_8hpp.html" title="AMR strategy combining several variables into a single, shared mesh mutation: for each element,..." alt="" coords="151,232,358,260"/>
+<area shape="poly" id="edge32_Node000010_Node000013" title=" " alt="" coords="685,107,577,128,454,159,357,197,281,234,278,230,355,192,453,154,576,123,689,104"/>
+<area shape="rect" id="Node000014" href="$ProblemBase_8hpp.html" title="Base class for building Problems." alt="" coords="685,308,827,336"/>
+<area shape="poly" id="edge34_Node000010_Node000014" title=" " alt="" coords="758,122,758,309,754,306,754,126"/>
+<area shape="rect" id="Node000017" href="$MPIProblem_8hpp.html" title="Class used to defined a MPI_Problem objet." alt="" coords="366,384,503,411"/>
+<area shape="poly" id="edge31_Node000010_Node000017" title=" " alt="" coords="742,120,695,189,665,227,631,262,586,301,539,335,459,385,457,381,536,331,583,296,627,258,661,223,691,186,738,124"/>
+<area shape="rect" id="Node000018" href="$Problem_8hpp.html" title="Class used to defined a PDE Problem." alt="" coords="917,384,1027,411"/>
+<area shape="poly" id="edge33_Node000010_Node000018" title=" " alt="" coords="766,121,794,187,812,224,834,258,865,296,898,331,958,384,952,383,895,334,861,300,830,262,808,226,789,189,764,126"/>
+<area shape="rect" id="Node000021" href="$SingleVariableAMR_8hpp.html" title="AMR strategy driven by a single, designated variable: error estimation, refinement and derefinement d..." alt="" coords="433,232,618,260"/>
+<area shape="poly" id="edge35_Node000010_Node000021" title=" " alt="" coords="726,116,547,234,544,230,721,119"/>
+<area shape="rect" id="Node000022" href="$Variables_8hpp.html" title="Variables class used to build and manage variables." alt="" coords="1171,157,1285,184"/>
+<area shape="poly" id="edge36_Node000010_Node000022" title=" " alt="" coords="825,104,1173,159,1168,161,825,110"/>
+<area shape="rect" id="Node000024" href="$postprocessing_8hpp.html" title="Post&#45;processing features." alt="" coords="844,232,999,260"/>
+<area shape="poly" id="edge48_Node000010_Node000024" title=" " alt="" coords="783,116,827,155,910,232,905,232,824,159,782,122"/>
+<area shape="rect" id="Node000012" href="$ListAMR_8hpp.html" title="List of header files contained in the AMR directory." alt="" coords="307,308,418,336"/>
+<area shape="poly" id="edge13_Node000011_Node000012" title=" " alt="" coords="480,193,452,212,423,234,392,273,371,310,367,306,387,270,419,230,449,207,484,190"/>
+<area shape="poly" id="edge15_Node000011_Node000013" title=" " alt="" coords="460,190,304,234,302,229,465,187"/>
+<area shape="poly" id="edge17_Node000011_Node000014" title=" " alt="" coords="562,190,631,230,741,307,736,308,628,235,562,195"/>
+<area shape="poly" id="edge29_Node000011_Node000021" title=" " alt="" coords="527,198,528,233,523,231,524,202"/>
+<area shape="poly" id="edge14_Node000012_Node000004" title=" " alt="" coords="352,348,347,382,349,397,355,410,374,427,399,443,467,470,552,492,646,510,836,533,982,546,977,546,836,538,645,515,550,498,465,475,396,447,370,431,351,413,344,398,342,381,349,352"/>
+<area shape="poly" id="edge16_Node000013_Node000012" title=" " alt="" coords="287,266,346,307,341,308,286,272"/>
+<area shape="rect" id="Node000015" href="$Calphad__problem_8hpp.html" title="Class used to defined a Calphad_Problem objet." alt="" coords="720,384,893,411"/>
+<area shape="poly" id="edge18_Node000014_Node000015" title=" " alt="" coords="775,346,800,384,795,382,773,351"/>
+<area shape="poly" id="edge21_Node000014_Node000017" title=" " alt="" coords="681,341,493,386,492,380,686,339"/>
+<area shape="poly" id="edge23_Node000014_Node000018" title=" " alt="" coords="809,338,936,383,931,383,808,344"/>
+<area shape="rect" id="Node000020" href="$PropertyProblem_8hpp.html" title="Class used to compute primary variables as a function of auxialiary variables." alt="" coords="528,384,696,411"/>
+<area shape="poly" id="edge27_Node000014_Node000020" title=" " alt="" coords="719,342,639,386,636,381,714,344"/>
+<area shape="rect" id="Node000016" href="$ListProblems_8hpp.html" title=" " alt="" coords="736,459,877,487"/>
+<area shape="poly" id="edge19_Node000015_Node000016" title=" " alt="" coords="808,425,809,461,805,457,805,429"/>
+<area shape="poly" id="edge20_Node000016_Node000004" title=" " alt="" coords="860,490,987,535,981,534,859,495"/>
+<area shape="poly" id="edge22_Node000017_Node000016" title=" " alt="" coords="516,412,742,458,737,459,516,418"/>
+<area shape="poly" id="edge24_Node000018_Node000016" title=" " alt="" coords="931,417,837,461,835,456,926,419"/>
+<area shape="rect" id="Node000019" href="$Time_8hpp.html" title="Main time loop." alt="" coords="934,459,1020,487"/>
+<area shape="poly" id="edge25_Node000018_Node000019" title=" " alt="" coords="976,425,978,461,974,457,972,429"/>
+<area shape="poly" id="edge26_Node000019_Node000004" title=" " alt="" coords="995,498,1017,536,1012,533,992,503"/>
+<area shape="poly" id="edge28_Node000020_Node000016" title=" " alt="" coords="661,415,775,459,769,459,661,420"/>
+<area shape="poly" id="edge30_Node000021_Node000012" title=" " alt="" coords="480,268,393,310,390,305,485,265"/>
+<area shape="poly" id="edge47_Node000022_Node000004" title=" " alt="" coords="1300,179,1403,199,1447,213,1476,230,1493,251,1501,271,1503,320,1503,399,1499,416,1488,432,1472,447,1450,460,1395,484,1328,503,1184,531,1066,546,1066,541,1183,526,1326,498,1393,479,1447,455,1468,443,1484,429,1494,414,1497,399,1497,321,1496,272,1489,254,1473,234,1445,218,1401,204,1300,184"/>
+<area shape="poly" id="edge37_Node000022_Node000006" title=" " alt="" coords="1271,188,1363,232,1358,232,1270,194"/>
+<area shape="poly" id="edge40_Node000022_Node000007" title=" " alt="" coords="1248,194,1306,258,1366,308,1361,307,1302,262,1246,199"/>
+<area shape="poly" id="edge41_Node000022_Node000009" title=" " alt="" coords="1223,197,1196,309,1192,306,1219,201"/>
+<area shape="rect" id="Node000023" href="$SlothBDF2Solver_8hpp.html" title="BDF2 for SLOTH problems: history from the variables, extrapolation of the lagged auxiliary variables ..." alt="" coords="1023,232,1190,260"/>
+<area shape="poly" id="edge38_Node000022_Node000023" title=" " alt="" coords="1196,192,1129,234,1127,229,1191,194"/>
+<area shape="poly" id="edge42_Node000022_Node000024" title=" " alt="" coords="1156,189,977,234,976,229,1161,188"/>
+<area shape="poly" id="edge39_Node000023_Node000009" title=" " alt="" coords="1134,268,1178,308,1173,307,1132,273"/>
+<area shape="poly" id="edge46_Node000024_Node000004" title=" " alt="" coords="951,268,1001,317,1024,348,1041,383,1049,426,1047,469,1039,507,1029,537,1026,533,1034,506,1042,468,1044,426,1036,385,1019,351,997,320,950,273"/>
+<area shape="poly" id="edge45_Node000024_Node000014" title=" " alt="" coords="880,266,786,310,784,305,875,268"/>
+<area shape="poly" id="edge43_Node000024_Node000017" title=" " alt="" coords="834,264,757,285,674,310,646,324,617,338,480,386,478,381,615,333,643,319,672,306,756,280,839,263"/>
+<area shape="poly" id="edge44_Node000024_Node000018" title=" " alt="" coords="932,272,970,384,965,382,929,277"/>
+</map>

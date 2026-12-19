@@ -1,0 +1,7 @@
+<map id="AdvectionBoundaryNLFormIntegrator&lt; VARS &gt;" name="AdvectionBoundaryNLFormIntegrator&lt; VARS &gt;">
+<area shape="rect" id="Node000001" title="Upwinded boundary term of the advection operator on boundary bdr_id:" alt="" coords="5,98,288,143"/>
+<area shape="rect" id="Node000003" href="$classAdvectionBoundaryCHNLFormIntegrator.html" title="Inflow/outflow boundary term of the advection operator for the split (phi, mu) Cahn&#45;Hilliard formulat..." alt="" coords="29,191,264,235"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="148,156,149,192,144,189,145,160"/>
+<area shape="rect" id="Node000002" href="$classSlothNLFormIntegrator.html" title="Class prodiving common methods to all NLFormIntegrators." alt="" coords="55,5,238,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="148,63,149,99,144,97,145,68"/>
+</map>

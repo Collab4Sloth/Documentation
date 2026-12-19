@@ -1,0 +1,24 @@
+var searchData=
+[
+  ['var_0',['VAR',['../structTest.html#a1734fd45bef004bbe51e36a88f86da9b',1,'Test::VAR'],['../structTest_3_011_01_4.html#a0b5d3a8ecfd77c3c501f72c31beb1f4e',1,'Test&lt; 1 &gt;::VAR'],['../structTest_3_012_01_4.html#a9abf58be1a52531b26ade0b1d03718a3',1,'Test&lt; 2 &gt;::VAR'],['../structTest_3_013_01_4.html#ab2e95f73811252cd8823247b1b5f3fd0',1,'Test&lt; 3 &gt;::VAR'],['../namespaceSloth1D.html#a13e46cf181d1cfda66b731d9727704f7',1,'Sloth1D::VAR'],['../namespaceSloth2D.html#af7adf715e93a890131f31d5f7efaa414',1,'Sloth2D::VAR'],['../namespaceSloth3D.html#a39fec30d8eb5c2d562a9663bf029c8be',1,'Sloth3D::VAR'],['../namespaceSlothTransient1D.html#a13e46cf181d1cfda66b731d9727704f7',1,'SlothTransient1D::VAR'],['../namespaceSlothTransient2D.html#af7adf715e93a890131f31d5f7efaa414',1,'SlothTransient2D::VAR'],['../namespaceSlothTransient3D.html#a39fec30d8eb5c2d562a9663bf029c8be',1,'SlothTransient3D::VAR'],['../namespaceSlothSteady1D.html#a13e46cf181d1cfda66b731d9727704f7',1,'SlothSteady1D::VAR'],['../namespaceSlothSteady2D.html#af7adf715e93a890131f31d5f7efaa414',1,'SlothSteady2D::VAR'],['../namespaceSlothSteady3D.html#a39fec30d8eb5c2d562a9663bf029c8be',1,'SlothSteady3D::VAR']]],
+  ['variable_5ft_1',['Variable_t',['../classAMRBase.html#af39f73d000125c34e1bc37743de6e02c',1,'AMRBase']]],
+  ['variablestate_2',['VariableState',['../classVariables.html#a62675b937aa5843f324fc58fc2ccc235',1,'Variables']]],
+  ['vars_3',['VARS',['../structTest.html#ae7f9bd03472e5c7949b7d62a94e5df04',1,'Test::VARS'],['../structTest_3_011_01_4.html#ae8afbdd89c61c063d57a88c1e9c929b4',1,'Test&lt; 1 &gt;::VARS'],['../structTest_3_012_01_4.html#a87fc7b482f838aea733051bdf6cbc063',1,'Test&lt; 2 &gt;::VARS'],['../structTest_3_013_01_4.html#a4415bc6824a18c24c063795507c26f4b',1,'Test&lt; 3 &gt;::VARS'],['../namespaceSloth1D.html#a49217d22e4e6bf1969b9456b8926cb73',1,'Sloth1D::VARS'],['../namespaceSloth2D.html#acf2ec80cea626f3e286f3da7a1cefdbb',1,'Sloth2D::VARS'],['../namespaceSloth3D.html#a98b57fca34a8d5a9505aee5cf3616c50',1,'Sloth3D::VARS'],['../namespaceSlothTransient1D.html#a49217d22e4e6bf1969b9456b8926cb73',1,'SlothTransient1D::VARS'],['../namespaceSlothTransient2D.html#acf2ec80cea626f3e286f3da7a1cefdbb',1,'SlothTransient2D::VARS'],['../namespaceSlothTransient3D.html#a98b57fca34a8d5a9505aee5cf3616c50',1,'SlothTransient3D::VARS'],['../namespaceSlothSteady1D.html#a49217d22e4e6bf1969b9456b8926cb73',1,'SlothSteady1D::VARS'],['../namespaceSlothSteady2D.html#acf2ec80cea626f3e286f3da7a1cefdbb',1,'SlothSteady2D::VARS'],['../namespaceSlothSteady3D.html#a98b57fca34a8d5a9505aee5cf3616c50',1,'SlothSteady3D::VARS']]],
+  ['vartype_4',['VarType',['../structDynamicProblems.html#a8eff9de6643e86c36c38923b5995dfbe',1,'DynamicProblems::VarType'],['../classCoupling.html#a72b2af68a1bf3c1a92650652feaa6d27',1,'Coupling::VarType'],['../classProblemBase.html#a9ebdea532b1927af323bc2a97e4eadd4',1,'ProblemBase::VarType']]],
+  ['vdouble_5',['vDouble',['../UtilsForData_8hpp.html#a7deb81f32b7381fb0458768353e72f27',1,'UtilsForData.hpp']]],
+  ['vhypreprecond_6',['VHyprePrecond',['../SlothSolver_8hpp.html#a88442e14c9fe78c8cf28cdecf9b4d688',1,'SlothSolver.hpp']]],
+  ['vhypresolver_7',['VHypreSolver',['../SlothSolver_8hpp.html#aab516639911dc3d851c0e1fab1de87e4',1,'SlothSolver.hpp']]],
+  ['vint_8',['vInt',['../UtilsForData_8hpp.html#a5ed3b52120ea537e449a5be5d13a657a',1,'UtilsForData.hpp']]],
+  ['viterativeprecond_9',['VIterativePrecond',['../SlothSolver_8hpp.html#a92f80274032c381ef2d92fc07c8e5b33',1,'SlothSolver.hpp']]],
+  ['viterativesolver_10',['VIterativeSolver',['../SlothSolver_8hpp.html#ac26cfa5c16e80d2e9d578b0292b2b5ec',1,'SlothSolver.hpp']]],
+  ['vnlsolver_11',['VNLSolver',['../SlothSolver_8hpp.html#a9135c1c6d04498e10b4abc490ee9a422',1,'SlothSolver.hpp']]],
+  ['vpreconds_12',['VPreconds',['../SlothSolver_8hpp.html#af8976791a778dfa71c7825f4223fd3db',1,'SlothSolver.hpp']]],
+  ['vsharedmfemsolver_13',['VSharedMFEMSolver',['../SlothSolver_8hpp.html#a9339501c36fa977a2c3f609915114a93',1,'SlothSolver.hpp']]],
+  ['vsolvers_14',['VSolvers',['../SlothSolver_8hpp.html#aa76c81f43aaec73906e7937c6299a52f',1,'SlothSolver.hpp']]],
+  ['vsolvertype_15',['VSolverType',['../SlothSolver_8hpp.html#a06ee52fe8a7f6a257345ba1c1776104b',1,'SlothSolver.hpp']]],
+  ['vstring_16',['vString',['../UtilsForData_8hpp.html#ac972eddc157682f963c86230ecbde42f',1,'UtilsForData.hpp']]],
+  ['vtriplet_17',['vtriplet',['../UtilsForData_8hpp.html#a141bd8d13361e184db9a8a667210b3c7',1,'UtilsForData.hpp']]],
+  ['vtuple2stringdouble_18',['vTuple2StringDouble',['../UtilsForData_8hpp.html#ad3c9567818502076246163aa920bb0b6',1,'UtilsForData.hpp']]],
+  ['vtuplestringint_19',['vTupleStringInt',['../UtilsForData_8hpp.html#a888e4fe3535f19a4f04c0b3ec8687e32',1,'UtilsForData.hpp']]],
+  ['vtuplestringstring_20',['vTupleStringString',['../UtilsForData_8hpp.html#a53c67af2b9d2919c53a3954a72648ee8',1,'UtilsForData.hpp']]]
+];

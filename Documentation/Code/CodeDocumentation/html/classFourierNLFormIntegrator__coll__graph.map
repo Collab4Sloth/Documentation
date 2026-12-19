@@ -1,0 +1,11 @@
+<map id="FourierNLFormIntegrator&lt; VARS &gt;" name="FourierNLFormIntegrator&lt; VARS &gt;">
+<area shape="rect" id="Node000001" title="Nonlinear form integrator for the right&#45;hand side of the heat transfer equation (Fourier&#39;s law)." alt="" coords="122,318,319,362"/>
+<area shape="rect" id="Node000002" href="$classDiffusionNLFormIntegrator.html" title="Nonlinear form integrator for diffusion&#45;type problems." alt="" coords="116,224,325,268"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="222,282,223,319,218,316,219,286"/>
+<area shape="rect" id="Node000003" href="$classSlothNLFormIntegrator.html" title="Class prodiving common methods to all NLFormIntegrators." alt="" coords="5,106,188,151"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="132,159,200,222,195,224,130,164"/>
+<area shape="rect" id="Node000004" href="$classParameters.html" title=" " alt="" coords="47,5,146,33"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="97,46,99,106,94,105,96,51"/>
+<area shape="rect" id="Node000005" href="$classCoefficients.html" title="Class used to manage a collection of Coefficient." alt="" coords="212,114,312,142"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="254,154,230,225,226,222,250,158"/>
+</map>

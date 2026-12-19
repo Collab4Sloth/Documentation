@@ -1,0 +1,5 @@
+<map id="setCoupling" name="setCoupling">
+<area shape="rect" id="Node000001" title="Build a Coupling&lt;PB, PB, ..., PB&gt; (N times) from a std::vector&lt;PB&gt; whose size is only known at runtim..." alt="" coords="5,5,109,33"/>
+<area shape="rect" id="Node000002" href="$CouplingFactory_8hpp.html#a989e618df1a3a14ba9cb657d1199f096" title="Implementation detail of HomogeneousCoupling: expands the index sequence to build the Coupling&lt;PB,..." alt="" coords="157,5,339,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="109,17,144,19,138,19,109,22"/>
+</map>

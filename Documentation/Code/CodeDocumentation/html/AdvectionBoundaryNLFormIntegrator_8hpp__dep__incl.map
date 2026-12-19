@@ -1,0 +1,8 @@
+<map id="AdvectionBoundaryNLFormIntegrator.hpp" name="AdvectionBoundaryNLFormIntegrator.hpp">
+<area shape="rect" id="Node000001" title="Inflow/outflow boundary term of the conservative advection operator div(v u)." alt="" coords="44,5,356,33"/>
+<area shape="rect" id="Node000002" href="$AdvectionBoundaryCHNLFormIntegrator_8hpp.html" title="Inflow/outflow advection boundary term for the split Cahn&#45;Hilliard equations." alt="" coords="5,81,241,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="180,43,145,82,142,78,176,46"/>
+<area shape="rect" id="Node000003" href="$ListIntegrators_8hpp.html" title="List of header files contained in the Integrators directory." alt="" coords="124,174,277,201"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="228,41,244,59,255,80,260,103,255,127,239,154,218,176,215,171,234,151,250,125,255,103,250,82,239,62,226,46"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="155,135,191,173,185,173,153,140"/>
+</map>

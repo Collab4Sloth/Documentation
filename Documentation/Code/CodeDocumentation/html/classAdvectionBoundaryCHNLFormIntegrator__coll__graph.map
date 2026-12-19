@@ -1,0 +1,15 @@
+<map id="AdvectionBoundaryCHNLFormIntegrator&lt; VARS &gt;" name="AdvectionBoundaryCHNLFormIntegrator&lt; VARS &gt;">
+<area shape="rect" id="Node000001" title="Inflow/outflow boundary term of the advection operator for the split (phi, mu) Cahn&#45;Hilliard formulat..." alt="" coords="148,318,384,362"/>
+<area shape="rect" id="Node000002" href="$classAdvectionBoundaryNLFormIntegrator.html" title="Upwinded boundary term of the advection operator on boundary bdr_id:" alt="" coords="125,224,407,268"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="268,282,268,319,264,316,264,286"/>
+<area shape="rect" id="Node000003" href="$classSlothNLFormIntegrator.html" title="Class prodiving common methods to all NLFormIntegrators." alt="" coords="5,106,188,151"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="141,157,237,222,232,224,140,162"/>
+<area shape="rect" id="Node000004" href="$classParameters.html" title=" " alt="" coords="47,5,146,33"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="97,46,99,106,94,105,96,51"/>
+<area shape="rect" id="Node000005" href="$classVelocityField.html" title="Imposed advection velocity of a block, used by the volume (Advection, SplitAdvection) and boundary (A..." alt="" coords="212,114,320,142"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="267,155,268,224,263,222,264,160"/>
+<area shape="rect" id="Node000006" href="$classCoefficient.html" title="Base class definining a coefficient from an analytical formula." alt="" coords="343,114,436,142"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="376,154,340,202,308,225,305,221,336,198,372,157"/>
+<area shape="rect" id="Node000007" href="$classSlothBaseCoefficient.html" title="Base class defining a coefficient from an analytical formula." alt="" coords="309,5,470,33"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="391,46,392,115,387,113,388,51"/>
+</map>

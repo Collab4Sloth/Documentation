@@ -1,0 +1,5 @@
+<map id="MfemFromSlothCoefficient::SetTime" name="MfemFromSlothCoefficient::SetTime">
+<area shape="rect" id="Node000001" title="Set the time of both the mfem::Coefficient and the wrapped SLOTH coefficient." alt="" coords="5,5,210,50"/>
+<area shape="rect" id="Node000002" href="$classMfemFromSlothCoefficient.html#a22dd6f8ab2e358525b0ba8330831923f" title="True if the wrapped coefficient is a constant." alt="" coords="258,5,462,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="210,25,245,27,239,28,210,30"/>
+</map>

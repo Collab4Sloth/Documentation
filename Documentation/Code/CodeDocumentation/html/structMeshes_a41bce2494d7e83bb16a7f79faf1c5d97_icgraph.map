@@ -1,0 +1,33 @@
+<map id="Meshes::from" name="Meshes::from">
+<area shape="rect" id="Node000001" title=" " alt="" coords="430,364,544,391"/>
+<area shape="rect" id="Node000002" href="$structspecialized__spatial__constructor_3_01T_00_011_01_4.html#a0f6beaf0e509aa4f32c14a2d0bde719c" title="Build a one&#45;dimensional mesh by using MFEM inline methods." alt="" coords="218,5,376,67"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="480,347,471,294,454,223,424,148,404,113,380,81,370,70,370,65,384,77,408,110,429,146,459,221,477,292,485,349"/>
+<area shape="rect" id="Node000004" href="$structspecialized__spatial__constructor_3_01T_00_012_01_4.html#a77d91e941542bd86f6d5217f492edfc0" title="Build a two&#45;dimensional mesh by using MFEM inline methods." alt="" coords="218,91,376,152"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="476,348,463,310,443,261,415,211,380,166,369,156,368,150,384,162,420,208,448,259,468,308,481,349"/>
+<area shape="rect" id="Node000006" href="$structspecialized__spatial__constructor_3_01T_00_013_01_4.html#afd17da382ae449afd05fd27fdadeb35f" title="Build a three&#45;dimensional mesh by using MFEM inline methods." alt="" coords="218,176,376,238"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="466,350,430,302,380,252,366,241,366,236,384,247,434,299,472,351"/>
+<area shape="rect" id="Node000008" href="$structspecialized__spatial__constructor_3_01T_00_011_01_4.html#a8f4b2c4f08159de8b171c3bdf1b42baf" title="Build a periodic one&#45;dimensional mesh by using MFEM inline methods." alt="" coords="212,261,382,323"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="438,358,367,326,367,321,443,356"/>
+<area shape="rect" id="Node000010" href="$structspecialized__spatial__constructor_3_01T_00_012_01_4.html#ad3325953d0cc8653545afc6cd2e86289" title="Build a periodic two&#45;dimensional mesh by using MFEM inline methods." alt="" coords="212,347,382,408"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="412,379,383,380,382,375,417,376"/>
+<area shape="rect" id="Node000012" href="$structspecialized__spatial__constructor_3_01T_00_013_01_4.html#a664c1b450ef4a0caf1630a49f30a7a3d" title="Build a periodic two&#45;dimensional mesh by using MFEM inline methods." alt="" coords="212,432,382,494"/>
+<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="438,400,369,434,366,429,443,397"/>
+<area shape="rect" id="Node000014" href="$structspecialized__spatial__constructor_3_01T_00_011_01_4.html#a3e4c25ea53097f7c2269e44d79d1fb43" title="operator() specialized for a mesh built from GMSH file" alt="" coords="218,517,376,579"/>
+<area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="471,403,434,456,384,508,368,519,365,515,380,503,430,453,467,406"/>
+<area shape="rect" id="Node000015" href="$structspecialized__spatial__constructor_3_01T_00_012_01_4.html#a6d5f1ce0d3af7c34d92465ca380772d8" title="operator() specialized for a mesh built from GMSH file" alt="" coords="218,603,376,664"/>
+<area shape="poly" id="edge14_Node000001_Node000015" title=" " alt="" coords="480,404,468,447,448,496,420,547,384,593,370,604,367,600,380,589,415,544,443,494,463,445,477,408"/>
+<area shape="rect" id="Node000016" href="$structspecialized__spatial__constructor_3_01T_00_013_01_4.html#ac821ddb96346f53e756891aa81aec2bd" title="operator() specialized for a mesh built from GMSH file" alt="" coords="218,688,376,750"/>
+<area shape="poly" id="edge15_Node000001_Node000016" title=" " alt="" coords="484,405,477,463,459,534,429,609,408,645,384,678,371,690,369,685,380,674,404,642,424,607,454,532,471,461,481,409"/>
+<area shape="rect" id="Node000003" href="$structspecialized__spatial__constructor_3_01T_00_011_01_4.html#abbc6602d2560e2769281c7399f09cf96" title="operator() specialized for a mesh built from MFEM methods" alt="" coords="5,5,164,67"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="200,38,166,38,163,34,204,34"/>
+<area shape="rect" id="Node000005" href="$structspecialized__spatial__constructor_3_01T_00_012_01_4.html#a462fce6be45c15051dc931b98fc5c4a6" title="operator() specialized for a mesh built from MFEM methods" alt="" coords="5,91,164,152"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="200,123,166,124,163,119,204,120"/>
+<area shape="rect" id="Node000007" href="$structspecialized__spatial__constructor_3_01T_00_013_01_4.html#af81bafebddba3e19319f4e98a1c59175" title="operator() specialized for a mesh built from MFEM methods" alt="" coords="5,176,164,238"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="200,209,166,209,163,205,204,205"/>
+<area shape="rect" id="Node000009" href="$structspecialized__spatial__constructor_3_01T_00_011_01_4.html#ab5d80518ba95311bef31fa6bb92eba3d" title="operator() specialized for a periodic mesh built from MFEM methods" alt="" coords="5,261,164,323"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="194,294,166,294,163,290,198,291"/>
+<area shape="rect" id="Node000011" href="$structspecialized__spatial__constructor_3_01T_00_012_01_4.html#a22019b937d01ac49d51fc489d6c53c17" title="operator() specialized for a periodic mesh built from MFEM methods" alt="" coords="5,347,164,408"/>
+<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="194,379,165,380,163,375,198,376"/>
+<area shape="rect" id="Node000013" href="$structspecialized__spatial__constructor_3_01T_00_013_01_4.html#ae1d86d1f54fdba3804ec077a1f677bc1" title="operator() specialized for a periodic mesh built from MFEM methods" alt="" coords="5,432,164,494"/>
+<area shape="poly" id="edge12_Node000012_Node000013" title=" " alt="" coords="194,464,165,465,163,460,199,461"/>
+</map>

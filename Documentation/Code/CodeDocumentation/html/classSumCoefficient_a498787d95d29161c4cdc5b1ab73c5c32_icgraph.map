@@ -1,0 +1,5 @@
+<map id="SumCoefficient::variational_dimension" name="SumCoefficient::variational_dimension">
+<area shape="rect" id="Node000001" title="Dimension of the gradients of the variational terms, 0 if there is none." alt="" coords="214,5,418,50"/>
+<area shape="rect" id="Node000002" href="$classSumCoefficient.html#ab80a0b5be92175809ffae4de186396cf" title="Evaluation of a variational sum (see FunctionCoefficient::eval_variational_batch)." alt="" coords="5,5,166,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="195,28,166,30,166,25,201,27"/>
+</map>

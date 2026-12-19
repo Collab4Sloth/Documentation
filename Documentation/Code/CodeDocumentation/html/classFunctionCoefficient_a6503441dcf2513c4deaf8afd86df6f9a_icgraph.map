@@ -1,0 +1,19 @@
+<map id="FunctionCoefficient::is_variational" name="FunctionCoefficient::is_variational">
+<area shape="rect" id="Node000001" title=" " alt="" coords="481,144,634,189"/>
+<area shape="rect" id="Node000002" href="$classProductCoefficient.html#ad3fae7e324010ca33ef4cbb31fb1c7ae" title="True if at least one factor is variational: the product is then evaluated by eval_variational_batch o..." alt="" coords="261,5,407,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="521,133,481,99,432,65,408,53,407,47,434,60,484,95,527,133"/>
+<area shape="rect" id="Node000004" href="$classSumCoefficient.html#a57e429fb56499345716c16b4bf879c8d" title="True if at least one term is variational: the sum is then evaluated by eval_variational_batch only." alt="" coords="262,75,406,119"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="466,139,406,122,406,116,472,139"/>
+<area shape="rect" id="Node000007" href="$classProductCoefficient.html#a0d4cff7af37fb9aba545a5abb7b12c9d" title="True if a variational factor reads the gradients of its auxiliary variables." alt="" coords="235,144,433,189"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="463,167,434,169,433,164,468,166"/>
+<area shape="rect" id="Node000008" href="$classSumCoefficient.html#a67d15b0831300c33c312ea0f5583c7e0" title="True if a variational term reads the gradients of its auxiliary variables." alt="" coords="252,213,416,258"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="472,193,409,215,408,210,466,194"/>
+<area shape="rect" id="Node000009" href="$classProductCoefficient.html#ab0c0b2a5c3284749597ead78d789d14c" title="True if a variational factor reads the gradients of its explicit variables." alt="" coords="240,283,428,327"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="526,198,484,238,434,273,410,285,408,280,432,268,481,234,521,201"/>
+<area shape="rect" id="Node000003" href="$classProductCoefficient.html#a8efd875eb0bd0777241a5e4f3943ccbb" title="Evaluation of a variational product (see FunctionCoefficient::eval_variational_batch): product rule w..." alt="" coords="5,5,187,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="243,29,188,30,186,25,247,26"/>
+<area shape="rect" id="Node000005" href="$classSumCoefficient.html#ab80a0b5be92175809ffae4de186396cf" title="Evaluation of a variational sum (see FunctionCoefficient::eval_variational_batch)." alt="" coords="16,75,176,119"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="245,98,177,100,176,94,249,96"/>
+<area shape="rect" id="Node000006" href="$classSumCoefficient.html#a08774a1cd4197b8e4c6cf0826260de07" title="True if the sum is variational and all its variational terms are isotropic and not explicit (non&#45;vari..." alt="" coords="24,144,168,189"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="245,124,169,148,167,143,249,120"/>
+</map>

@@ -1,0 +1,318 @@
+<map id="FunctionCoefficient.hpp" name="FunctionCoefficient.hpp">
+<area shape="rect" id="Node000001" title="Base class defining analytical expression, first and second derivatives of a Coefficient." alt="" coords="1820,5,2005,33"/>
+<area shape="rect" id="Node000002" href="$AuxiliaryCoefficient_8hpp.html" title="Coefficient depending only on auxiliary variables, built by an integrator." alt="" coords="2632,459,2817,487"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="2020,29,2111,44,2214,68,2320,104,2372,128,2421,154,2473,191,2522,232,2610,321,2677,402,2718,460,2713,458,2673,405,2606,324,2519,236,2470,195,2418,159,2370,132,2319,109,2213,73,2110,49,2020,34"/>
+<area shape="rect" id="Node000006" href="$AverageCoefficient_8hpp.html" title="Average of a FunctionCoefficient over the segment [u_n, u_{n+1}] computed by a quadrature rule (midpo..." alt="" coords="732,81,912,109"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="1803,30,913,90,912,85,1807,26"/>
+<area shape="rect" id="Node000010" href="$Coefficient_8cpp.html" title="Base class definining a coefficient from an analytical formula." alt="" coords="4250,308,4372,336"/>
+<area shape="poly" id="edge10_Node000001_Node000010" title=" " alt="" coords="2020,19,2213,23,2469,33,2757,50,3047,78,3228,103,3412,132,3764,198,4061,260,4259,308,4254,307,4060,265,3763,203,3411,137,3227,108,3047,84,2757,56,2469,38,2213,28,2021,24"/>
+<area shape="rect" id="Node000011" href="$Coefficient_8hpp.html" title="Base class definining a coefficient from an analytical formula." alt="" coords="5708,232,5832,260"/>
+<area shape="poly" id="edge11_Node000001_Node000011" title=" " alt="" coords="2020,20,2695,33,3684,59,4186,77,4633,99,4980,125,5103,139,5184,154,5213,168,5241,182,5369,211,5498,229,5615,238,5710,244,5705,245,5615,243,5497,234,5368,216,5240,187,5211,173,5182,159,5102,144,4979,130,4632,105,4186,83,3684,64,2695,38,2021,25"/>
+<area shape="rect" id="Node000079" href="$CoefficientTerm_8hpp.html" title="Term of a sum or of a product of FunctionCoefficient objects, with its own scheme." alt="" coords="1549,81,1708,109"/>
+<area shape="poly" id="edge169_Node000001_Node000079" title=" " alt="" coords="1845,38,1680,83,1678,78,1850,36"/>
+<area shape="rect" id="Node000080" href="$ProductFunctionCoefficients_8hpp.html" title=" " alt="" coords="1506,157,1751,184"/>
+<area shape="poly" id="edge217_Node000001_Node000080" title=" " alt="" coords="1877,39,1655,159,1652,154,1872,42"/>
+<area shape="rect" id="Node000081" href="$ProductFunctionCoefficients_8cpp.html" title=" " alt="" coords="1349,232,1591,260"/>
+<area shape="poly" id="edge216_Node000001_Node000081" title=" " alt="" coords="1802,28,1651,49,1584,64,1538,83,1521,98,1507,117,1488,159,1477,200,1473,233,1468,230,1472,199,1483,157,1503,114,1517,95,1535,79,1582,59,1650,44,1807,27"/>
+<area shape="rect" id="Node000082" href="$SumFunctionCoefficients_8hpp.html" title=" " alt="" coords="1207,157,1429,184"/>
+<area shape="poly" id="edge221_Node000001_Node000082" title=" " alt="" coords="1802,22,1726,28,1635,38,1542,56,1451,83,1416,100,1384,120,1334,158,1331,154,1381,116,1414,95,1449,79,1540,51,1635,33,1725,23,1808,20"/>
+<area shape="rect" id="Node000083" href="$SumFunctionCoefficients_8cpp.html" title="Class defining analytical expression, first and second derivatives of a sum of FunctionCoefficient ob..." alt="" coords="1053,232,1273,260"/>
+<area shape="poly" id="edge220_Node000001_Node000083" title=" " alt="" coords="1802,26,1612,45,1502,61,1394,84,1286,105,1243,122,1221,137,1197,158,1184,176,1175,196,1167,234,1162,231,1170,194,1180,173,1193,155,1217,133,1240,117,1284,99,1393,78,1502,56,1612,40,1807,24"/>
+<area shape="rect" id="Node000084" href="$CommonCoefficients_8cpp.html" title=" " alt="" coords="5,308,196,336"/>
+<area shape="poly" id="edge176_Node000001_Node000084" title=" " alt="" coords="1802,22,1539,27,1198,36,865,54,728,67,624,84,512,112,427,143,345,182,242,235,174,274,121,309,117,306,171,269,239,230,343,177,425,138,510,107,623,78,727,62,865,49,1198,31,1539,22,1807,20"/>
+<area shape="rect" id="Node000085" href="$CommonCoefficients_8hpp.html" title="List of common coefficients." alt="" coords="252,232,445,260"/>
+<area shape="poly" id="edge177_Node000001_Node000085" title=" " alt="" coords="1802,22,1557,27,1244,36,940,54,814,67,720,84,614,117,514,159,430,202,372,234,368,230,427,197,512,154,612,112,719,78,814,62,939,49,1243,31,1557,22,1807,20"/>
+<area shape="rect" id="Node000089" href="$ConstantCoefficient_8cpp.html" title="Constant coefficient." alt="" coords="1774,157,1958,184"/>
+<area shape="poly" id="edge187_Node000001_Node000089" title=" " alt="" coords="1894,43,1875,82,1868,122,1867,158,1863,155,1862,121,1870,80,1890,47"/>
+<area shape="rect" id="Node000090" href="$ConstantCoefficient_8hpp.html" title="Constant coefficient." alt="" coords="1885,81,2070,109"/>
+<area shape="poly" id="edge188_Node000001_Node000090" title=" " alt="" coords="1935,42,1969,81,1964,80,1934,47"/>
+<area shape="rect" id="Node000091" href="$SlothBaseCoefficient_8cpp.html" title="Base class definining a coefficient from an analytical formula." alt="" coords="1856,232,2046,260"/>
+<area shape="poly" id="edge218_Node000001_Node000091" title=" " alt="" coords="2019,34,2056,52,2084,79,2094,103,2092,126,2081,149,2064,170,2020,207,1977,234,1975,229,2017,203,2060,166,2077,146,2087,125,2088,104,2080,83,2053,57,2019,40"/>
+<area shape="rect" id="Node000092" href="$SlothBaseCoefficient_8hpp.html" title="Base class definining a coefficient from an analytical formula." alt="" coords="2215,157,2407,184"/>
+<area shape="poly" id="edge219_Node000001_Node000092" title=" " alt="" coords="1983,35,2054,54,2128,79,2218,118,2290,156,2285,156,2215,122,2126,83,2053,59,1984,40"/>
+<area shape="rect" id="Node000093" href="$FileCoefficient_8cpp.html" title="Class defining a FunctionCoefficient from file." alt="" coords="7684,232,7832,260"/>
+<area shape="poly" id="edge206_Node000001_Node000093" title=" " alt="" coords="2020,19,3034,38,3759,55,4503,78,5196,104,6086,139,6975,182,7358,206,7666,230,7686,234,7681,234,7666,235,7357,211,6975,188,6085,145,5195,109,4503,84,3759,61,3034,43,2020,25"/>
+<area shape="rect" id="Node000094" href="$FileCoefficient_8hpp.html" title="Class defining FunctionCoefficient from file." alt="" coords="5022,157,5171,184"/>
+<area shape="poly" id="edge207_Node000001_Node000094" title=" " alt="" coords="2020,20,2791,37,3323,55,3867,78,4205,98,4537,122,5024,163,5019,163,4536,127,4205,104,3867,84,3323,60,2791,43,2021,25"/>
+<area shape="rect" id="Node000095" href="$FunctionCoefficient_8cpp.html" title="Base class defining analytical expression, first and second derivatives of a Coefficient." alt="" coords="5296,81,5478,109"/>
+<area shape="poly" id="edge215_Node000001_Node000095" title=" " alt="" coords="2020,18,2648,23,3591,33,4563,51,4970,63,5278,78,5298,82,5293,82,5278,84,4970,69,4563,56,3591,38,2648,28,2021,24"/>
+<area shape="rect" id="Node000003" href="$MeltingCalphadNLFormIntegrator_8hpp.html" title="NonlinearFormIntegrator for ad&#45;hoc melting term based on temperature." alt="" coords="2193,544,2480,571"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="2650,490,2399,546,2398,540,2645,491"/>
+<area shape="rect" id="Node000005" href="$MeltingTemperatureNLFormIntegrator_8hpp.html" title="NonlinearFormIntegrator for ad&#45;hoc melting term based on temperature." alt="" coords="2504,535,2724,580"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="2697,495,2644,537,2642,532,2692,497"/>
+<area shape="rect" id="Node000004" href="$ListIntegrators_8hpp.html" title="List of header files contained in the Integrators directory." alt="" coords="3189,628,3342,655"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="2443,571,2493,577,2884,612,3192,635,3186,636,2884,617,2492,582,2443,576"/>
+<area shape="poly" id="edge5_Node000005_Node000004" title=" " alt="" coords="2739,577,2990,609,3191,633,3186,633,2989,614,2739,583"/>
+<area shape="rect" id="Node000007" href="$AverageCoefficient_8cpp.html" title="Average of a FunctionCoefficient over the segment [u_n, u_{n+1}] computed by a quadrature rule (midpo..." alt="" coords="606,157,784,184"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="784,118,719,158,716,154,788,115"/>
+<area shape="rect" id="Node000008" href="$ListCoefficients_8hpp.html" title="List of header files contained in the Coefficients directory." alt="" coords="270,459,427,487"/>
+<area shape="poly" id="edge8_Node000006_Node000008" title=" " alt="" coords="823,122,824,245,824,324,821,333,811,342,777,361,666,399,530,434,413,461,410,456,529,429,664,394,775,356,808,338,816,330,819,323,819,245,821,127"/>
+<area shape="rect" id="Node000009" href="$sloth_8hpp.html" title="List of SLOTH header files." alt="" coords="6547,930,6632,958"/>
+<area shape="poly" id="edge9_Node000008_Node000009" title=" " alt="" coords="387,492,425,518,462,551,490,592,499,615,502,640,502,794,502,822,505,844,514,863,532,880,604,888,786,895,1423,908,2321,919,3361,927,5389,937,6549,943,6544,943,5389,942,3361,932,2321,924,1423,914,786,901,603,893,530,885,510,866,500,846,497,822,497,794,497,640,494,617,486,594,458,554,422,522,387,498"/>
+<area shape="poly" id="edge12_Node000011_Node000010" title=" " alt="" coords="5689,252,4373,320,4373,315,5695,251"/>
+<area shape="rect" id="Node000012" href="$Coefficients_8cpp.html" title="Coefficients class used to build and manage a collection of Coefficient." alt="" coords="6482,384,6612,411"/>
+<area shape="poly" id="edge13_Node000011_Node000012" title=" " alt="" coords="5848,249,6048,267,6168,283,6288,305,6353,322,6416,343,6518,383,6513,383,6414,348,6351,328,6287,311,6168,288,6048,272,5848,254"/>
+<area shape="rect" id="Node000013" href="$Coefficients_8hpp.html" title="Coefficients class used to build and manage a collection of Coefficient." alt="" coords="6144,308,6276,336"/>
+<area shape="poly" id="edge14_Node000011_Node000013" title=" " alt="" coords="5848,258,6146,310,6141,309,5847,263"/>
+<area shape="rect" id="Node000024" href="$Variable_8hpp.html" title="Variable class used to build and manage variables of model." alt="" coords="7179,459,7286,487"/>
+<area shape="poly" id="edge164_Node000011_Node000024" title=" " alt="" coords="5848,244,5992,246,6184,254,6400,273,6510,287,6617,305,6684,321,6735,337,6850,381,6883,396,6916,409,6986,427,7057,442,7181,465,7176,465,7056,448,6985,432,6914,414,6881,401,6847,386,6733,342,6683,326,6616,311,6509,292,6400,278,6184,260,5992,251,5848,249"/>
+<area shape="rect" id="Node000039" href="$MfemCoefficient_8cpp.html" title="Built a MFEM Coefficient from a SLOTH Coefficient." alt="" coords="6810,459,6972,487"/>
+<area shape="poly" id="edge151_Node000011_Node000039" title=" " alt="" coords="5848,247,6065,258,6348,282,6491,299,6623,321,6733,349,6778,364,6814,381,6837,399,6858,419,6886,460,6881,458,6854,423,6834,403,6811,386,6776,369,6732,354,6622,327,6491,305,6348,287,6065,264,5848,253"/>
+<area shape="rect" id="Node000040" href="$MfemCoefficient_8hpp.html" title="Built a MFEM Coefficient from a SLOTH Coefficient." alt="" coords="6636,384,6800,411"/>
+<area shape="poly" id="edge152_Node000011_Node000040" title=" " alt="" coords="5847,250,6075,269,6214,285,6353,305,6531,343,6675,383,6669,383,6530,348,6352,311,6213,290,6074,274,5847,255"/>
+<area shape="rect" id="Node000041" href="$SlothNLFormIntegrator_8hpp.html" title="Class prodiving common methods to all NLFormIntegrators." alt="" coords="3973,384,4185,411"/>
+<area shape="poly" id="edge163_Node000011_Node000041" title=" " alt="" coords="5690,253,5453,275,5333,291,5248,311,5236,317,5227,324,5218,332,5204,338,5108,359,4988,372,4850,378,4704,381,4419,381,4296,382,4198,386,4186,387,4186,382,4198,381,4296,377,4419,376,4704,376,4850,373,4987,366,5107,354,5202,333,5215,327,5224,320,5233,312,5246,305,5333,286,5453,270,5695,252"/>
+<area shape="rect" id="Node000055" href="$GrandPotentialTimeNLFormIntegrator_8hpp.html" title="VF of the time derivative of the grand&#45;potential model: d eta/dt for the order parameters and d rho_s..." alt="" coords="5116,535,5330,580"/>
+<area shape="poly" id="edge148_Node000011_Node000055" title=" " alt="" coords="5729,266,5563,349,5460,403,5358,462,5301,500,5251,537,5249,532,5297,496,5355,457,5457,398,5561,344,5724,268"/>
+<area shape="rect" id="Node000072" href="$KKS_8hpp.html" title="All needed for Calphad calculation including KKS model." alt="" coords="1717,308,1798,336"/>
+<area shape="poly" id="edge149_Node000011_Node000072" title=" " alt="" coords="5692,252,1799,322,1799,317,5692,246"/>
+<area shape="rect" id="Node000073" href="$MfemFileCoefficient_8cpp.html" title="Wraps a FileCoefficient as an mfem::Coefficient evaluated at physical points." alt="" coords="7423,384,7610,411"/>
+<area shape="poly" id="edge153_Node000011_Node000073" title=" " alt="" coords="5847,245,6146,246,6562,254,6778,261,6980,272,7154,286,7285,305,7344,321,7402,341,7493,384,7488,383,7400,346,7343,326,7284,311,7153,292,6980,277,6778,266,6562,259,6146,251,5848,250"/>
+<area shape="rect" id="Node000074" href="$MfemFileCoefficient_8hpp.html" title="Wraps a FileCoefficient as an mfem::Coefficient evaluated at physical points." alt="" coords="5002,308,5191,336"/>
+<area shape="poly" id="edge154_Node000011_Node000074" title=" " alt="" coords="5690,256,5210,311,5192,313,5191,307,5210,305,5695,255"/>
+<area shape="rect" id="Node000075" href="$MfemFromSlothCoefficient_8cpp.html" title="Wraps a SLOTH Coefficient, possibly depending on other variables, as an mfem::Coefficient." alt="" coords="6926,384,7160,411"/>
+<area shape="poly" id="edge157_Node000011_Node000075" title=" " alt="" coords="5847,247,6430,266,6733,283,6843,294,6908,305,6945,321,6979,342,7032,384,7026,383,6976,346,6943,326,6906,311,6842,299,6733,289,6430,271,5848,252"/>
+<area shape="rect" id="Node000076" href="$MfemFromSlothCoefficient_8hpp.html" title="Wraps a SLOTH Coefficient, possibly depending on other variables, as an mfem::Coefficient." alt="" coords="7003,308,7238,336"/>
+<area shape="poly" id="edge158_Node000011_Node000076" title=" " alt="" coords="5847,248,6321,269,6967,305,7005,310,7000,311,6967,311,6320,274,5848,253"/>
+<area shape="rect" id="Node000077" href="$VariableSolution_8hpp.html" title="Initial condition and analytical solution of a Variable, whatever the way they are given." alt="" coords="7235,384,7398,411"/>
+<area shape="poly" id="edge165_Node000011_Node000077" title=" " alt="" coords="5847,246,6636,265,7046,283,7184,294,7251,306,7273,322,7291,343,7313,384,7309,382,7287,346,7269,326,7249,310,7183,299,7046,288,6636,271,5847,252"/>
+<area shape="rect" id="Node000078" href="$VelocityField_8hpp.html" title="Imposed advection velocity shared by the advection integrators." alt="" coords="4210,384,4348,411"/>
+<area shape="poly" id="edge166_Node000011_Node000078" title=" " alt="" coords="5690,251,5517,271,5413,287,5312,311,5280,325,5248,338,5168,352,5062,364,4806,382,4546,392,4349,398,4349,392,4546,387,4806,377,5062,359,5167,347,5246,333,5278,320,5310,305,5412,282,5516,266,5695,251"/>
+<area shape="poly" id="edge68_Node000013_Node000012" title=" " alt="" coords="6286,337,6489,383,6484,383,6285,342"/>
+<area shape="rect" id="Node000014" href="$AxiCylindricalCoefficient_8hpp.html" title="Built a MFEM Coefficient for AxiCylindricalCoefficient." alt="" coords="2863,384,3082,411"/>
+<area shape="poly" id="edge15_Node000013_Node000014" title=" " alt="" coords="6127,327,3083,396,3082,391,6131,323"/>
+<area shape="rect" id="Node000016" href="$BoundaryConditions_8hpp.html" title="BoundaryConditions class used to build and manage boundary conditions." alt="" coords="6114,384,6306,411"/>
+<area shape="poly" id="edge18_Node000013_Node000016" title=" " alt="" coords="6212,350,6212,385,6208,381,6208,353"/>
+<area shape="rect" id="Node000020" href="$OperatorBase_8hpp.html" title="Base class for building Steady and TimeDependent PhaseFieldOperators." alt="" coords="6383,628,6530,655"/>
+<area shape="poly" id="edge72_Node000013_Node000020" title=" " alt="" coords="6247,341,6376,409,6405,415,6442,418,6532,422,6617,431,6651,441,6674,457,6688,476,6698,502,6699,519,6696,538,6687,558,6672,582,6650,598,6615,611,6531,631,6530,626,6613,606,6647,593,6668,578,6682,556,6691,536,6694,519,6693,503,6683,478,6671,461,6649,446,6616,436,6531,427,6442,423,6404,420,6374,414,6246,346"/>
+<area shape="rect" id="Node000028" href="$ProblemBase_8hpp.html" title="Base class for building Problems." alt="" coords="6999,703,7141,731"/>
+<area shape="poly" id="edge73_Node000013_Node000028" title=" " alt="" coords="6264,339,6368,381,6391,396,6414,409,6455,422,6492,430,6555,436,6620,441,6701,457,6798,485,6839,504,6887,533,6943,576,6994,624,7062,704,7057,702,6990,627,6940,580,6884,537,6836,508,6796,490,6700,462,6620,446,6555,442,6491,436,6454,428,6411,414,6388,401,6366,386,6263,344"/>
+<area shape="poly" id="edge69_Node000013_Node000039" title=" " alt="" coords="6276,338,6343,357,6414,381,6443,396,6472,409,6610,432,6812,461,6807,461,6609,437,6470,414,6440,401,6411,386,6342,362,6276,343"/>
+<area shape="poly" id="edge70_Node000013_Node000040" title=" " alt="" coords="6291,332,6638,384,6633,384,6291,337"/>
+<area shape="poly" id="edge74_Node000013_Node000041" title=" " alt="" coords="6126,324,5817,329,5342,338,4777,356,4485,369,4198,386,4186,387,4186,382,4198,381,4485,364,4777,350,5342,332,5817,324,6131,323"/>
+<area shape="rect" id="Node000068" href="$SystemEnergyNLFormIntegrator_8hpp.html" title="Integrator computing the energies of the system (no residual, no Jacobian)." alt="" coords="5762,459,6039,487"/>
+<area shape="poly" id="edge146_Node000013_Node000068" title=" " alt="" coords="6161,341,6059,386,5983,426,5922,461,5921,456,5981,421,6057,381,6156,342"/>
+<area shape="rect" id="Node000071" href="$UserIntegrator_8hpp.html" title="Extension point: nonlinear form integrators defined outside the SLOTH kernel." alt="" coords="6007,544,6159,571"/>
+<area shape="poly" id="edge147_Node000013_Node000071" title=" " alt="" coords="6156,342,6127,362,6104,385,6094,405,6086,426,6080,471,6080,512,6083,545,6079,541,6075,512,6074,471,6081,425,6089,403,6100,382,6123,358,6151,343"/>
+<area shape="poly" id="edge17_Node000014_Node000008" title=" " alt="" coords="2845,403,2574,414,1988,425,1531,428,1076,436,807,446,490,462,428,466,426,462,490,457,807,441,1075,431,1531,423,1988,420,2574,409,2850,403"/>
+<area shape="rect" id="Node000015" href="$AxiCylindricalCoefficient_8cpp.html" title="Built a MFEM Coefficient for AxiCylindricalCoefficient." alt="" coords="3406,459,3624,487"/>
+<area shape="poly" id="edge16_Node000014_Node000015" title=" " alt="" coords="3085,411,3420,459,3415,459,3085,417"/>
+<area shape="rect" id="Node000017" href="$BoundaryConditionsFactory_8hpp.html" title="BoundaryConditions factory to manage boundary conditions." alt="" coords="6394,459,6634,487"/>
+<area shape="poly" id="edge19_Node000016_Node000017" title=" " alt="" coords="6280,413,6462,459,6456,458,6279,418"/>
+<area shape="poly" id="edge23_Node000016_Node000020" title=" " alt="" coords="6322,410,6530,437,6647,457,6661,477,6669,504,6665,539,6656,559,6641,581,6622,596,6592,609,6520,630,6519,624,6590,604,6619,591,6637,578,6651,557,6660,537,6664,504,6656,479,6644,462,6529,442,6322,415"/>
+<area shape="poly" id="edge29_Node000016_Node000024" title=" " alt="" coords="6322,404,7181,468,7176,468,6322,409"/>
+<area shape="rect" id="Node000018" href="$ListFactory_8hpp.html" title="List of Factory used to simplify tests setup." alt="" coords="6183,544,6308,571"/>
+<area shape="poly" id="edge20_Node000017_Node000018" title=" " alt="" coords="6459,491,6289,546,6288,540,6454,492"/>
+<area shape="poly" id="edge21_Node000018_Node000009" title=" " alt="" coords="6271,580,6294,606,6316,639,6332,676,6339,716,6339,794,6345,827,6361,854,6386,877,6416,895,6449,910,6484,921,6550,938,6544,937,6483,926,6448,915,6413,900,6382,881,6357,857,6340,828,6334,794,6334,716,6327,677,6311,641,6290,610,6269,585"/>
+<area shape="rect" id="Node000019" href="$tests_8hpp.html" title="Usefull aliases for tests depending on the dimension of space." alt="" coords="6122,628,6207,655"/>
+<area shape="poly" id="edge22_Node000018_Node000019" title=" " alt="" coords="6224,581,6178,630,6176,625,6220,584"/>
+<area shape="rect" id="Node000021" href="$SteadyOperator_8hpp.html" title="Steady Operator." alt="" coords="6620,703,6779,731"/>
+<area shape="poly" id="edge24_Node000020_Node000021" title=" " alt="" coords="6515,658,6658,703,6653,702,6514,663"/>
+<area shape="rect" id="Node000023" href="$TransientOperator_8hpp.html" title="Transient Operator." alt="" coords="6418,703,6596,731"/>
+<area shape="poly" id="edge27_Node000020_Node000023" title=" " alt="" coords="6475,666,6501,704,6496,702,6473,671"/>
+<area shape="rect" id="Node000022" href="$ListOperators_8hpp.html" title=" " alt="" coords="6434,779,6580,807"/>
+<area shape="poly" id="edge25_Node000021_Node000022" title=" " alt="" coords="6654,736,6542,781,6541,776,6648,737"/>
+<area shape="poly" id="edge26_Node000022_Node000009" title=" " alt="" coords="6523,818,6585,931,6580,928,6520,822"/>
+<area shape="poly" id="edge28_Node000023_Node000022" title=" " alt="" coords="6509,745,6509,780,6505,777,6505,749"/>
+<area shape="poly" id="edge67_Node000024_Node000009" title=" " alt="" coords="7301,476,7452,491,7540,504,7627,520,7708,542,7774,568,7800,584,7819,601,7832,619,7836,640,7836,794,7833,807,7825,818,7792,838,7743,856,7678,872,7512,897,7316,916,7110,929,6913,938,6633,945,6633,940,6913,933,7109,924,7316,911,7511,892,7677,866,7741,851,7790,833,7821,814,7829,804,7831,794,7831,640,7827,622,7815,604,7797,588,7772,573,7706,547,7626,526,7539,509,7451,496,7301,482"/>
+<area shape="rect" id="Node000025" href="$AMRBase_8hpp.html" title="Base class orchestrating adaptive mesh refinement (AMR): defines the common criteria (error estimator..." alt="" coords="7381,544,7500,571"/>
+<area shape="poly" id="edge30_Node000024_Node000025" title=" " alt="" coords="7280,490,7410,543,7405,543,7280,496"/>
+<area shape="rect" id="Node000027" href="$MultiVariableMaxAMR_8hpp.html" title="AMR strategy combining several variables into a single, shared mesh mutation: for each element,..." alt="" coords="7589,628,7796,655"/>
+<area shape="poly" id="edge50_Node000024_Node000027" title=" " alt="" coords="7302,481,7403,500,7459,514,7513,533,7561,554,7607,580,7677,628,7672,626,7604,584,7559,559,7512,537,7458,519,7402,505,7301,486"/>
+<area shape="poly" id="edge52_Node000024_Node000028" title=" " alt="" coords="7191,493,7151,518,7109,548,7070,585,7040,629,7037,648,7041,667,7061,704,7056,702,7036,669,7031,648,7035,627,7066,581,7106,544,7148,514,7186,495"/>
+<area shape="rect" id="Node000031" href="$MPIProblem_8hpp.html" title="Class used to defined a MPI_Problem objet." alt="" coords="7178,779,7316,807"/>
+<area shape="poly" id="edge49_Node000024_Node000031" title=" " alt="" coords="7236,501,7249,780,7245,777,7232,504"/>
+<area shape="rect" id="Node000032" href="$Problem_8hpp.html" title="Class used to defined a PDE Problem." alt="" coords="6655,779,6764,807"/>
+<area shape="poly" id="edge51_Node000024_Node000032" title=" " alt="" coords="7170,492,7119,513,7070,537,7034,562,7007,586,6965,634,6923,683,6895,708,6859,733,6806,761,6754,781,6753,776,6804,756,6856,729,6892,703,6919,679,6961,631,7003,582,7031,558,7067,533,7116,508,7164,493"/>
+<area shape="rect" id="Node000035" href="$SingleVariableAMR_8hpp.html" title="AMR strategy driven by a single, designated variable: error estimation, refinement and derefinement d..." alt="" coords="7330,628,7514,655"/>
+<area shape="poly" id="edge53_Node000024_Node000035" title=" " alt="" coords="7263,494,7313,533,7411,628,7406,626,7309,537,7262,499"/>
+<area shape="rect" id="Node000036" href="$Variables_8hpp.html" title="Variables class used to build and manage variables." alt="" coords="6759,544,6874,571"/>
+<area shape="poly" id="edge54_Node000024_Node000036" title=" " alt="" coords="7166,485,7038,509,6893,538,6862,545,6861,540,6892,532,7037,503,7161,485"/>
+<area shape="rect" id="Node000038" href="$postprocessing_8hpp.html" title="Post&#45;processing features." alt="" coords="7050,628,7205,655"/>
+<area shape="poly" id="edge66_Node000024_Node000038" title=" " alt="" coords="7218,499,7137,630,7134,625,7214,501"/>
+<area shape="rect" id="Node000026" href="$ListAMR_8hpp.html" title="List of header files contained in the AMR directory." alt="" coords="7460,703,7571,731"/>
+<area shape="poly" id="edge31_Node000025_Node000026" title=" " alt="" coords="7481,577,7508,599,7528,627,7534,647,7533,668,7522,705,7519,701,7528,668,7528,648,7523,629,7504,602,7479,582"/>
+<area shape="poly" id="edge33_Node000025_Node000027" title=" " alt="" coords="7496,574,7655,627,7649,627,7495,579"/>
+<area shape="poly" id="edge35_Node000025_Node000028" title=" " alt="" coords="7399,577,7218,658,7103,705,7101,700,7215,653,7394,578"/>
+<area shape="poly" id="edge47_Node000025_Node000035" title=" " alt="" coords="7436,585,7426,629,7423,625,7432,588"/>
+<area shape="poly" id="edge32_Node000026_Node000009" title=" " alt="" coords="7504,743,7483,779,7454,818,7417,855,7374,885,7329,897,7251,907,7036,925,6633,944,6633,939,7036,920,7250,902,7328,892,7371,880,7414,851,7450,814,7478,776,7499,746"/>
+<area shape="poly" id="edge34_Node000027_Node000026" title=" " alt="" coords="7649,661,7547,705,7546,700,7644,662"/>
+<area shape="rect" id="Node000029" href="$Calphad__problem_8hpp.html" title="Class used to defined a Calphad_Problem objet." alt="" coords="6788,779,6962,807"/>
+<area shape="poly" id="edge36_Node000028_Node000029" title=" " alt="" coords="7024,736,6910,781,6909,776,7018,737"/>
+<area shape="poly" id="edge39_Node000028_Node000031" title=" " alt="" coords="7116,735,7218,779,7213,778,7115,740"/>
+<area shape="poly" id="edge41_Node000028_Node000032" title=" " alt="" coords="6993,734,6765,783,6764,778,6987,735"/>
+<area shape="rect" id="Node000034" href="$PropertyProblem_8hpp.html" title="Class used to compute primary variables as a function of auxialiary variables." alt="" coords="6986,779,7154,807"/>
+<area shape="poly" id="edge45_Node000028_Node000034" title=" " alt="" coords="7072,745,7072,780,7068,777,7068,749"/>
+<area shape="rect" id="Node000030" href="$ListProblems_8hpp.html" title=" " alt="" coords="6804,855,6946,882"/>
+<area shape="poly" id="edge37_Node000029_Node000030" title=" " alt="" coords="6877,821,6877,856,6873,852,6873,824"/>
+<area shape="poly" id="edge38_Node000030_Node000009" title=" " alt="" coords="6812,886,6633,934,6633,929,6807,887"/>
+<area shape="poly" id="edge40_Node000031_Node000030" title=" " alt="" coords="7168,810,6942,857,6942,851,7163,810"/>
+<area shape="poly" id="edge42_Node000032_Node000030" title=" " alt="" coords="6754,811,6848,855,6843,854,6753,816"/>
+<area shape="rect" id="Node000033" href="$Time_8hpp.html" title="Main time loop." alt="" coords="6661,855,6748,882"/>
+<area shape="poly" id="edge43_Node000032_Node000033" title=" " alt="" coords="6710,821,6707,856,6704,852,6706,824"/>
+<area shape="poly" id="edge44_Node000033_Node000009" title=" " alt="" coords="6674,890,6611,932,6609,927,6669,892"/>
+<area shape="poly" id="edge46_Node000034_Node000030" title=" " alt="" coords="7024,812,6910,857,6909,852,7018,813"/>
+<area shape="poly" id="edge48_Node000035_Node000026" title=" " alt="" coords="7451,663,7501,704,7496,702,7449,668"/>
+<area shape="poly" id="edge65_Node000036_Node000009" title=" " alt="" coords="6823,585,6826,620,6824,659,6815,698,6805,717,6793,733,6775,748,6755,755,6718,758,6681,761,6663,767,6645,781,6619,817,6604,860,6596,900,6592,932,6588,928,6591,899,6599,858,6615,815,6641,777,6660,763,6680,755,6718,753,6754,750,6772,743,6789,729,6801,714,6810,696,6819,658,6821,620,6819,589"/>
+<area shape="poly" id="edge55_Node000036_Node000020" title=" " alt="" coords="6759,575,6741,582,6524,630,6523,624,6740,577,6753,576"/>
+<area shape="poly" id="edge58_Node000036_Node000021" title=" " alt="" coords="6814,585,6805,622,6787,657,6758,685,6727,705,6725,700,6755,681,6782,654,6800,620,6810,588"/>
+<area shape="poly" id="edge59_Node000036_Node000023" title=" " alt="" coords="6758,575,6657,608,6594,630,6570,647,6549,668,6517,705,6515,701,6545,664,6567,643,6591,625,6655,603,6752,576"/>
+<area shape="rect" id="Node000037" href="$SlothBDF2Solver_8hpp.html" title="BDF2 for SLOTH problems: history from the variables, extrapolation of the lagged auxiliary variables ..." alt="" coords="6605,628,6772,655"/>
+<area shape="poly" id="edge56_Node000036_Node000037" title=" " alt="" coords="6786,579,6710,630,6708,625,6781,581"/>
+<area shape="poly" id="edge60_Node000036_Node000038" title=" " alt="" coords="6881,573,7080,627,7075,627,6881,578"/>
+<area shape="poly" id="edge57_Node000037_Node000023" title=" " alt="" coords="6645,661,6540,705,6539,700,6639,662"/>
+<area shape="poly" id="edge64_Node000038_Node000009" title=" " alt="" coords="7183,658,7246,684,7305,718,7327,738,7341,760,7343,784,7331,808,7309,828,7280,846,7203,876,7108,899,7002,916,6893,929,6790,937,6633,945,6633,939,6790,932,6893,923,7001,911,7107,894,7202,871,7278,841,7306,824,7326,805,7338,783,7336,762,7323,742,7302,723,7244,689,7182,663"/>
+<area shape="poly" id="edge63_Node000038_Node000028" title=" " alt="" coords="7110,667,7081,705,7079,701,7105,669"/>
+<area shape="poly" id="edge61_Node000038_Node000031" title=" " alt="" coords="7148,665,7239,780,7234,777,7146,670"/>
+<area shape="poly" id="edge62_Node000038_Node000032" title=" " alt="" coords="7085,661,6988,706,6931,733,6844,761,6765,782,6765,777,6843,756,6929,729,6986,701,7079,662"/>
+<area shape="poly" id="edge71_Node000040_Node000039" title=" " alt="" coords="6763,415,6863,459,6858,458,6762,420"/>
+<area shape="poly" id="edge117_Node000041_Node000003" title=" " alt="" coords="3955,401,3214,423,2836,440,2700,451,2620,462,2591,474,2563,489,2470,521,2388,546,2386,540,2469,516,2561,485,2589,469,2618,457,2700,445,2836,435,3214,418,3960,401"/>
+<area shape="poly" id="edge109_Node000041_Node000004" title=" " alt="" coords="4201,409,4651,457,4659,473,4652,489,4633,500,4603,509,4513,519,4397,524,4265,525,4013,525,3919,529,3865,538,3850,547,3840,559,3829,571,3812,582,3773,595,3722,605,3595,622,3459,633,3343,640,3343,634,3459,628,3594,617,3721,600,3772,589,3810,577,3826,567,3836,555,3846,543,3864,532,3919,524,4013,520,4265,520,4396,519,4513,514,4602,503,4631,495,4648,485,4653,473,4648,461,4201,414"/>
+<area shape="poly" id="edge119_Node000041_Node000005" title=" " alt="" coords="3955,405,3823,425,3751,440,3682,462,3660,476,3651,483,3637,490,3552,508,3444,520,3320,526,3190,528,2934,529,2825,532,2737,538,2724,539,2724,534,2736,532,2824,526,2934,524,3190,523,3320,520,3443,514,3551,503,3636,484,3648,479,3657,471,3679,457,3749,435,3822,419,3960,404"/>
+<area shape="poly" id="edge120_Node000041_Node000020" title=" " alt="" coords="4201,409,4483,423,4722,429,5128,427,5324,426,5533,428,5771,438,6051,457,6331,479,6502,502,6564,516,6584,524,6597,533,6605,545,6607,557,6597,581,6583,598,6566,611,6526,630,6525,624,6563,607,6579,594,6593,578,6601,556,6600,547,6593,537,6582,529,6562,521,6501,507,6331,484,6051,462,5771,443,5533,434,5324,431,5128,433,4722,434,4483,429,4201,414"/>
+<area shape="rect" id="Node000042" href="$AdvectionBoundaryNLFormIntegrator_8hpp.html" title="Inflow/outflow boundary term of the conservative advection operator div(v u)." alt="" coords="4326,459,4638,487"/>
+<area shape="poly" id="edge75_Node000041_Node000042" title=" " alt="" coords="4167,412,4412,459,4407,459,4167,417"/>
+<area shape="rect" id="Node000044" href="$AdvectionNLFormIntegrator_8hpp.html" title="VF of the conservative advection term div(v u)." alt="" coords="4056,459,4302,487"/>
+<area shape="poly" id="edge79_Node000041_Node000044" title=" " alt="" coords="4110,418,4164,460,4159,458,4109,423"/>
+<area shape="rect" id="Node000046" href="$AllenCahnNLFormIntegrator_8hpp.html" title="VF of the Allen Cahn equation." alt="" coords="1650,459,1898,487"/>
+<area shape="poly" id="edge83_Node000041_Node000046" title=" " alt="" coords="3954,400,3608,406,3102,416,2512,433,1910,462,1899,463,1898,457,1910,457,2512,428,3102,410,3607,401,3960,399"/>
+<area shape="rect" id="Node000047" href="$BlockAllenCahnNLFormIntegrator_8hpp.html" title="VF of the AllenCahn equations (splitted form)." alt="" coords="502,459,787,487"/>
+<area shape="poly" id="edge85_Node000041_Node000047" title=" " alt="" coords="3955,402,2290,430,1349,447,799,462,789,462,787,457,799,457,1349,442,2290,424,3960,400"/>
+<area shape="rect" id="Node000048" href="$CahnHilliardNLFormIntegrator_8hpp.html" title="VF of the CahnHilliard equations." alt="" coords="811,459,1075,487"/>
+<area shape="poly" id="edge87_Node000041_Node000048" title=" " alt="" coords="3955,401,2554,423,1709,441,1355,451,1087,462,1076,463,1075,457,1087,457,1355,446,1709,435,2554,418,3960,400"/>
+<area shape="rect" id="Node000049" href="$DiffusionFluxNLFormIntegrator_8hpp.html" title="inter&#45;diffusion integrator" alt="" coords="1100,459,1368,487"/>
+<area shape="poly" id="edge89_Node000041_Node000049" title=" " alt="" coords="3955,401,2689,425,1934,442,1379,462,1369,463,1368,457,1379,457,1934,437,2689,419,3960,400"/>
+<area shape="rect" id="Node000051" href="$DiffusionNLFormIntegrator_8hpp.html" title="Nonlinear form integrator for diffusion&#45;type problems." alt="" coords="2268,459,2506,487"/>
+<area shape="poly" id="edge92_Node000041_Node000051" title=" " alt="" coords="3955,402,3343,422,2937,439,2525,462,2507,463,2507,458,2524,457,2936,434,3342,417,3960,401"/>
+<area shape="rect" id="Node000052" href="$FickNLFormIntegrator_8hpp.html" title="FV for the mass diffusion equation." alt="" coords="1963,544,2168,571"/>
+<area shape="poly" id="edge99_Node000041_Node000052" title=" " alt="" coords="3955,400,3616,408,3183,419,2788,436,2646,448,2563,462,2550,468,2541,475,2519,489,2469,506,2427,516,2352,524,2276,527,2181,538,2135,546,2134,540,2180,532,2276,522,2352,519,2426,510,2468,500,2517,485,2538,471,2547,463,2561,457,2645,443,2788,431,3183,413,3616,403,3960,400"/>
+<area shape="rect" id="Node000053" href="$FourierNLFormIntegrator_8hpp.html" title="FV for the heat transfer equation." alt="" coords="1712,544,1940,571"/>
+<area shape="poly" id="edge100_Node000041_Node000053" title=" " alt="" coords="3955,400,3555,407,3026,417,2538,434,2361,447,2257,462,2232,475,2207,490,1902,545,1901,540,2205,484,2230,470,2256,457,2360,441,2537,429,3026,411,3554,401,3961,399"/>
+<area shape="rect" id="Node000054" href="$ElasticEnergyNLFormIntegrator_8hpp.html" title="Nodal projection of a mechanical quantity of a displacement field (tensile elastic energy density,..." alt="" coords="1922,459,2194,487"/>
+<area shape="poly" id="edge97_Node000041_Node000054" title=" " alt="" coords="3955,401,3220,421,2721,438,2213,462,2195,463,2194,458,2212,457,2721,433,3220,415,3960,400"/>
+<area shape="poly" id="edge101_Node000041_Node000055" title=" " alt="" coords="4201,409,4296,412,4411,412,4670,410,4800,413,4922,420,5027,434,5072,444,5111,457,5140,472,5167,492,5208,535,5203,534,5163,496,5137,477,5109,462,5071,449,5027,439,4921,425,4800,418,4670,416,4411,417,4296,417,4201,414"/>
+<area shape="rect" id="Node000056" href="$HeatTimeNLFormIntegrator_8hpp.html" title="VF of the time derivative." alt="" coords="4848,544,5092,571"/>
+<area shape="poly" id="edge103_Node000041_Node000056" title=" " alt="" coords="4201,408,4680,422,4953,435,5045,445,5074,451,5089,457,5097,471,5097,485,5090,497,5078,509,5045,529,5009,545,5007,540,5043,525,5075,505,5086,494,5092,483,5092,472,5085,461,5072,456,5045,450,4953,441,4680,427,4201,414"/>
+<area shape="rect" id="Node000057" href="$LatentHeatNLFormIntegrator_8hpp.html" title="Latent heat contribution for heat transfer equation." alt="" coords="3128,459,3382,487"/>
+<area shape="poly" id="edge105_Node000041_Node000057" title=" " alt="" coords="3955,410,3395,462,3383,463,3383,458,3395,457,3960,409"/>
+<area shape="rect" id="Node000058" href="$LinearElasticityNLFormIntegrator_8hpp.html" title="VF of the linear elasticity equations, one variable per displacement component." alt="" coords="3750,459,4033,487"/>
+<area shape="poly" id="edge107_Node000041_Node000058" title=" " alt="" coords="4034,417,3925,461,3924,456,4029,418"/>
+<area shape="rect" id="Node000059" href="$MassTimeNLFormIntegrator_8hpp.html" title="VF of the time derivative of a conserved species with a capacity coefficient." alt="" coords="4218,544,4466,571"/>
+<area shape="poly" id="edge110_Node000041_Node000059" title=" " alt="" coords="4201,409,4483,420,4635,433,4689,443,4718,457,4725,473,4718,489,4608,513,4420,546,4420,540,4607,508,4715,485,4720,473,4715,461,4687,448,4634,438,4483,425,4201,414"/>
+<area shape="rect" id="Node000060" href="$MeltingBaseNLFormIntegrator_8hpp.html" title="Base class for melting integrators." alt="" coords="2841,459,3104,487"/>
+<area shape="poly" id="edge112_Node000041_Node000060" title=" " alt="" coords="3955,406,3582,430,3117,462,3105,463,3104,458,3116,457,3582,425,3960,405"/>
+<area shape="rect" id="Node000061" href="$MeltingConstantNLFormIntegrator_8hpp.html" title="NonlinearFormIntegrator for ad&#45;hoc constant melting term." alt="" coords="2748,544,3040,571"/>
+<area shape="poly" id="edge118_Node000041_Node000061" title=" " alt="" coords="3960,412,3850,433,3739,462,3710,476,3681,490,3040,546,3040,541,3680,484,3708,471,3737,457,3849,428,3955,413"/>
+<area shape="rect" id="Node000062" href="$PhaseChangeSourceNLFormIntegrator_8hpp.html" title="Contribution of a phase change to the conservation equation of a species solved in terms of its chemi..." alt="" coords="3876,544,4194,571"/>
+<area shape="poly" id="edge121_Node000041_Node000062" title=" " alt="" coords="4201,409,4348,414,4528,420,4607,428,4668,440,4689,449,4701,460,4704,474,4696,489,4684,497,4665,503,4610,513,4457,527,4206,538,4139,546,4138,540,4206,532,4456,521,4609,508,4664,498,4682,492,4692,485,4699,473,4697,463,4686,454,4666,446,4606,433,4527,426,4348,419,4201,414"/>
+<area shape="rect" id="Node000063" href="$RelaxationTimeNLFormIntegrator_8hpp.html" title="VF of the time derivative with a relaxation time tau(u, grad u)." alt="" coords="4490,544,4773,571"/>
+<area shape="poly" id="edge123_Node000041_Node000063" title=" " alt="" coords="4201,409,4494,419,4653,432,4709,443,4728,450,4740,458,4747,471,4747,484,4741,497,4730,509,4699,529,4666,546,4664,540,4697,525,4726,505,4737,494,4742,483,4742,472,4736,461,4725,454,4707,448,4652,438,4494,424,4201,414"/>
+<area shape="rect" id="Node000064" href="$RobinNLFormIntegrator_8hpp.html" title="Robin integrator." alt="" coords="5368,459,5585,487"/>
+<area shape="poly" id="edge125_Node000041_Node000064" title=" " alt="" coords="4201,409,4486,428,4708,438,5213,457,5370,467,5365,467,5212,462,4708,443,4486,433,4201,414"/>
+<area shape="rect" id="Node000066" href="$SlothParBlockNonlinearForm_8hpp.html" title="Block nonlinear form calling the integrators before each assembly." alt="" coords="6333,544,6583,571"/>
+<area shape="poly" id="edge129_Node000041_Node000066" title=" " alt="" coords="4201,409,4353,414,4538,414,4961,410,5176,411,5377,418,5554,432,5630,443,5696,457,5712,463,5724,471,5735,478,5751,484,5835,505,5907,517,5971,522,6032,523,6159,522,6234,525,6321,532,6381,543,6375,543,6320,538,6233,530,6159,527,6032,528,5971,527,5906,522,5834,510,5749,490,5733,483,5721,475,5710,468,5694,462,5629,448,5554,437,5377,423,5176,417,4961,415,4538,419,4353,419,4201,414"/>
+<area shape="rect" id="Node000067" href="$SourceTermNLFormIntegrator_8hpp.html" title="VF of a user&#45;defined source term." alt="" coords="5674,544,5933,571"/>
+<area shape="poly" id="edge131_Node000041_Node000067" title=" " alt="" coords="4201,409,4344,414,4517,414,4912,413,5112,415,5301,421,5466,434,5537,444,5599,457,5628,469,5656,485,5777,543,5772,542,5654,489,5626,474,5597,462,5536,450,5466,440,5300,426,5112,420,4912,418,4517,420,4344,419,4201,414"/>
+<area shape="poly" id="edge133_Node000041_Node000068" title=" " alt="" coords="4201,409,4436,423,4635,430,4974,436,5311,440,5510,446,5743,457,5764,460,5759,460,5743,462,5509,451,5311,445,4974,441,4635,436,4436,428,4201,414"/>
+<area shape="rect" id="Node000069" href="$TimeCHNLFormIntegrator_8hpp.html" title="VF of the time derivative for CH equations." alt="" coords="1392,459,1625,487"/>
+<area shape="poly" id="edge135_Node000041_Node000069" title=" " alt="" coords="3955,401,2810,425,2134,442,1638,462,1626,463,1625,458,1638,457,2134,437,2809,419,3960,400"/>
+<area shape="rect" id="Node000070" href="$TimeNLFormIntegrator_8hpp.html" title="VF of the time derivative." alt="" coords="4864,459,5076,487"/>
+<area shape="poly" id="edge137_Node000041_Node000070" title=" " alt="" coords="4201,409,4525,433,4846,457,4866,461,4861,461,4846,462,4525,438,4201,414"/>
+<area shape="poly" id="edge143_Node000041_Node000071" title=" " alt="" coords="4201,409,4348,414,4527,415,4936,413,5143,415,5338,421,5509,434,5583,444,5647,457,5677,470,5707,484,5842,514,6009,544,6004,544,5841,519,5705,490,5675,475,5645,462,5582,450,5509,440,5338,427,5143,420,4936,418,4527,420,4348,419,4201,414"/>
+<area shape="poly" id="edge78_Node000042_Node000004" title=" " alt="" coords="4308,488,4003,516,3880,529,3821,538,3805,547,3794,559,3782,571,3764,582,3729,593,3683,603,3570,619,3343,638,3342,633,3570,614,3683,598,3728,588,3762,577,3779,567,3790,555,3801,543,3820,532,3880,523,4003,511,4313,488"/>
+<area shape="rect" id="Node000043" href="$AdvectionBoundaryCHNLFormIntegrator_8hpp.html" title="Inflow/outflow advection boundary term for the split Cahn&#45;Hilliard equations." alt="" coords="3516,535,3752,580"/>
+<area shape="poly" id="edge76_Node000042_Node000043" title=" " alt="" coords="4307,488,4012,515,3770,538,3752,540,3752,535,3770,532,4011,509,4313,487"/>
+<area shape="poly" id="edge77_Node000043_Node000004" title=" " alt="" coords="3524,583,3325,630,3324,624,3519,584"/>
+<area shape="poly" id="edge80_Node000044_Node000004" title=" " alt="" coords="4038,487,3591,491,3458,495,3340,503,3252,517,3222,526,3205,537,3199,547,3198,558,3208,583,3228,606,3251,628,3246,627,3224,610,3203,585,3192,559,3194,546,3201,533,3220,521,3250,512,3340,498,3457,490,3591,486,4043,487"/>
+<area shape="rect" id="Node000045" href="$SplitAdvectionNLFormIntegrator_8hpp.html" title="VF of the advection term in the split Cahn&#45;Hilliard equations." alt="" coords="3216,544,3492,571"/>
+<area shape="poly" id="edge81_Node000044_Node000045" title=" " alt="" coords="4038,488,3771,512,3505,538,3443,546,3442,540,3504,532,3771,507,4043,487"/>
+<area shape="poly" id="edge82_Node000045_Node000004" title=" " alt="" coords="3331,581,3281,630,3279,625,3326,583"/>
+<area shape="poly" id="edge84_Node000046_Node000004" title=" " alt="" coords="1730,494,1706,514,1688,536,1680,559,1681,568,1688,578,1709,587,1753,595,1900,609,2103,620,2341,628,2831,636,3191,640,3186,640,2831,641,2341,633,2103,625,1899,615,1752,601,1707,592,1684,582,1676,570,1675,558,1684,534,1702,510,1725,496"/>
+<area shape="poly" id="edge86_Node000047_Node000004" title=" " alt="" coords="694,490,840,536,930,559,1021,577,1224,598,1493,614,1806,625,2138,633,2766,638,3192,640,3186,641,2766,644,2138,638,1806,631,1493,620,1223,604,1020,582,929,565,839,541,694,495"/>
+<area shape="poly" id="edge88_Node000048_Node000004" title=" " alt="" coords="970,494,1034,539,1073,561,1115,577,1167,588,1246,597,1473,612,1764,623,2092,630,2741,637,3192,640,3186,641,2741,642,2092,635,1764,628,1472,617,1246,602,1166,593,1113,582,1071,566,1031,544,969,500"/>
+<area shape="rect" id="Node000050" href="$MassDiffusionFluxNLFormIntegrator_8hpp.html" title="Class dedicated to the VF of diffusion flux (gradient of chemical potential) used in mass balance equ..." alt="" coords="1126,544,1430,571"/>
+<area shape="poly" id="edge90_Node000049_Node000050" title=" " alt="" coords="1249,499,1273,544,1268,542,1247,504"/>
+<area shape="poly" id="edge91_Node000050_Node000004" title=" " alt="" coords="1432,570,1523,577,2021,602,2506,619,3192,639,3186,639,2506,625,2020,607,1523,582,1433,576"/>
+<area shape="poly" id="edge93_Node000051_Node000052" title=" " alt="" coords="2323,491,2118,546,2117,540,2318,492"/>
+<area shape="poly" id="edge95_Node000051_Node000053" title=" " alt="" coords="2269,490,1952,538,1902,546,1902,540,1951,532,2274,489"/>
+<area shape="poly" id="edge94_Node000052_Node000004" title=" " alt="" coords="2144,572,2181,577,2472,605,2759,622,3009,632,3191,639,3186,639,3009,638,2759,628,2471,610,2180,582,2144,577"/>
+<area shape="poly" id="edge96_Node000053_Node000004" title=" " alt="" coords="1910,572,1951,577,2131,594,2314,607,2669,625,2975,634,3191,640,3186,640,2975,639,2669,631,2313,613,2130,599,1951,582,1910,577"/>
+<area shape="poly" id="edge98_Node000054_Node000004" title=" " alt="" coords="1916,490,1780,513,1728,525,1702,537,1696,547,1693,558,1695,568,1702,578,1723,587,1767,595,1912,609,2113,620,2349,627,2834,635,3192,640,3186,640,2834,641,2349,633,2113,625,1912,615,1766,600,1722,592,1699,582,1690,570,1688,558,1691,545,1699,533,1727,520,1779,507,1921,489"/>
+<area shape="poly" id="edge102_Node000055_Node000004" title=" " alt="" coords="5103,580,4930,595,4709,607,4193,624,3343,642,3343,636,4193,619,4709,601,4929,590,5098,580"/>
+<area shape="poly" id="edge104_Node000056_Node000004" title=" " alt="" coords="4879,574,4829,582,4611,600,4389,614,3958,632,3591,641,3343,643,3343,637,3591,635,3958,627,4388,609,4611,595,4828,577,4874,574"/>
+<area shape="poly" id="edge106_Node000057_Node000004" title=" " alt="" coords="3168,492,3135,512,3111,536,3103,557,3111,578,3126,596,3145,609,3192,630,3186,629,3143,614,3123,600,3106,581,3097,557,3106,534,3132,508,3163,493"/>
+<area shape="poly" id="edge108_Node000058_Node000004" title=" " alt="" coords="3731,487,3161,537,3155,547,3153,556,3161,578,3173,594,3188,606,3224,628,3219,627,3185,611,3169,597,3157,581,3148,557,3150,545,3158,533,3736,487"/>
+<area shape="poly" id="edge111_Node000059_Node000004" title=" " alt="" coords="4252,574,4206,582,3959,605,3715,622,3343,640,3343,635,3715,617,3959,600,4206,577,4247,574"/>
+<area shape="poly" id="edge113_Node000060_Node000003" title=" " alt="" coords="2848,490,2493,538,2433,546,2433,540,2492,532,2854,489"/>
+<area shape="poly" id="edge116_Node000060_Node000005" title=" " alt="" coords="2903,490,2710,537,2709,532,2897,491"/>
+<area shape="poly" id="edge114_Node000060_Node000061" title=" " alt="" coords="2952,497,2907,546,2905,541,2947,500"/>
+<area shape="poly" id="edge115_Node000061_Node000004" title=" " alt="" coords="2969,572,3209,627,3204,627,2968,578"/>
+<area shape="poly" id="edge122_Node000062_Node000004" title=" " alt="" coords="3914,573,3858,582,3343,635,3343,630,3858,577,3909,574"/>
+<area shape="poly" id="edge124_Node000063_Node000004" title=" " alt="" coords="4533,574,4478,582,4147,608,3822,625,3343,641,3343,636,3822,620,4147,602,4478,577,4527,574"/>
+<area shape="poly" id="edge126_Node000064_Node000004" title=" " alt="" coords="5557,490,5589,508,5613,534,5623,558,5621,570,5613,582,5584,590,5519,597,5296,609,4612,627,3861,638,3343,642,3343,637,3861,632,4612,621,5296,603,5518,591,5583,585,5610,577,5616,568,5618,559,5609,536,5585,512,5556,496"/>
+<area shape="rect" id="Node000065" href="$NeumannNLFormIntegrator_8hpp.html" title="Neumann integrator." alt="" coords="5354,544,5599,571"/>
+<area shape="poly" id="edge127_Node000064_Node000065" title=" " alt="" coords="5478,501,5478,545,5475,541,5475,505"/>
+<area shape="poly" id="edge128_Node000065_Node000004" title=" " alt="" coords="5391,574,5342,582,5155,595,4907,607,4315,624,3343,642,3343,637,4315,619,4907,601,5154,590,5342,577,5385,574"/>
+<area shape="poly" id="edge130_Node000066_Node000020" title=" " alt="" coords="6459,585,6459,629,6455,626,6456,589"/>
+<area shape="poly" id="edge132_Node000067_Node000004" title=" " alt="" coords="5710,574,5655,582,5437,596,5148,607,4458,625,3343,642,3342,637,4458,620,5148,602,5437,591,5655,577,5705,574"/>
+<area shape="poly" id="edge134_Node000068_Node000004" title=" " alt="" coords="5925,496,5941,516,5953,539,5956,561,5946,582,5913,591,5837,599,5580,612,5215,622,4789,630,3926,639,3343,643,3343,637,3926,634,4789,624,5215,617,5579,606,5837,593,5912,586,5943,578,5951,560,5948,540,5937,519,5923,501"/>
+<area shape="poly" id="edge136_Node000069_Node000004" title=" " alt="" coords="1535,495,1595,540,1633,561,1672,577,1709,585,1766,593,1928,605,2372,623,2846,633,3191,639,3186,640,2846,638,2372,629,1927,611,1766,598,1708,591,1670,582,1630,566,1593,544,1534,500"/>
+<area shape="poly" id="edge140_Node000070_Node000004" title=" " alt="" coords="4921,493,4878,514,4837,537,4822,549,4813,561,4802,572,4786,582,4750,592,4696,600,4544,614,4346,625,4122,632,3672,641,3343,643,3343,637,3672,635,4122,627,4346,620,4543,609,4696,595,4749,587,4783,577,4799,568,4809,557,4819,545,4834,533,4876,509,4916,494"/>
+<area shape="poly" id="edge138_Node000070_Node000055" title=" " alt="" coords="5025,490,5159,535,5153,534,5025,495"/>
+<area shape="poly" id="edge139_Node000070_Node000056" title=" " alt="" coords="4972,501,4972,545,4968,541,4968,505"/>
+<area shape="poly" id="edge141_Node000070_Node000059" title=" " alt="" coords="4851,488,4478,538,4424,546,4424,540,4477,532,4846,489"/>
+<area shape="poly" id="edge142_Node000070_Node000063" title=" " alt="" coords="4903,491,4686,546,4685,540,4898,492"/>
+<area shape="poly" id="edge145_Node000071_Node000019" title=" " alt="" coords="6108,580,6154,628,6149,626,6106,585"/>
+<area shape="poly" id="edge144_Node000071_Node000020" title=" " alt="" coords="6152,573,6172,577,6395,627,6390,627,6171,582,6151,578"/>
+<area shape="poly" id="edge150_Node000072_Node000009" title=" " alt="" coords="1699,336,1513,376,1393,397,1273,414,1122,417,871,418,741,422,625,429,538,442,509,451,492,461,488,472,492,486,507,530,527,562,545,595,550,615,552,640,552,794,556,800,567,806,612,820,686,832,786,844,1057,865,1411,882,1832,897,2305,909,3346,926,4412,936,5382,940,6549,943,6544,943,5382,945,4412,941,3345,932,2305,914,1832,902,1411,888,1057,870,785,849,685,837,611,825,564,811,552,803,547,795,547,640,545,616,540,596,523,564,503,532,487,488,483,472,488,458,506,446,536,437,625,424,741,416,871,413,1122,412,1272,409,1393,392,1512,371,1704,335"/>
+<area shape="poly" id="edge155_Node000074_Node000008" title=" " alt="" coords="4984,327,2665,391,1295,432,490,462,428,467,426,462,490,457,1295,427,2665,386,4989,325"/>
+<area shape="poly" id="edge156_Node000074_Node000073" title=" " alt="" coords="5206,322,6294,342,6938,359,7206,370,7410,381,7425,385,7420,385,7410,386,7206,375,6937,365,6294,347,5206,327"/>
+<area shape="poly" id="edge160_Node000076_Node000024" title=" " alt="" coords="7143,345,7175,382,7227,460,7222,458,7170,385,7141,350"/>
+<area shape="poly" id="edge159_Node000076_Node000075" title=" " alt="" coords="7098,345,7058,386,7056,381,7093,348"/>
+<area shape="poly" id="edge161_Node000076_Node000077" title=" " alt="" coords="7170,339,7284,384,7279,383,7169,344"/>
+<area shape="poly" id="edge162_Node000077_Node000024" title=" " alt="" coords="7292,421,7248,461,7246,456,7288,423"/>
+<area shape="poly" id="edge167_Node000078_Node000042" title=" " alt="" coords="4330,414,4448,459,4443,458,4329,420"/>
+<area shape="poly" id="edge168_Node000078_Node000044" title=" " alt="" coords="4252,420,4198,461,4196,456,4247,422"/>
+<area shape="poly" id="edge170_Node000079_Node000080" title=" " alt="" coords="1630,122,1631,158,1626,155,1627,127"/>
+<area shape="poly" id="edge173_Node000079_Node000082" title=" " alt="" coords="1555,114,1375,159,1373,154,1560,112"/>
+<area shape="poly" id="edge171_Node000080_Node000008" title=" " alt="" coords="1629,198,1623,232,1616,248,1605,262,1565,297,1526,326,1488,349,1451,366,1378,388,1304,398,1143,399,1050,402,946,414,806,433,697,442,587,449,446,462,428,464,426,459,446,457,586,444,696,437,806,428,946,409,1050,397,1143,394,1304,392,1377,383,1449,361,1486,344,1523,322,1562,293,1601,258,1611,245,1618,231,1626,202"/>
+<area shape="poly" id="edge172_Node000080_Node000081" title=" " alt="" coords="1584,192,1499,234,1497,229,1589,190"/>
+<area shape="poly" id="edge174_Node000082_Node000008" title=" " alt="" coords="1316,198,1307,232,1288,262,1234,309,1183,341,1134,362,1084,376,975,391,912,400,841,414,731,435,645,445,557,451,446,462,428,464,426,459,446,457,557,445,644,439,730,430,840,409,912,395,975,386,1083,370,1132,357,1181,336,1231,304,1284,258,1302,230,1312,202"/>
+<area shape="poly" id="edge175_Node000082_Node000083" title=" " alt="" coords="1274,193,1192,234,1189,230,1279,190"/>
+<area shape="poly" id="edge186_Node000085_Node000008" title=" " alt="" coords="350,273,351,459,346,458,347,278"/>
+<area shape="poly" id="edge185_Node000085_Node000072" title=" " alt="" coords="460,251,1718,316,1716,321,460,256"/>
+<area shape="poly" id="edge184_Node000085_Node000084" title=" " alt="" coords="288,267,147,310,143,305,291,263"/>
+<area shape="rect" id="Node000086" href="$CalphadBase_8hpp.html" title="Base class for Calphad objets." alt="" coords="161,703,304,731"/>
+<area shape="poly" id="edge178_Node000085_Node000086" title=" " alt="" coords="314,271,290,294,264,324,243,358,237,377,235,396,235,559,235,703,230,702,230,559,230,396,232,376,238,356,259,320,287,290,318,267"/>
+<area shape="poly" id="edge183_Node000086_Node000009" title=" " alt="" coords="195,742,180,759,166,780,162,806,166,838,174,866,182,880,203,885,257,889,450,897,1125,911,2077,922,3180,930,5327,938,6549,943,6544,943,5327,943,3180,935,2077,927,1125,917,450,903,257,894,203,890,179,884,169,868,161,839,156,806,161,778,176,756,199,738"/>
+<area shape="poly" id="edge182_Node000086_Node000029" title=" " alt="" coords="319,716,1539,720,3567,730,5586,748,6336,761,6601,768,6777,776,6791,780,6785,780,6776,782,6601,773,6335,766,5585,753,3567,735,1539,725,319,721"/>
+<area shape="rect" id="Node000087" href="$AnalyticalIdealSolution_8hpp.html" title="Analytical thermodynamic description for an ideal solution." alt="" coords="193,855,402,882"/>
+<area shape="poly" id="edge179_Node000086_Node000087" title=" " alt="" coords="199,743,187,757,176,773,171,789,175,805,188,821,204,834,243,854,238,855,201,838,184,825,170,808,165,789,171,771,183,754,202,739"/>
+<area shape="rect" id="Node000088" href="$CalphadInformedNeuralNetwork_8hpp.html" title="Calphad&#45;informed neuronal network used to predict Calphad contributions." alt="" coords="184,779,462,807"/>
+<area shape="poly" id="edge181_Node000086_Node000088" title=" " alt="" coords="261,739,310,778,304,779,260,744"/>
+<area shape="poly" id="edge180_Node000087_Node000009" title=" " alt="" coords="418,876,481,880,1089,897,1902,910,3815,928,5577,937,6549,943,6544,943,5577,943,3815,934,1901,915,1089,902,480,885,418,882"/>
+<area shape="poly" id="edge189_Node000090_Node000089" title=" " alt="" coords="1948,116,1887,159,1884,154,1943,119"/>
+<area shape="poly" id="edge190_Node000090_Node000091" title=" " alt="" coords="1978,122,1972,185,1958,234,1954,230,1967,184,1975,126"/>
+<area shape="poly" id="edge191_Node000090_Node000092" title=" " alt="" coords="2052,110,2254,156,2248,156,2053,115"/>
+<area shape="poly" id="edge195_Node000092_Node000010" title=" " alt="" coords="2423,177,4252,315,4247,317,2423,183"/>
+<area shape="poly" id="edge196_Node000092_Node000011" title=" " alt="" coords="2423,172,5708,241,5706,246,2423,177"/>
+<area shape="poly" id="edge192_Node000092_Node000046" title=" " alt="" coords="2315,197,2317,246,2310,304,2303,334,2292,363,2276,390,2255,414,2213,425,2123,437,1899,462,1898,457,2123,432,2212,419,2252,409,2272,387,2287,361,2298,333,2305,303,2311,246,2312,202"/>
+<area shape="poly" id="edge193_Node000092_Node000047" title=" " alt="" coords="2278,191,2187,243,2059,304,1908,366,1829,393,1749,414,1658,429,1543,440,1276,451,1008,455,799,462,789,463,787,458,799,457,1007,450,1276,445,1543,434,1657,424,1748,409,1827,387,1906,361,2057,300,2185,238,2273,193"/>
+<area shape="poly" id="edge194_Node000092_Node000048" title=" " alt="" coords="2296,195,2203,318,2149,377,2124,400,2103,414,2076,422,2034,430,1916,441,1599,454,1279,458,1087,462,1076,463,1075,458,1087,457,1279,453,1599,448,1916,436,2033,425,2074,417,2101,409,2121,395,2145,374,2199,314,2291,198"/>
+<area shape="poly" id="edge197_Node000092_Node000049" title=" " alt="" coords="2304,197,2285,248,2254,308,2211,367,2184,393,2154,414,2133,421,2102,428,2013,439,1770,452,1379,462,1369,463,1368,458,1379,457,1770,446,2012,433,2101,423,2132,416,2151,409,2180,388,2207,363,2250,305,2281,246,2300,201"/>
+<area shape="poly" id="edge198_Node000092_Node000051" title=" " alt="" coords="2334,194,2358,231,2377,296,2387,362,2390,460,2385,457,2381,362,2371,297,2353,233,2332,199"/>
+<area shape="poly" id="edge199_Node000092_Node000054" title=" " alt="" coords="2321,196,2333,243,2339,300,2338,330,2332,360,2322,388,2306,413,2284,429,2250,442,2164,461,2163,456,2248,437,2282,425,2303,410,2318,385,2327,358,2332,329,2333,300,2328,244,2319,201"/>
+<area shape="poly" id="edge200_Node000092_Node000057" title=" " alt="" coords="2364,187,2476,230,2638,303,2796,381,2824,397,2852,409,2905,421,2978,434,3143,459,3138,459,2978,439,2904,427,2850,414,2821,401,2794,386,2635,308,2474,235,2364,193"/>
+<area shape="poly" id="edge201_Node000092_Node000058" title=" " alt="" coords="2395,185,3824,458,3819,460,2395,190"/>
+<area shape="poly" id="edge202_Node000092_Node000060" title=" " alt="" coords="2350,189,2545,288,2675,350,2808,409,2936,459,2931,459,2806,414,2673,354,2543,293,2349,195"/>
+<area shape="poly" id="edge204_Node000092_Node000069" title=" " alt="" coords="2310,198,2301,248,2282,307,2251,366,2230,392,2205,414,2182,426,2155,436,2089,451,2012,458,1929,461,1765,460,1638,462,1626,463,1625,458,1638,457,1765,455,1929,456,2012,453,2089,445,2154,431,2180,421,2202,409,2226,388,2246,363,2277,305,2296,247,2306,202"/>
+<area shape="poly" id="edge205_Node000092_Node000070" title=" " alt="" coords="2423,182,3127,257,3474,291,3744,315,4014,341,4361,381,4651,420,4890,459,4885,459,4650,426,4360,386,4014,347,3744,321,3474,297,3127,263,2423,187"/>
+<area shape="poly" id="edge203_Node000092_Node000091" title=" " alt="" coords="2229,189,2017,234,2015,229,2234,187"/>
+<area shape="poly" id="edge211_Node000094_Node000008" title=" " alt="" coords="5004,174,4386,190,3429,217,2918,236,2436,258,2019,283,1705,311,1591,330,1444,362,1298,393,1184,414,977,435,815,442,653,447,446,462,428,464,426,459,446,457,653,442,815,437,976,430,1183,409,1297,388,1443,357,1590,325,1704,305,2018,277,2435,252,2918,231,3429,212,4386,185,5009,173"/>
+<area shape="poly" id="edge208_Node000094_Node000010" title=" " alt="" coords="5015,187,4373,312,4372,306,5010,188"/>
+<area shape="poly" id="edge209_Node000094_Node000011" title=" " alt="" coords="5186,181,5190,182,5710,239,5704,239,5190,187,5186,187"/>
+<area shape="poly" id="edge214_Node000094_Node000024" title=" " alt="" coords="5186,169,5729,173,6109,182,6512,199,6902,225,7080,242,7242,262,7381,286,7494,314,7540,329,7577,346,7605,363,7624,382,7630,398,7624,413,7600,430,7566,444,7475,462,7374,471,7287,474,7286,469,7373,466,7474,457,7564,439,7598,426,7620,410,7625,398,7620,385,7602,367,7574,350,7538,334,7493,319,7380,292,7241,268,7080,247,6902,230,6512,204,6109,188,5729,179,5186,174"/>
+<area shape="poly" id="edge212_Node000094_Node000073" title=" " alt="" coords="5186,177,5241,182,5447,192,5704,198,6301,209,6606,220,6894,238,7026,250,7148,265,7256,284,7349,305,7393,321,7435,342,7501,384,7495,382,7433,346,7391,326,7348,311,7255,289,7147,271,7026,256,6894,243,6606,225,6300,214,5704,203,5447,197,5240,187,5186,183"/>
+<area shape="poly" id="edge213_Node000094_Node000074" title=" " alt="" coords="5098,198,5099,309,5094,306,5095,202"/>
+<area shape="poly" id="edge210_Node000094_Node000093" title=" " alt="" coords="5186,178,5241,182,5610,197,5923,202,6198,200,6454,196,6710,193,6985,195,7297,206,7666,230,7686,234,7681,234,7666,235,7297,211,6985,200,6710,198,6454,201,6198,205,5922,207,5610,202,5240,187,5186,183"/>
+</map>

@@ -1,0 +1,7 @@
+<map id="ProductCoefficient::F" name="ProductCoefficient::F">
+<area shape="rect" id="Node000001" title="Compute the value of the coefficient as a product of the value of coefficients." alt="" coords="219,48,382,76"/>
+<area shape="rect" id="Node000002" href="$classProductCoefficient.html#ae5156b670c5612da623ff7ac6bd5d02f" title="Evaluation by batch (see FunctionCoefficient::eval_batch): product rule applied factor after factor,..." alt="" coords="15,5,161,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="201,47,162,42,162,37,206,46"/>
+<area shape="rect" id="Node000003" href="$classProductCoefficient.html#ad9822f7ad6eae5cf76b5db7c6c21b269" title=" " alt="" coords="5,75,171,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="201,79,172,86,171,81,206,78"/>
+</map>

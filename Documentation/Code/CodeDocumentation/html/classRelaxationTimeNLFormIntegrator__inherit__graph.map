@@ -1,0 +1,7 @@
+<map id="RelaxationTimeNLFormIntegrator&lt; VARS &gt;" name="RelaxationTimeNLFormIntegrator&lt; VARS &gt;">
+<area shape="rect" id="Node000001" title="Time derivative with a relaxation time (e.g. LHS of the Allen&#45;Cahn equation tau dphi/dt = &#45; dF/dphi):..." alt="" coords="5,191,259,235"/>
+<area shape="rect" id="Node000002" href="$classTimeNLFormIntegrator.html" title="Class dedicated to the VF of the time&#45;derivative (eg. LHS of Allen&#45;Cahn equation)." alt="" coords="41,98,223,143"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="134,156,134,192,130,189,130,160"/>
+<area shape="rect" id="Node000003" href="$classSlothNLFormIntegrator.html" title="Class prodiving common methods to all NLFormIntegrators." alt="" coords="41,5,223,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="133,63,135,99,129,97,131,68"/>
+</map>

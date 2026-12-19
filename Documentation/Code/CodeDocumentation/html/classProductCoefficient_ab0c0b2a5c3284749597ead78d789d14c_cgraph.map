@@ -1,0 +1,9 @@
+<map id="ProductCoefficient::uses_explicit_gradients" name="ProductCoefficient::uses_explicit_gradients">
+<area shape="rect" id="Node000001" title="True if a variational factor reads the gradients of its explicit variables." alt="" coords="5,75,194,119"/>
+<area shape="rect" id="Node000002" href="$classFunctionCoefficient.html#af2e0ca5907426edd5d25b374bf1c9b17" title="Construct a new FunctionCoefficient::FunctionCoefficient object." alt="" coords="255,5,416,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="177,72,245,54,240,56,179,77"/>
+<area shape="rect" id="Node000003" href="$classFunctionCoefficient.html#a6503441dcf2513c4deaf8afd86df6f9a" title=" " alt="" coords="259,75,412,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="194,94,246,96,241,98,195,100"/>
+<area shape="rect" id="Node000004" href="$classFunctionCoefficient.html#ad9d137f25e409cc27a12f0c3a5b66ca8" title="True if a variational coefficient reads the gradients of its explicit variables." alt="" coords="242,144,430,189"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="178,117,245,139,240,140,178,123"/>
+</map>

@@ -1,0 +1,7 @@
+<map id="ProductCoefficient::is_variational" name="ProductCoefficient::is_variational">
+<area shape="rect" id="Node000001" title="True if at least one factor is variational: the product is then evaluated by eval_variational_batch o..." alt="" coords="5,40,152,85"/>
+<area shape="rect" id="Node000002" href="$classFunctionCoefficient.html#af2e0ca5907426edd5d25b374bf1c9b17" title="Construct a new FunctionCoefficient::FunctionCoefficient object." alt="" coords="200,5,361,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="152,47,187,43,182,45,153,52"/>
+<area shape="rect" id="Node000003" href="$classFunctionCoefficient.html#a6503441dcf2513c4deaf8afd86df6f9a" title=" " alt="" coords="204,75,357,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="152,72,191,81,186,82,152,78"/>
+</map>

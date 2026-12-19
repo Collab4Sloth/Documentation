@@ -1,0 +1,7 @@
+<map id="PropertyBase" name="PropertyBase">
+<area shape="rect" id="Node000001" title=" " alt="" coords="132,5,245,33"/>
+<area shape="rect" id="Node000002" href="$classElasticEnergyHistory.html" title="History of the elastic energy density, at the nodes: H = max(H, psi)." alt="" coords="5,81,172,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="161,42,108,83,105,78,156,43"/>
+<area shape="rect" id="Node000003" href="$classInterDiffusionCoefficient.html" title="Compute inter&#45;diffusion coefficients." alt="" coords="196,81,384,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="220,40,275,81,269,80,218,45"/>
+</map>

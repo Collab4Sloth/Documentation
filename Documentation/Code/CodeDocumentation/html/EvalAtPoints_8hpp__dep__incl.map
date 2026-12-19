@@ -1,0 +1,36 @@
+<map id="EvalAtPoints.hpp" name="EvalAtPoints.hpp">
+<area shape="rect" id="Node000001" title="Evaluation of a generated coefficient at a set of points, on the host or on the device." alt="" coords="555,5,692,33"/>
+<area shape="rect" id="Node000002" href="$AuxiliaryCoefficient_8hpp.html" title="Coefficient depending only on auxiliary variables, built by an integrator." alt="" coords="334,81,519,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="572,40,462,83,460,78,576,37"/>
+<area shape="rect" id="Node000006" href="$CommonCoefficients_8hpp.html" title="List of common coefficients." alt="" coords="752,81,944,109"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="678,36,810,80,805,81,678,41"/>
+<area shape="rect" id="Node000003" href="$MeltingCalphadNLFormIntegrator_8hpp.html" title="NonlinearFormIntegrator for ad&#45;hoc melting term based on temperature." alt="" coords="5,165,293,193"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="365,116,195,167,192,162,369,112"/>
+<area shape="rect" id="Node000005" href="$MeltingTemperatureNLFormIntegrator_8hpp.html" title="NonlinearFormIntegrator for ad&#45;hoc melting term based on temperature." alt="" coords="317,157,536,201"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="428,122,429,157,424,155,425,127"/>
+<area shape="rect" id="Node000004" href="$ListIntegrators_8hpp.html" title="List of header files contained in the Integrators directory." alt="" coords="104,249,258,277"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="160,205,179,249,173,249,159,210"/>
+<area shape="poly" id="edge5_Node000005_Node000004" title=" " alt="" coords="345,208,221,251,219,246,349,205"/>
+<area shape="rect" id="Node000007" href="$CalphadBase_8hpp.html" title="Base class for Calphad objets." alt="" coords="560,165,703,193"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="796,116,667,167,665,162,801,114"/>
+<area shape="rect" id="Node000013" href="$CommonCoefficients_8cpp.html" title=" " alt="" coords="752,165,943,193"/>
+<area shape="poly" id="edge15_Node000006_Node000013" title=" " alt="" coords="849,122,850,166,845,163,846,127"/>
+<area shape="rect" id="Node000014" href="$KKS_8hpp.html" title="All needed for Calphad calculation including KKS model." alt="" coords="859,325,940,353"/>
+<area shape="poly" id="edge16_Node000006_Node000014" title=" " alt="" coords="903,113,933,131,956,155,974,186,982,215,980,244,969,278,948,306,923,327,920,322,944,303,964,276,975,243,977,215,969,188,952,158,930,135,903,118"/>
+<area shape="rect" id="Node000015" href="$ListCoefficients_8hpp.html" title="List of header files contained in the Coefficients directory." alt="" coords="964,325,1120,353"/>
+<area shape="poly" id="edge18_Node000006_Node000015" title=" " alt="" coords="918,112,954,129,986,155,1014,198,1031,246,1041,291,1044,326,1040,323,1035,292,1026,248,1009,201,982,158,951,134,917,117"/>
+<area shape="rect" id="Node000008" href="$AnalyticalIdealSolution_8hpp.html" title="Analytical thermodynamic description for an ideal solution." alt="" coords="195,325,404,353"/>
+<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="561,198,495,222,425,252,363,290,316,327,313,322,360,286,422,247,494,217,566,197"/>
+<area shape="rect" id="Node000009" href="$sloth_8hpp.html" title="List of SLOTH header files." alt="" coords="721,401,806,428"/>
+<area shape="poly" id="edge14_Node000007_Node000009" title=" " alt="" coords="569,199,510,224,485,238,470,251,465,263,470,276,494,306,523,331,556,352,591,369,661,393,723,408,718,408,660,398,589,374,553,356,520,335,490,309,465,278,460,263,465,248,482,233,507,219,574,197"/>
+<area shape="rect" id="Node000010" href="$CalphadInformedNeuralNetwork_8hpp.html" title="Calphad&#45;informed neuronal network used to predict Calphad contributions." alt="" coords="480,249,757,277"/>
+<area shape="poly" id="edge10_Node000007_Node000010" title=" " alt="" coords="629,206,623,251,618,247,625,210"/>
+<area shape="rect" id="Node000011" href="$Calphad__problem_8hpp.html" title="Class used to defined a Calphad_Problem objet." alt="" coords="781,249,954,277"/>
+<area shape="poly" id="edge11_Node000007_Node000011" title=" " alt="" coords="684,196,833,249,827,249,684,201"/>
+<area shape="poly" id="edge9_Node000008_Node000009" title=" " alt="" coords="398,353,723,405,718,408,398,358"/>
+<area shape="rect" id="Node000012" href="$ListProblems_8hpp.html" title=" " alt="" coords="693,325,834,353"/>
+<area shape="poly" id="edge12_Node000011_Node000012" title=" " alt="" coords="839,285,783,327,781,322,834,287"/>
+<area shape="poly" id="edge13_Node000012_Node000009" title=" " alt="" coords="766,367,766,402,762,398,762,370"/>
+<area shape="poly" id="edge17_Node000014_Node000009" title=" " alt="" coords="864,360,789,403,787,398,859,361"/>
+<area shape="poly" id="edge19_Node000015_Node000009" title=" " alt="" coords="981,357,807,405,806,399,975,357"/>
+</map>

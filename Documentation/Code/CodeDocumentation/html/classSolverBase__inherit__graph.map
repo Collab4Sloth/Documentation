@@ -1,0 +1,59 @@
+<map id="SolverBase&lt; T, S &gt;" name="SolverBase&lt; T, S &gt;">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,589,157,616"/>
+<area shape="rect" id="Node000002" href="$classSolverBase.html" title=" " alt="" coords="511,68,750,113"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="81,573,89,471,106,333,118,264,135,202,155,151,179,118,219,90,263,70,310,58,359,51,408,50,455,53,542,66,537,69,455,58,408,55,359,57,311,63,265,75,221,94,183,122,159,154,140,204,124,265,111,334,94,471,86,574"/>
+<area shape="rect" id="Node000004" href="$classSolverBase.html" title=" " alt="" coords="503,147,758,191"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="82,572,93,485,112,371,125,315,140,265,158,224,179,196,196,189,223,183,304,175,504,168,500,172,304,180,224,188,197,194,182,200,163,226,145,266,130,317,117,373,98,486,88,573"/>
+<area shape="rect" id="Node000006" href="$classSolverBase.html" title=" " alt="" coords="502,225,759,270"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="78,572,81,509,93,427,106,385,124,344,148,306,179,275,196,268,223,262,304,254,503,247,500,251,304,259,224,267,197,273,182,279,152,310,128,346,111,386,99,428,86,509,84,573"/>
+<area shape="rect" id="Node000008" href="$classSolverBase.html" title=" " alt="" coords="516,304,745,349"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="82,573,89,523,105,463,118,432,134,403,154,376,179,353,197,347,226,341,311,333,517,326,513,329,312,338,227,346,198,352,182,358,158,380,139,405,123,434,110,465,94,524,87,573"/>
+<area shape="rect" id="Node000010" href="$classSolverBase.html" title=" " alt="" coords="495,383,766,427"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="87,573,100,539,118,500,145,462,179,432,223,421,301,413,496,406,492,409,302,419,224,426,182,437,149,466,123,503,105,541,93,574"/>
+<area shape="rect" id="Node000012" href="$classSolverBase.html" title=" " alt="" coords="492,461,769,506"/>
+<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="102,576,136,544,180,517,236,503,315,493,493,484,489,487,315,498,237,508,182,522,139,548,106,578"/>
+<area shape="rect" id="Node000014" href="$classSolverBase.html" title=" " alt="" coords="517,540,744,585"/>
+<area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="170,590,180,589,518,566,515,571,181,594,174,595"/>
+<area shape="rect" id="Node000016" href="$classSolverBase.html" title=" " alt="" coords="501,619,760,663"/>
+<area shape="poly" id="edge15_Node000001_Node000016" title=" " alt="" coords="125,620,181,636,263,647,347,652,503,651,498,654,347,658,263,653,180,642,127,625"/>
+<area shape="rect" id="Node000018" href="$classSolverBase.html" title=" " alt="" coords="496,697,765,742"/>
+<area shape="poly" id="edge17_Node000001_Node000018" title=" " alt="" coords="98,627,134,671,156,691,182,706,220,721,259,731,341,743,421,745,498,741,493,744,421,750,340,749,258,737,218,726,179,711,153,695,130,674,99,632"/>
+<area shape="rect" id="Node000020" href="$classSolverBase.html" title=" " alt="" coords="500,776,760,821"/>
+<area shape="poly" id="edge19_Node000001_Node000020" title=" " alt="" coords="87,629,100,671,117,718,144,763,162,782,182,798,205,808,237,815,317,820,409,818,502,813,497,815,409,823,317,826,236,820,204,813,179,803,158,786,140,766,112,720,94,673,87,634"/>
+<area shape="rect" id="Node000022" href="$classSolverBase.html" title=" " alt="" coords="513,855,748,899"/>
+<area shape="poly" id="edge21_Node000001_Node000022" title=" " alt="" coords="83,629,90,686,105,754,117,788,134,821,155,850,182,874,206,885,238,893,323,899,419,897,515,891,510,893,419,902,323,905,238,898,204,890,179,879,151,854,129,824,112,790,100,755,85,687,83,634"/>
+<area shape="rect" id="Node000024" href="$classSolverBase.html" title=" " alt="" coords="504,933,757,978"/>
+<area shape="poly" id="edge23_Node000001_Node000024" title=" " alt="" coords="86,629,100,709,120,807,148,898,164,931,182,953,205,964,236,972,317,979,411,977,506,971,501,973,411,982,317,985,235,978,203,969,179,957,160,934,143,899,115,808,95,709,86,634"/>
+<area shape="rect" id="Node000026" href="$classSolverBase.html" title=" " alt="" coords="498,1012,763,1057"/>
+<area shape="poly" id="edge25_Node000001_Node000026" title=" " alt="" coords="85,629,96,724,114,847,127,908,142,962,161,1005,182,1033,204,1045,234,1053,314,1060,406,1057,500,1052,495,1053,406,1063,314,1065,233,1058,202,1050,179,1037,156,1008,137,964,121,909,108,848,91,725,84,634"/>
+<area shape="rect" id="Node000028" href="$classSolverBase.html" title=" " alt="" coords="524,1091,736,1135"/>
+<area shape="poly" id="edge27_Node000001_Node000028" title=" " alt="" coords="84,629,92,740,108,887,120,960,137,1026,157,1079,169,1099,182,1113,226,1141,274,1158,326,1167,379,1168,431,1164,481,1156,563,1136,569,1136,482,1161,431,1169,379,1173,325,1172,273,1163,224,1146,179,1117,165,1102,153,1082,132,1028,115,961,102,887,87,740,83,634"/>
+<area shape="rect" id="Node000003" href="$classPrecondDSmoother.html" title=" " alt="" coords="845,77,1000,104"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="764,88,847,89,843,92,766,93"/>
+<area shape="rect" id="Node000005" href="$classPrecondHypreBoomerAMG.html" title=" " alt="" coords="818,155,1027,183"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="773,167,820,168,815,170,775,171"/>
+<area shape="rect" id="Node000007" href="$classPrecondHypreDiagScale.html" title=" " alt="" coords="828,234,1017,262"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="774,245,830,247,826,249,776,250"/>
+<area shape="rect" id="Node000009" href="$classPrecondHypreILU.html" title=" " alt="" coords="850,313,995,340"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="759,324,852,325,848,328,761,329"/>
+<area shape="rect" id="Node000011" href="$classPrecondHypreSmoother.html" title=" " alt="" coords="829,391,1016,419"/>
+<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="780,403,832,404,827,406,782,408"/>
+<area shape="rect" id="Node000013" href="$classSolverBICGSTAB.html" title=" " alt="" coords="854,470,991,498"/>
+<area shape="poly" id="edge12_Node000012_Node000013" title=" " alt="" coords="784,481,856,483,851,485,786,486"/>
+<area shape="rect" id="Node000015" href="$classSolverCG.html" title=" " alt="" coords="880,549,965,576"/>
+<area shape="poly" id="edge14_Node000014_Node000015" title=" " alt="" coords="758,560,882,561,877,563,760,565"/>
+<area shape="rect" id="Node000017" href="$classSolverGMRES.html" title=" " alt="" coords="863,627,982,655"/>
+<area shape="poly" id="edge16_Node000016_Node000017" title=" " alt="" coords="775,638,865,640,860,642,776,644"/>
+<area shape="rect" id="Node000019" href="$classSolverHypreFGMRES.html" title=" " alt="" coords="837,706,1008,734"/>
+<area shape="poly" id="edge18_Node000018_Node000019" title=" " alt="" coords="780,717,839,719,834,720,781,722"/>
+<area shape="rect" id="Node000021" href="$classSolverHypreGMRES.html" title=" " alt="" coords="842,785,1003,812"/>
+<area shape="poly" id="edge20_Node000020_Node000021" title=" " alt="" coords="775,796,844,798,839,799,776,801"/>
+<area shape="rect" id="Node000023" href="$classSolverHyprePCG.html" title=" " alt="" coords="854,863,991,891"/>
+<area shape="poly" id="edge22_Node000022_Node000023" title=" " alt="" coords="763,874,856,877,851,878,764,880"/>
+<area shape="rect" id="Node000025" href="$classSolverLBFGS.html" title=" " alt="" coords="866,942,979,970"/>
+<area shape="poly" id="edge24_Node000024_Node000025" title=" " alt="" coords="772,953,869,955,863,956,773,958"/>
+<area shape="rect" id="Node000027" href="$classSolverMINRES.html" title=" " alt="" coords="860,1021,985,1048"/>
+<area shape="poly" id="edge26_Node000026_Node000027" title=" " alt="" coords="778,1032,863,1034,857,1035,779,1037"/>
+<area shape="rect" id="Node000029" href="$classSolverNewton.html" title=" " alt="" coords="864,1099,981,1127"/>
+<area shape="poly" id="edge28_Node000028_Node000029" title=" " alt="" coords="752,1110,866,1113,861,1113,752,1116"/>
+</map>

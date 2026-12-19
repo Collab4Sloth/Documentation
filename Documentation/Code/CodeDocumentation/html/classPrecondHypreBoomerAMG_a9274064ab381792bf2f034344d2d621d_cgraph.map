@@ -1,0 +1,24 @@
+<map id="PrecondHypreBoomerAMG::create_solver" name="PrecondHypreBoomerAMG::create_solver">
+<area shape="rect" id="Node000001" title="Create preconditioner based of the PreconditionerType and a list of Parameters." alt="" coords="5,168,214,212"/>
+<area shape="rect" id="Node000002" href="$classSlothInfo.html#a854d3cafdb9f5a77f1063a27d2a27e04" title="Print information on Debug mode." alt="" coords="322,5,457,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="126,166,181,104,218,71,260,43,309,28,305,31,263,48,222,75,184,108,130,169"/>
+<area shape="rect" id="Node000003" href="$classSolverBase.html#a52edc30e08c2552f8ceb3d9ea928b059" title=" " alt="" coords="262,58,517,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="167,165,261,129,282,123,277,126,263,134,169,169"/>
+<area shape="rect" id="Node000004" href="$classParameters.html#ae3b314c5ebc3fde8684b0634b2406da6" title=" " alt="" coords="300,168,479,212"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="213,187,287,189,282,191,215,192"/>
+<area shape="rect" id="Node000009" href="$classParameters.html#a857c53fbe60d7bd2f91e91626f85b6d2" title=" " alt="" coords="300,261,479,306"/>
+<area shape="poly" id="edge10_Node000001_Node000009" title=" " alt="" coords="179,210,308,254,303,257,179,215"/>
+<area shape="rect" id="Node000010" href="$UtilsForData_8hpp.html#a624f01f99bc5aadf3d7c3b7c8c7c4ac7" title="Check the level of verbosity." alt="" coords="322,329,456,357"/>
+<area shape="poly" id="edge12_Node000001_Node000010" title=" " alt="" coords="132,210,188,264,224,292,263,315,310,333,304,333,261,320,221,297,184,269,130,215"/>
+<area shape="poly" id="edge4_Node000004_Node000004" title=" " alt="" coords="337,166,335,157,344,148,362,143,389,141,419,143,439,152,433,152,418,148,389,146,363,148,347,153,340,159,341,168"/>
+<area shape="rect" id="Node000005" href="$classParameters.html#afa76ba89e589858ec888bf252cd53017" title="Return the size of a Parameters." alt="" coords="588,99,750,126"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="467,164,564,137,599,130,594,132,566,142,469,169"/>
+<area shape="rect" id="Node000006" href="$classParameters.html#af00467aef4a7926ef1ec8cb8af35a11b" title="Return a vector of Parameter." alt="" coords="580,151,758,178"/>
+<area shape="poly" id="edge6_Node000004_Node000006" title=" " alt="" coords="479,179,568,173,562,175,480,184"/>
+<area shape="rect" id="Node000007" href="$classParameters.html#a2a6c7e020869c491b9ea17480dee7d93" title="Search a parameter by its name." alt="" coords="565,203,773,230"/>
+<area shape="poly" id="edge7_Node000004_Node000007" title=" " alt="" coords="479,196,552,205,547,205,480,201"/>
+<area shape="rect" id="Node000008" href="$classParameters.html#a0e13f094e597ed37a9329ae943ed610d" title=" " alt="" coords="578,279,761,306"/>
+<area shape="poly" id="edge8_Node000004_Node000008" title=" " alt="" coords="480,210,518,222,628,271,623,271,516,227,479,215"/>
+<area shape="poly" id="edge9_Node000008_Node000008" title=" " alt="" coords="622,277,614,270,620,260,639,254,669,252,702,255,722,264,716,264,701,260,669,257,640,259,623,264,619,269,627,279"/>
+<area shape="poly" id="edge11_Node000009_Node000009" title=" " alt="" coords="337,259,335,251,344,242,362,236,389,234,419,237,439,245,433,245,418,242,389,239,363,241,347,246,340,252,341,262"/>
+</map>

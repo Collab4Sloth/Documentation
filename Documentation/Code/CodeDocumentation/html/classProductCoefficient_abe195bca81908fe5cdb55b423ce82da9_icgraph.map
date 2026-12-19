@@ -1,0 +1,5 @@
+<map id="ProductCoefficient::variational_dimension" name="ProductCoefficient::variational_dimension">
+<area shape="rect" id="Node000001" title="Dimension of the gradients of the variational factors, 0 if there is none." alt="" coords="235,5,414,50"/>
+<area shape="rect" id="Node000002" href="$classProductCoefficient.html#a8efd875eb0bd0777241a5e4f3943ccbb" title="Evaluation of a variational product (see FunctionCoefficient::eval_variational_batch): product rule w..." alt="" coords="5,5,187,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="217,28,187,30,187,25,222,27"/>
+</map>

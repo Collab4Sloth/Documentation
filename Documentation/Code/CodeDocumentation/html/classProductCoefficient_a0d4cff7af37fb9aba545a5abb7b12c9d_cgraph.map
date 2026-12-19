@@ -1,0 +1,9 @@
+<map id="ProductCoefficient::uses_auxiliary_gradients" name="ProductCoefficient::uses_auxiliary_gradients">
+<area shape="rect" id="Node000001" title="True if a variational factor reads the gradients of its auxiliary variables." alt="" coords="5,75,204,119"/>
+<area shape="rect" id="Node000002" href="$classFunctionCoefficient.html#af2e0ca5907426edd5d25b374bf1c9b17" title="Construct a new FunctionCoefficient::FunctionCoefficient object." alt="" coords="270,5,432,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="186,72,257,53,253,56,188,77"/>
+<area shape="rect" id="Node000003" href="$classFunctionCoefficient.html#a6503441dcf2513c4deaf8afd86df6f9a" title=" " alt="" coords="274,75,428,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="204,94,261,96,256,98,205,100"/>
+<area shape="rect" id="Node000004" href="$classFunctionCoefficient.html#a8ca46214f9336810e5ff77264303cb73" title="True if a variational coefficient reads the gradients of its auxiliary variables." alt="" coords="252,144,450,189"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="187,117,257,139,252,140,186,123"/>
+</map>

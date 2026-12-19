@@ -1,0 +1,10 @@
+<map id="AuxiliaryCoefficient.hpp" name="AuxiliaryCoefficient.hpp">
+<area shape="rect" id="Node000001" title="Coefficient depending only on auxiliary variables, built by an integrator." alt="" coords="195,5,380,33"/>
+<area shape="rect" id="Node000002" href="$MeltingCalphadNLFormIntegrator_8hpp.html" title="NonlinearFormIntegrator for ad&#45;hoc melting term based on temperature." alt="" coords="5,90,293,117"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="250,43,173,91,170,87,254,40"/>
+<area shape="rect" id="Node000004" href="$MeltingTemperatureNLFormIntegrator_8hpp.html" title="NonlinearFormIntegrator for ad&#45;hoc melting term based on temperature." alt="" coords="317,81,536,126"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="324,39,392,80,387,81,323,44"/>
+<area shape="rect" id="Node000003" href="$ListIntegrators_8hpp.html" title="List of header files contained in the Integrators directory." alt="" coords="211,174,364,201"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="185,123,268,173,263,174,184,128"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="379,133,311,176,309,171,374,135"/>
+</map>

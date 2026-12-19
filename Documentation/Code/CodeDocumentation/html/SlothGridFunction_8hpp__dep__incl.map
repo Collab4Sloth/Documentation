@@ -1,0 +1,22 @@
+<map id="SlothGridFunction.hpp" name="SlothGridFunction.hpp">
+<area shape="rect" id="Node000001" title="Class dedicated to the calculation of the gradient of a GridFunction." alt="" coords="539,5,717,33"/>
+<area shape="rect" id="Node000002" href="$BlockAllenCahnNLFormIntegrator_8hpp.html" title="VF of the AllenCahn equations (splitted form)." alt="" coords="5,157,291,184"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="521,29,407,49,345,64,285,83,250,100,216,120,165,158,162,154,213,116,247,96,283,79,343,58,406,43,526,27"/>
+<area shape="rect" id="Node000004" href="$DiffusionFluxNLFormIntegrator_8hpp.html" title="inter&#45;diffusion integrator" alt="" coords="296,81,565,109"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="576,40,467,83,465,78,581,38"/>
+<area shape="rect" id="Node000005" href="$MassDiffusionFluxNLFormIntegrator_8hpp.html" title="Class dedicated to the VF of diffusion flux (gradient of chemical potential) used in mass balance equ..." alt="" coords="314,157,619,184"/>
+<area shape="poly" id="edge6_Node000001_Node000005" title=" " alt="" coords="620,45,603,80,579,111,541,139,502,159,500,154,539,134,575,107,599,77,615,49"/>
+<area shape="rect" id="Node000006" href="$NeumannNLFormIntegrator_8hpp.html" title="Neumann integrator." alt="" coords="643,157,888,184"/>
+<area shape="poly" id="edge7_Node000001_Node000006" title=" " alt="" coords="641,45,659,76,682,107,712,133,744,157,739,156,709,138,678,110,655,79,639,49"/>
+<area shape="rect" id="Node000007" href="$RobinNLFormIntegrator_8hpp.html" title="Robin integrator." alt="" coords="691,81,909,109"/>
+<area shape="poly" id="edge9_Node000001_Node000007" title=" " alt="" coords="673,37,772,81,767,81,673,42"/>
+<area shape="rect" id="Node000008" href="$SlothGridFunction_8cpp.html" title="Class dedicated to the calculation of the gradient of a GridFunction." alt="" coords="932,81,1108,109"/>
+<area shape="poly" id="edge12_Node000001_Node000008" title=" " alt="" coords="714,34,952,80,947,81,714,39"/>
+<area shape="rect" id="Node000003" href="$ListIntegrators_8hpp.html" title="List of header files contained in the Integrators directory." alt="" coords="539,232,693,260"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="247,185,540,231,537,235,247,190"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="445,121,463,157,458,155,443,125"/>
+<area shape="poly" id="edge5_Node000005_Node000003" title=" " alt="" coords="508,189,592,232,587,232,506,194"/>
+<area shape="poly" id="edge8_Node000006_Node000003" title=" " alt="" coords="728,191,643,234,642,229,722,192"/>
+<area shape="poly" id="edge10_Node000007_Node000003" title=" " alt="" coords="850,113,876,127,898,144,909,164,908,175,902,186,888,198,868,208,816,223,754,235,693,242,693,236,753,229,814,218,866,203,885,193,898,183,903,174,904,165,894,148,873,132,849,118"/>
+<area shape="poly" id="edge11_Node000007_Node000006" title=" " alt="" coords="789,121,773,158,770,154,785,124"/>
+</map>

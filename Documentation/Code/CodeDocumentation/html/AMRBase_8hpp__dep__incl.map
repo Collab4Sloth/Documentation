@@ -1,0 +1,32 @@
+<map id="AMRBase.hpp" name="AMRBase.hpp">
+<area shape="rect" id="Node000001" title="Base class orchestrating adaptive mesh refinement (AMR): defines the common criteria (error estimator..." alt="" coords="178,5,297,33"/>
+<area shape="rect" id="Node000002" href="$ListAMR_8hpp.html" title="List of header files contained in the AMR directory." alt="" coords="72,157,184,184"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="161,33,73,53,36,67,14,83,9,94,9,104,15,114,24,123,53,140,87,155,82,157,50,145,21,127,10,117,4,105,4,93,10,79,34,62,72,48,164,29"/>
+<area shape="rect" id="Node000004" href="$MultiVariableMaxAMR_8hpp.html" title="AMR strategy combining several variables into a single, shared mesh mutation: for each element,..." alt="" coords="24,81,232,109"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="203,44,149,83,146,79,207,40"/>
+<area shape="rect" id="Node000005" href="$ProblemBase_8hpp.html" title="Base class for building Problems." alt="" coords="465,81,607,109"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="306,35,485,79,480,82,306,40"/>
+<area shape="rect" id="Node000012" href="$SingleVariableAMR_8hpp.html" title="AMR strategy driven by a single, designated variable: error estimation, refinement and derefinement d..." alt="" coords="256,81,440,109"/>
+<area shape="poly" id="edge17_Node000001_Node000012" title=" " alt="" coords="270,39,331,80,326,81,269,44"/>
+<area shape="rect" id="Node000003" href="$sloth_8hpp.html" title="List of SLOTH header files." alt="" coords="483,308,568,336"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="178,188,492,306,489,310,177,193"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="129,122,131,157,125,156,127,127"/>
+<area shape="rect" id="Node000006" href="$Calphad__problem_8hpp.html" title="Class used to defined a Calphad_Problem objet." alt="" coords="208,157,381,184"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="476,115,339,159,337,154,481,112"/>
+<area shape="rect" id="Node000008" href="$MPIProblem_8hpp.html" title="Class used to defined a MPI_Problem objet." alt="" coords="406,157,543,184"/>
+<area shape="poly" id="edge9_Node000005_Node000008" title=" " alt="" coords="518,119,487,158,484,154,513,122"/>
+<area shape="rect" id="Node000009" href="$Problem_8hpp.html" title="Class used to defined a PDE Problem." alt="" coords="760,157,869,184"/>
+<area shape="poly" id="edge11_Node000005_Node000009" title=" " alt="" coords="600,110,768,156,762,157,600,116"/>
+<area shape="rect" id="Node000011" href="$PropertyProblem_8hpp.html" title="Class used to compute primary variables as a function of auxialiary variables." alt="" coords="568,157,736,184"/>
+<area shape="poly" id="edge15_Node000005_Node000011" title=" " alt="" coords="570,115,634,156,629,156,569,120"/>
+<area shape="rect" id="Node000007" href="$ListProblems_8hpp.html" title=" " alt="" coords="455,232,596,260"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="351,187,487,231,482,232,350,192"/>
+<area shape="poly" id="edge8_Node000007_Node000003" title=" " alt="" coords="527,274,527,309,523,306,524,278"/>
+<area shape="poly" id="edge10_Node000008_Node000007" title=" " alt="" coords="494,195,519,233,514,231,491,200"/>
+<area shape="poly" id="edge12_Node000009_Node000007" title=" " alt="" coords="751,188,578,234,577,229,745,189"/>
+<area shape="rect" id="Node000010" href="$Time_8hpp.html" title="Main time loop." alt="" coords="721,232,807,260"/>
+<area shape="poly" id="edge13_Node000009_Node000010" title=" " alt="" coords="799,196,775,234,772,230,795,199"/>
+<area shape="poly" id="edge14_Node000010_Node000003" title=" " alt="" coords="710,265,569,310,568,305,704,265"/>
+<area shape="poly" id="edge16_Node000011_Node000007" title=" " alt="" coords="619,191,549,234,547,229,614,193"/>
+<area shape="poly" id="edge18_Node000012_Node000002" title=" " alt="" coords="293,116,169,159,166,154,296,112"/>
+</map>

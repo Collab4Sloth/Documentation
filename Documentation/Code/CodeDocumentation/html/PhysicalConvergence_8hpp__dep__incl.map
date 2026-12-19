@@ -1,0 +1,38 @@
+<map id="PhysicalConvergence.hpp" name="PhysicalConvergence.hpp">
+<area shape="rect" id="Node000001" title="Class used to define a PhysicalConvergence criterion (physical increment allowed per time&#45;step)." alt="" coords="418,5,616,33"/>
+<area shape="rect" id="Node000002" href="$Calphad__problem_8hpp.html" title="Class used to defined a Calphad_Problem objet." alt="" coords="392,157,565,184"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="512,46,484,158,479,155,508,50"/>
+<area shape="rect" id="Node000004" href="$sloth_8hpp.html" title="List of SLOTH header files." alt="" coords="518,308,604,336"/>
+<area shape="poly" id="edge24_Node000001_Node000004" title=" " alt="" coords="400,23,256,33,180,43,111,58,55,79,35,91,19,106,11,122,9,140,14,160,28,183,42,197,61,210,113,234,179,255,252,272,401,299,520,316,515,316,400,304,251,278,177,260,111,239,59,214,39,201,24,186,9,162,3,140,5,120,15,102,31,87,53,74,110,53,179,38,255,27,405,19"/>
+<area shape="rect" id="Node000005" href="$Convergence_8cpp.html" title="Class used to build and manage PhysicalConvergence." alt="" coords="773,157,914,184"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="606,34,670,52,734,79,791,117,834,157,829,156,788,121,732,83,669,57,606,40"/>
+<area shape="rect" id="Node000006" href="$Convergence_8hpp.html" title="Class used to build and manage PhysicalConvergence." alt="" coords="579,81,721,109"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="554,38,629,80,624,81,553,43"/>
+<area shape="rect" id="Node000007" href="$Problem_8hpp.html" title="Class used to defined a PDE Problem." alt="" coords="589,157,698,184"/>
+<area shape="poly" id="edge16_Node000001_Node000007" title=" " alt="" coords="530,45,548,76,570,107,597,133,626,156,620,156,594,137,566,110,543,79,528,50"/>
+<area shape="rect" id="Node000009" href="$PropertyProblem_8hpp.html" title="Class used to compute primary variables as a function of auxialiary variables." alt="" coords="199,157,368,184"/>
+<area shape="poly" id="edge23_Node000001_Node000009" title=" " alt="" coords="400,30,349,50,324,64,303,83,292,100,287,120,285,158,280,155,281,119,287,98,299,79,321,60,347,45,405,27"/>
+<area shape="rect" id="Node000010" href="$PhysicalConvergence_8cpp.html" title="Class used to define a PhysicalConvergence criterion (physical increment allowed per time&#45;step)." alt="" coords="796,81,992,109"/>
+<area shape="poly" id="edge15_Node000001_Node000010" title=" " alt="" coords="600,34,829,80,824,81,600,39"/>
+<area shape="rect" id="Node000011" href="$ProblemBase_8hpp.html" title="Base class for building Problems." alt="" coords="312,81,455,109"/>
+<area shape="poly" id="edge17_Node000001_Node000011" title=" " alt="" coords="478,42,409,83,406,78,482,39"/>
+<area shape="rect" id="Node000003" href="$ListProblems_8hpp.html" title=" " alt="" coords="408,232,549,260"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="480,198,480,233,476,230,477,202"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="505,268,549,308,544,307,503,273"/>
+<area shape="poly" id="edge6_Node000006_Node000002" title=" " alt="" coords="608,114,510,159,508,154,603,116"/>
+<area shape="poly" id="edge14_Node000006_Node000004" title=" " alt="" coords="682,116,700,134,713,156,716,170,715,187,706,221,687,262,669,279,648,292,605,311,603,306,645,288,665,274,683,258,701,219,710,186,710,171,708,158,696,137,680,121"/>
+<area shape="poly" id="edge7_Node000006_Node000005" title=" " alt="" coords="699,112,812,156,807,156,699,117"/>
+<area shape="poly" id="edge8_Node000006_Node000007" title=" " alt="" coords="649,122,647,158,643,155,646,127"/>
+<area shape="poly" id="edge12_Node000006_Node000009" title=" " alt="" coords="567,114,350,159,349,153,572,111"/>
+<area shape="poly" id="edge9_Node000007_Node000003" title=" " alt="" coords="603,190,508,234,507,229,598,192"/>
+<area shape="rect" id="Node000008" href="$Time_8hpp.html" title="Main time loop." alt="" coords="587,232,673,260"/>
+<area shape="poly" id="edge10_Node000007_Node000008" title=" " alt="" coords="640,198,635,234,631,230,637,202"/>
+<area shape="poly" id="edge11_Node000008_Node000004" title=" " alt="" coords="610,271,574,310,572,305,605,273"/>
+<area shape="poly" id="edge13_Node000009_Node000003" title=" " alt="" coords="333,188,446,231,441,232,332,193"/>
+<area shape="poly" id="edge18_Node000011_Node000002" title=" " alt="" coords="413,116,464,156,459,156,412,121"/>
+<area shape="poly" id="edge21_Node000011_Node000007" title=" " alt="" coords="445,111,600,155,594,157,444,116"/>
+<area shape="poly" id="edge22_Node000011_Node000009" title=" " alt="" coords="356,117,303,158,300,154,351,120"/>
+<area shape="rect" id="Node000012" href="$MPIProblem_8hpp.html" title="Class used to defined a MPI_Problem objet." alt="" coords="38,157,175,184"/>
+<area shape="poly" id="edge19_Node000011_Node000012" title=" " alt="" coords="318,115,157,159,155,154,321,111"/>
+<area shape="poly" id="edge20_Node000012_Node000003" title=" " alt="" coords="188,185,413,230,409,234,188,191"/>
+</map>

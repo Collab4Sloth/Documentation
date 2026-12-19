@@ -1,0 +1,7 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" title=" " alt="" coords="5,14,222,42"/>
+<area shape="rect" id="Node000001" href="$classBDF2Solver.html" title="Variable&#45;step BDF2 scheme written as a backward Euler step with an effective state and an effective t..." alt="" coords="270,14,372,42"/>
+<area shape="poly" id="edge54_Node000000_Node000001" title=" " alt="" coords="237,25,272,28,266,28,237,30"/>
+<area shape="rect" id="Node000002" href="$classSlothBDF2Solver.html" title="BDF2 (BDF2Solver) for a SLOTH problem." alt="" coords="420,5,583,50"/>
+<area shape="poly" id="edge55_Node000001_Node000002" title=" " alt="" coords="388,25,422,28,417,28,388,30"/>
+</map>

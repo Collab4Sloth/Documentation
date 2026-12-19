@@ -1,0 +1,10 @@
+<map id="Tessellation::from_external_csv" name="Tessellation::from_external_csv">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,22,147,67"/>
+<area shape="rect" id="Node000002" href="$classTessellation.html#afb07d4672d374ef81eef547b3844e55a" title=" " alt="" coords="439,5,573,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="147,38,424,21,423,27,147,43"/>
+<area shape="rect" id="Node000003" href="$classTessellation.html#ab5b7b46fcbbf99355e08f3d59f43c9f9" title=" " alt="" coords="195,56,384,84"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="147,50,182,56,176,57,147,56"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="351,53,427,37,432,37,352,58"/>
+<area shape="rect" id="Node000004" href="$classTessellation.html#a9063cdef6f8bb109e216c5e37cabeb58" title=" " alt="" coords="432,57,580,85"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="385,68,419,71,414,71,385,73"/>
+</map>

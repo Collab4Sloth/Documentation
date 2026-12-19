@@ -1,0 +1,9 @@
+<map id="SumCoefficient::is_isotropic" name="SumCoefficient::is_isotropic">
+<area shape="rect" id="Node000001" title="True if the sum is variational and all its variational terms are isotropic and not explicit (non&#45;vari..." alt="" coords="5,40,149,85"/>
+<area shape="rect" id="Node000002" href="$classSumCoefficient.html#a57e429fb56499345716c16b4bf879c8d" title="True if at least one term is variational: the sum is then evaluated by eval_variational_batch only." alt="" coords="197,40,340,85"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="149,60,184,62,179,63,149,65"/>
+<area shape="rect" id="Node000003" href="$classFunctionCoefficient.html#af2e0ca5907426edd5d25b374bf1c9b17" title="Construct a new FunctionCoefficient::FunctionCoefficient object." alt="" coords="388,5,549,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="340,47,375,44,370,45,341,53"/>
+<area shape="rect" id="Node000004" href="$classFunctionCoefficient.html#a6503441dcf2513c4deaf8afd86df6f9a" title=" " alt="" coords="392,75,545,119"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="341,72,379,81,374,81,340,77"/>
+</map>

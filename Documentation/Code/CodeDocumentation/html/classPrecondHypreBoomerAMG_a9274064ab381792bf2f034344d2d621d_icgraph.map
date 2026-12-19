@@ -1,0 +1,5 @@
+<map id="PrecondHypreBoomerAMG::create_solver" name="PrecondHypreBoomerAMG::create_solver">
+<area shape="rect" id="Node000001" title="Create preconditioner based of the PreconditionerType and a list of Parameters." alt="" coords="227,5,435,50"/>
+<area shape="rect" id="Node000002" href="$classSlothSolver.html#aa9c78d816c02f2d4ab70af64cb3f7791" title="Create the linear solver depending on SolverType." alt="" coords="5,14,179,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="208,28,179,30,179,25,214,27"/>
+</map>

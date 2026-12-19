@@ -1,0 +1,7 @@
+<map id="VariableSolution&lt; DIM &gt;" name="VariableSolution&lt; DIM &gt;">
+<area shape="rect" id="Node000001" title="Common description of a field attached to a Variable (initial condition or analytical solution),..." alt="" coords="76,5,268,33"/>
+<area shape="rect" id="Node000002" href="$classAnalyticalSolution.html" title="Analytical solution of a Variable, used to compute errors." alt="" coords="5,81,150,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="148,42,104,82,101,78,143,45"/>
+<area shape="rect" id="Node000003" href="$classInitialCondition.html" title="Initial condition of a Variable." alt="" coords="174,90,360,117"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="200,41,255,89,249,89,198,46"/>
+</map>

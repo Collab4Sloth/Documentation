@@ -1,0 +1,9 @@
+<map id="BlockAllenCahnNLFormIntegrator&lt; VARS &gt;" name="BlockAllenCahnNLFormIntegrator&lt; VARS &gt;">
+<area shape="rect" id="Node000001" title="Class dedicated to the VF of the AllenCahn equation (splitted form)." alt="" coords="93,268,348,313"/>
+<area shape="rect" id="Node000002" href="$classSlothNLFormIntegrator.html" title="Class prodiving common methods to all NLFormIntegrators." alt="" coords="5,106,188,151"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="124,161,207,267,201,269,121,165"/>
+<area shape="rect" id="Node000003" href="$classParameters.html" title=" " alt="" coords="47,5,146,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="97,46,99,106,94,105,96,51"/>
+<area shape="rect" id="Node000004" href="$classCoefficients.html" title="Class used to manage a collection of Coefficient." alt="" coords="212,114,312,142"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="257,156,228,269,224,267,252,158"/>
+</map>

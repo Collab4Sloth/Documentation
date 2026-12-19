@@ -1,0 +1,17 @@
+<map id="specialized_spatial_constructor&lt; T, 1 &gt;::operator()" name="specialized_spatial_constructor&lt; T, 1 &gt;::operator()">
+<area shape="rect" id="Node000001" title="operator() specialized for a mesh built from GMSH file" alt="" coords="5,117,164,178"/>
+<area shape="rect" id="Node000002" href="$classSpatialDiscretization.html#a3463c09a77a0c6563a353d97cf56dfa4" title="Apply nb_ref uniform refinement." alt="" coords="212,5,422,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="124,114,165,86,210,60,227,55,223,58,213,65,168,91,128,118"/>
+<area shape="rect" id="Node000003" href="$structMeshes.html#a41bce2494d7e83bb16a7f79faf1c5d97" title=" " alt="" coords="260,74,374,102"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="163,123,211,110,247,103,242,106,212,116,165,128"/>
+<area shape="rect" id="Node000005" href="$classSpatialDiscretization.html#ac02700b79f87fea97df0417440afadf5" title="Build the parallel mesh by reading pre&#45;split per&#45;rank GMSH files." alt="" coords="223,125,410,170"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="164,145,210,147,205,149,165,150"/>
+<area shape="rect" id="Node000006" href="$classSpatialDiscretization.html#a8400a265a094312b4d57708d44f9d627" title="Set the FE_Collection, the FE_Space and associated size." alt="" coords="217,195,416,239"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="164,169,228,189,222,191,164,174"/>
+<area shape="rect" id="Node000008" href="$classSlothInfo.html#ad6fa3fa2789f2c6779ba9c6ec2712c31" title="Print information on Normal mode." alt="" coords="244,263,390,291"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="116,176,160,215,213,249,232,259,227,259,210,254,157,219,115,182"/>
+<area shape="rect" id="Node000004" href="$structPhaseFieldPrivate_1_1mmap.html#a412a60528e4d31d7d3fa2d4c80480df1" title=" " alt="" coords="470,65,622,110"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="374,85,457,87,452,88,375,90"/>
+<area shape="rect" id="Node000007" href="$classSlothInfo.html#a854d3cafdb9f5a77f1063a27d2a27e04" title="Print information on Debug mode." alt="" coords="478,203,614,231"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="417,214,466,217,460,217,417,220"/>
+</map>

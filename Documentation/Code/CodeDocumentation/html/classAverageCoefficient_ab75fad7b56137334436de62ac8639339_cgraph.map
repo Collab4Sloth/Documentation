@@ -1,0 +1,7 @@
+<map id="AverageCoefficient::eval_batch" name="AverageCoefficient::eval_batch">
+<area shape="rect" id="Node000001" title="Evaluation by batch (see FunctionCoefficient::eval_batch): g evaluated by batch at each point of the ..." alt="" coords="5,36,155,81"/>
+<area shape="rect" id="Node000002" href="$classAverageCoefficient.html#aa657fdf23f65bf4ce8f840dbb3b77d90" title="Number of variables of the evaluation by batch: the one of g." alt="" coords="205,5,366,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="155,45,192,41,187,43,156,50"/>
+<area shape="rect" id="Node000003" href="$classAverageCoefficient.html#abbc603cc5a23297c00258f313fd272ad" title="Value: average of g (Value), g(u_{n+1}) (Gradient)." alt="" coords="203,74,369,102"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="155,66,190,73,184,74,155,72"/>
+</map>

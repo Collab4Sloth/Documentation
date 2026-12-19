@@ -1,0 +1,7 @@
+<map id="BDF2Solver::Step" name="BDF2Solver::Step">
+<area shape="rect" id="Node000001" title="One BDF2 step (backward Euler if there is no previous state)." alt="" coords="5,32,147,60"/>
+<area shape="rect" id="Node000002" href="$classBDF2Solver.html#a1df90c6874ee84372eceb78486bd4ab9" title="Coefficients {a, b, beta} of the variable&#45;step BDF2 scheme for the ratio w = dt_n / dt_{n&#45;1}..." alt="" coords="195,5,384,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="146,34,182,32,177,34,147,40"/>
+<area shape="rect" id="Node000003" href="$classBDF2Solver.html#af94a2002970cc805b1ce4653b4009abc" title="Maximal ratio dt_n / dt_{n&#45;1}: 1 + sqrt(2) (std::sqrt is not constexpr before C++26)." alt="" coords="202,57,377,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="147,52,189,59,184,59,147,57"/>
+</map>

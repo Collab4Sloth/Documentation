@@ -1,0 +1,7 @@
+<map id="SplitAdvectionNLFormIntegrator&lt; VARS &gt;" name="SplitAdvectionNLFormIntegrator&lt; VARS &gt;">
+<area shape="rect" id="Node000001" title="Advection term for the split (phi, mu) Cahn&#45;Hilliard formulation." alt="" coords="5,191,252,235"/>
+<area shape="rect" id="Node000002" href="$classAdvectionNLFormIntegrator.html" title="Volume part of the conservative advection term div(v u_c), integrated by parts." alt="" coords="21,98,236,143"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="130,156,131,192,126,189,127,160"/>
+<area shape="rect" id="Node000003" href="$classSlothNLFormIntegrator.html" title="Class prodiving common methods to all NLFormIntegrators." alt="" coords="37,5,220,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="130,63,131,99,126,97,127,68"/>
+</map>

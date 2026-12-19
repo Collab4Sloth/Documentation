@@ -1,0 +1,7 @@
+<map id="MassTimeNLFormIntegrator&lt; VARS &gt;" name="MassTimeNLFormIntegrator&lt; VARS &gt;">
+<area shape="rect" id="Node000001" title="Class dedicated to the VF of the time derivative of a conserved species, chi(u, aux) du/dt,..." alt="" coords="5,191,223,235"/>
+<area shape="rect" id="Node000002" href="$classTimeNLFormIntegrator.html" title="Class dedicated to the VF of the time&#45;derivative (eg. LHS of Allen&#45;Cahn equation)." alt="" coords="23,98,205,143"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="116,156,116,192,112,189,112,160"/>
+<area shape="rect" id="Node000003" href="$classSlothNLFormIntegrator.html" title="Class prodiving common methods to all NLFormIntegrators." alt="" coords="23,5,205,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="115,63,117,98,111,97,113,68"/>
+</map>

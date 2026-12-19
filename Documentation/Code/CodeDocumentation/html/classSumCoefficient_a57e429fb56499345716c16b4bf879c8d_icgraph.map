@@ -1,0 +1,7 @@
+<map id="SumCoefficient::is_variational" name="SumCoefficient::is_variational">
+<area shape="rect" id="Node000001" title="True if at least one term is variational: the sum is then evaluated by eval_variational_batch only." alt="" coords="214,40,357,85"/>
+<area shape="rect" id="Node000002" href="$classSumCoefficient.html#ab80a0b5be92175809ffae4de186396cf" title="Evaluation of a variational sum (see FunctionCoefficient::eval_variational_batch)." alt="" coords="5,5,166,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="196,48,166,44,166,39,201,47"/>
+<area shape="rect" id="Node000003" href="$classSumCoefficient.html#a08774a1cd4197b8e4c6cf0826260de07" title="True if the sum is variational and all its variational terms are isotropic and not explicit (non&#45;vari..." alt="" coords="14,75,157,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="196,78,158,87,157,82,201,77"/>
+</map>

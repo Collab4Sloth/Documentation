@@ -1,0 +1,12 @@
+<map id="Coupling.hpp" name="Coupling.hpp">
+<area shape="rect" id="Node000001" title="Class to define a Coupling object." alt="" coords="88,5,202,33"/>
+<area shape="rect" id="Node000002" href="$CouplingFactory_8hpp.html" title="Helper building Coupling&lt;PB, PB, ..., PB&gt; (N times) from a std::vector&lt;PB&gt;, with N given explicitly a..." alt="" coords="5,81,168,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="124,48,99,82,95,79,127,43"/>
+<area shape="rect" id="Node000004" href="$sloth_8hpp.html" title="List of SLOTH header files." alt="" coords="160,232,245,260"/>
+<area shape="poly" id="edge5_Node000001_Node000004" title=" " alt="" coords="163,43,182,80,194,123,200,166,205,233,200,231,195,166,188,124,177,82,162,49"/>
+<area shape="rect" id="Node000003" href="$ListFactory_8hpp.html" title="List of Factory used to simplify tests setup." alt="" coords="26,157,152,184"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="89,122,91,157,86,156,86,127"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="123,190,185,231,180,233,121,196"/>
+<area shape="rect" id="Node000005" href="$tests_8hpp.html" title="Usefull aliases for tests depending on the dimension of space." alt="" coords="47,232,131,260"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="91,198,92,233,87,231,87,202"/>
+</map>

@@ -1,0 +1,22 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" title=" " alt="" coords="60,166,190,194"/>
+<area shape="rect" id="Node000001" href="$classOperatorBase.html" title="Base class for building Steady and TimeDependent PhaseFieldOperators." alt="" coords="330,114,520,142"/>
+<area shape="poly" id="edge56_Node000000_Node000001" title=" " alt="" coords="204,163,343,141,338,143,206,168"/>
+<area shape="rect" id="Node000008" href="$classPhaseFieldReducedOperator.html" title=" " alt="" coords="316,166,534,194"/>
+<area shape="poly" id="edge61_Node000000_Node000008" title=" " alt="" coords="205,177,319,179,314,181,205,182"/>
+<area shape="rect" id="Node000009" href="$classSteadyPhaseFieldReducedOperator.html" title=" " alt="" coords="293,218,557,246"/>
+<area shape="poly" id="edge62_Node000000_Node000009" title=" " alt="" coords="205,191,343,216,338,218,205,196"/>
+<area shape="rect" id="Node000002" href="$classSteadyOperator.html" title=" " alt="" coords="605,144,839,189"/>
+<area shape="poly" id="edge57_Node000001_Node000002" title=" " alt="" coords="535,139,607,151,602,151,535,145"/>
+<area shape="rect" id="Node000003" href="$classTransientOperator.html" title=" " alt="" coords="640,5,804,50"/>
+<area shape="poly" id="edge58_Node000001_Node000003" title=" " alt="" coords="511,107,556,91,580,76,604,60,637,50,642,48,606,65,582,80,558,95,512,112"/>
+<area shape="rect" id="Node000007" href="$classSteadyOperator.html" title="SteadyOperator class." alt="" coords="644,213,800,258"/>
+<area shape="poly" id="edge59_Node000001_Node000007" title=" " alt="" coords="535,142,558,152,574,163,583,176,592,187,606,199,647,219,641,218,604,203,588,191,579,179,570,167,556,157,534,147"/>
+<area shape="rect" id="Node000005" href="$classTransientOperator.html" title="TransientOperator class." alt="" coords="643,75,801,119"/>
+<area shape="poly" id="edge60_Node000001_Node000005" title=" " alt="" coords="535,114,645,105,640,106,536,119"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="5,54,245,82"/>
+<area shape="rect" id="Node000004" href="$classSlothTimeDependentOperator.html" title=" " alt="" coords="311,54,538,82"/>
+<area shape="poly" id="edge63_Node000006_Node000004" title=" " alt="" coords="259,65,313,67,308,69,261,70"/>
+<area shape="poly" id="edge64_Node000004_Node000003" title=" " alt="" coords="547,49,642,38,637,39,549,54"/>
+<area shape="poly" id="edge65_Node000004_Node000005" title=" " alt="" coords="554,78,645,89,640,90,554,83"/>
+</map>

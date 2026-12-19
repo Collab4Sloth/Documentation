@@ -1,0 +1,82 @@
+<map id="SlothInfo::debug" name="SlothInfo::debug">
+<area shape="rect" id="Node000001" title="Print information on Debug mode." alt="" coords="531,688,666,716"/>
+<area shape="rect" id="Node000002" href="$classPrecondDSmoother.html#a286f01fb24a1d08cc00950b04e9e0bfc" title="Create preconditioner based of the PreconditionerType and a list of Parameters." alt="" coords="275,213,480,258"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="596,673,594,594,580,487,566,430,545,373,517,319,481,272,470,261,468,256,485,268,522,317,550,371,571,428,585,486,599,594,601,674"/>
+<area shape="rect" id="Node000004" href="$classPrecondHypreBoomerAMG.html#a9274064ab381792bf2f034344d2d621d" title="Create preconditioner based of the PreconditionerType and a list of Parameters." alt="" coords="273,283,482,327"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="594,672,588,606,571,517,557,470,537,423,512,380,481,342,469,330,467,325,485,338,517,377,542,421,562,468,576,516,593,605,599,673"/>
+<area shape="rect" id="Node000005" href="$classPrecondHypreDiagScale.html#addd6474561b2dc1caef97fbf187bae91" title="Create preconditioner based of the PreconditionerType and a list of Parameters." alt="" coords="283,352,472,397"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="592,673,582,618,562,548,548,511,530,475,508,441,481,411,468,400,467,395,485,407,512,438,534,472,553,509,567,546,587,617,597,674"/>
+<area shape="rect" id="Node000006" href="$classPrecondHypreILU.html#a7e7defa37401cea9cac7183a5994b13b" title="Create preconditioner based of the PreconditionerType and a list of Parameters." alt="" coords="280,421,474,466"/>
+<area shape="poly" id="edge7_Node000001_Node000006" title=" " alt="" coords="588,673,574,631,552,579,522,526,503,502,481,480,467,469,465,464,485,476,507,498,526,523,557,577,579,629,593,673"/>
+<area shape="rect" id="Node000007" href="$classPrecondHypreSmoother.html#aadca5acda7af3396285f385654c24a1b" title="Create preconditioner based of the PreconditionerType and a list of Parameters." alt="" coords="284,491,470,535"/>
+<area shape="poly" id="edge9_Node000001_Node000007" title=" " alt="" coords="581,675,542,612,514,579,481,550,464,538,462,533,485,546,518,575,546,609,586,674"/>
+<area shape="rect" id="Node000008" href="$classSolverBICGSTAB.html#a088138ab2b4e2295192b98abd8e4eefc" title="Create a iterative solver based of the SolverType and a list of Parameters." alt="" coords="284,560,471,605"/>
+<area shape="poly" id="edge11_Node000001_Node000008" title=" " alt="" coords="568,679,529,649,482,619,458,608,456,603,484,615,532,645,573,678"/>
+<area shape="rect" id="Node000009" href="$classSolverCG.html#a22bb7e38585bc24764881aa0f5aa200c" title=" " alt="" coords="286,628,469,656"/>
+<area shape="poly" id="edge13_Node000001_Node000009" title=" " alt="" coords="535,685,482,670,442,659,439,654,484,665,540,682"/>
+<area shape="rect" id="Node000010" href="$classSolverGMRES.html#aea5f0ae2948f5e66d2ef5d508ce61f68" title=" " alt="" coords="293,680,462,725"/>
+<area shape="poly" id="edge15_Node000001_Node000010" title=" " alt="" coords="513,704,464,705,461,700,518,701"/>
+<area shape="rect" id="Node000011" href="$classSolverHypreFGMRES.html#a54588ca870f9439ec8f4bccd7d8615a8" title="Create a iterative solver based of the SolverType and a list of Parameters." alt="" coords="288,749,466,794"/>
+<area shape="poly" id="edge17_Node000001_Node000011" title=" " alt="" coords="536,723,453,751,449,747,540,719"/>
+<area shape="rect" id="Node000012" href="$classSolverHypreGMRES.html#a94293cedbdd903adcd5866ce3554ef10" title="Create a iterative solver based of the SolverType and a list of Parameters." alt="" coords="272,5,483,50"/>
+<area shape="poly" id="edge19_Node000001_Node000012" title=" " alt="" coords="593,672,585,543,565,361,550,267,531,182,508,112,495,85,481,64,471,53,469,48,485,61,500,82,513,110,537,181,555,266,570,360,590,543,599,673"/>
+<area shape="rect" id="Node000013" href="$classSolverHyprePCG.html#af4a480332bac2a5014c3e2a84f3403ba" title="Create a iterative solver based of the SolverType and a list of Parameters." alt="" coords="284,75,471,119"/>
+<area shape="poly" id="edge21_Node000001_Node000013" title=" " alt="" coords="593,673,582,556,561,394,546,312,528,237,506,175,481,133,470,123,469,117,485,130,511,173,533,235,551,311,566,393,587,555,598,673"/>
+<area shape="rect" id="Node000014" href="$classSolverMINRES.html#ace4d6324acb77a33354204e692a2463f" title=" " alt="" coords="290,144,464,189"/>
+<area shape="poly" id="edge23_Node000001_Node000014" title=" " alt="" coords="592,673,579,569,556,428,541,357,524,292,503,239,481,203,466,189,464,184,485,199,508,236,529,290,546,355,562,427,584,568,597,673"/>
+<area shape="rect" id="Node000015" href="$classLSolver.html#ab25ab66df06e194e1f7b87239ba77716" title="Construct a new LSolver::LSolver object without precondnitioner." alt="" coords="311,818,444,846"/>
+<area shape="poly" id="edge25_Node000001_Node000015" title=" " alt="" coords="575,730,537,771,512,791,484,809,446,823,443,819,482,804,509,787,534,767,578,726"/>
+<area shape="rect" id="Node000016" href="$classLSolver.html#aea68e9ca2bd547b8eb0ebf98c428aa9a" title="Construct a new LSolver::LSolver object with a preconditionner." alt="" coords="311,870,444,898"/>
+<area shape="poly" id="edge26_Node000001_Node000016" title=" " alt="" coords="583,733,547,796,518,830,484,859,446,876,443,872,482,855,515,827,543,793,586,728"/>
+<area shape="rect" id="Node000017" href="$classNLSolver.html#a870b7d12fed06d9f03cdf3c8f8e3b73b" title="Construct a new NLSolver::NLSolver object." alt="" coords="299,922,456,950"/>
+<area shape="poly" id="edge27_Node000001_Node000017" title=" " alt="" coords="591,728,578,772,556,821,525,870,485,911,459,925,455,922,481,907,521,866,551,818,573,770,589,733"/>
+<area shape="rect" id="Node000018" href="$classNLSolver.html#a6edb14f7b1e99a6c0c9b37350738a10f" title="Construct a new NLSolver::NLSolver object." alt="" coords="299,974,456,1002"/>
+<area shape="poly" id="edge28_Node000001_Node000018" title=" " alt="" coords="594,729,584,782,564,845,531,908,510,938,485,963,459,978,455,974,481,959,506,934,527,906,559,843,579,781,592,734"/>
+<area shape="rect" id="Node000019" href="$structSetPrecondNLSolver.html#a3579c089c95ed6ddc8ee6678327d2712" title="Main function." alt="" coords="33,1076,196,1121"/>
+<area shape="poly" id="edge29_Node000001_Node000019" title=" " alt="" coords="596,729,590,792,572,868,557,908,538,947,514,984,484,1015,198,1082,195,1078,482,1011,510,980,533,945,552,906,567,867,585,791,595,734"/>
+<area shape="rect" id="Node000020" href="$structSetPrecondSolver.html#aa4e37e62a935fea0c1926352c0ecd1d2" title="Main function." alt="" coords="5,1148,224,1176"/>
+<area shape="poly" id="edge30_Node000001_Node000020" title=" " alt="" coords="596,729,588,839,567,982,552,1054,534,1118,511,1170,499,1190,485,1204,452,1226,421,1237,391,1240,361,1236,298,1216,223,1192,177,1179,174,1174,224,1186,299,1211,362,1231,391,1235,420,1232,449,1221,481,1200,494,1187,507,1168,529,1117,547,1053,562,981,582,838,594,735"/>
+<area shape="rect" id="Node000021" href="$structUtilsSolvers.html#a840e1af50b97b7df296c16477f372d3d" title="Print the name of the Preconditioner." alt="" coords="306,1145,449,1190"/>
+<area shape="poly" id="edge31_Node000001_Node000021" title=" " alt="" coords="599,729,599,810,585,918,570,976,550,1033,522,1087,485,1135,469,1148,451,1157,448,1153,466,1143,481,1131,517,1084,545,1031,565,974,580,917,594,810,598,734"/>
+<area shape="rect" id="Node000022" href="$structUtilsSolvers.html#ad4e84303433eca9ff539ea48b744d9d4" title="Print the name of the Solver." alt="" coords="306,1076,449,1121"/>
+<area shape="poly" id="edge34_Node000001_Node000022" title=" " alt="" coords="597,729,592,798,574,885,559,931,540,977,515,1020,485,1059,469,1072,452,1082,448,1078,466,1068,481,1055,511,1017,535,974,554,929,569,883,586,797,595,734"/>
+<area shape="rect" id="Node000023" href="$classSpatialDiscretization.html#a8400a265a094312b4d57708d44f9d627" title="Set the FE_Collection, the FE_Space and associated size." alt="" coords="278,1551,477,1595"/>
+<area shape="poly" id="edge37_Node000001_Node000023" title=" " alt="" coords="593,729,554,948,522,1096,486,1247,433,1423,389,1551,384,1549,428,1421,480,1246,517,1095,549,947,591,734"/>
+<area shape="rect" id="Node000003" href="$classSlothSolver.html#aa9c78d816c02f2d4ab70af64cb3f7791" title="Create the linear solver depending on SolverType." alt="" coords="28,395,201,423"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="280,267,273,273,229,303,188,337,131,396,126,394,184,333,225,299,270,268,284,263"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="288,335,273,342,148,396,144,393,271,337,291,331"/>
+<area shape="poly" id="edge6_Node000005_Node000003" title=" " alt="" coords="266,391,203,400,200,396,270,387"/>
+<area shape="poly" id="edge8_Node000006_Node000003" title=" " alt="" coords="263,431,203,423,200,418,267,427"/>
+<area shape="poly" id="edge10_Node000007_Node000003" title=" " alt="" coords="287,486,271,481,147,426,145,421,273,476,292,484"/>
+<area shape="poly" id="edge12_Node000008_Node000003" title=" " alt="" coords="280,554,270,550,225,519,184,485,129,426,127,421,188,481,229,515,273,545,284,552"/>
+<area shape="poly" id="edge14_Node000009_Node000003" title=" " alt="" coords="277,623,270,619,242,597,216,572,172,517,140,464,123,426,122,421,144,461,177,514,220,569,245,593,273,615,282,620"/>
+<area shape="poly" id="edge16_Node000010_Node000003" title=" " alt="" coords="277,675,270,670,239,641,211,608,167,537,136,471,121,426,120,421,140,469,171,534,216,605,243,637,273,666,282,673"/>
+<area shape="poly" id="edge18_Node000011_Node000003" title=" " alt="" coords="274,742,270,739,234,701,204,658,178,612,158,566,130,482,119,426,118,421,135,480,163,564,183,610,208,655,238,698,273,735,279,740"/>
+<area shape="poly" id="edge20_Node000012_Node000003" title=" " alt="" coords="274,61,274,64,237,104,206,149,181,197,161,246,133,335,121,395,115,394,128,334,156,244,176,195,202,146,233,100,270,60,277,57"/>
+<area shape="poly" id="edge22_Node000013_Node000003" title=" " alt="" coords="276,130,273,134,241,165,214,200,169,276,139,347,122,396,117,395,134,345,164,274,209,197,238,161,270,130,278,125"/>
+<area shape="poly" id="edge24_Node000014_Node000003" title=" " alt="" coords="277,198,273,203,246,225,221,251,178,306,146,357,125,395,120,394,141,355,174,302,217,247,243,221,270,199,280,194"/>
+<area shape="poly" id="edge32_Node000021_Node000019" title=" " alt="" coords="289,1146,198,1122,196,1117,293,1143"/>
+<area shape="poly" id="edge33_Node000021_Node000020" title=" " alt="" coords="288,1168,226,1167,223,1162,292,1164"/>
+<area shape="poly" id="edge35_Node000022_Node000019" title=" " alt="" coords="288,1100,198,1101,195,1096,292,1097"/>
+<area shape="poly" id="edge36_Node000022_Node000020" title=" " alt="" coords="289,1121,176,1150,173,1146,292,1117"/>
+<area shape="rect" id="Node000024" href="$structspecialized__spatial__constructor_3_01T_00_011_01_4.html#a3e4c25ea53097f7c2269e44d79d1fb43" title="operator() specialized for a mesh built from GMSH file" alt="" coords="35,1969,194,2030"/>
+<area shape="poly" id="edge38_Node000023_Node000024" title=" " alt="" coords="372,1609,360,1684,333,1776,313,1825,289,1873,260,1918,225,1959,195,1980,193,1975,222,1955,256,1915,284,1871,308,1823,328,1774,354,1682,370,1613"/>
+<area shape="rect" id="Node000025" href="$structspecialized__spatial__constructor_3_01T_00_011_01_4.html#abbc6602d2560e2769281c7399f09cf96" title="operator() specialized for a mesh built from MFEM methods" alt="" coords="35,1201,194,1262"/>
+<area shape="poly" id="edge39_Node000023_Node000025" title=" " alt="" coords="364,1535,345,1480,316,1410,275,1339,250,1306,222,1276,195,1257,193,1252,225,1272,254,1302,280,1336,321,1408,350,1478,369,1536"/>
+<area shape="rect" id="Node000026" href="$structspecialized__spatial__constructor_3_01T_00_011_01_4.html#ab5d80518ba95311bef31fa6bb92eba3d" title="operator() specialized for a periodic mesh built from MFEM methods" alt="" coords="35,1286,194,1348"/>
+<area shape="poly" id="edge40_Node000023_Node000026" title=" " alt="" coords="356,1537,334,1498,303,1451,266,1403,222,1362,195,1344,193,1339,225,1358,270,1400,308,1448,338,1495,361,1537"/>
+<area shape="rect" id="Node000027" href="$structspecialized__spatial__constructor_3_01T_00_012_01_4.html#a6d5f1ce0d3af7c34d92465ca380772d8" title="operator() specialized for a mesh built from GMSH file" alt="" coords="35,1372,194,1433"/>
+<area shape="poly" id="edge41_Node000023_Node000027" title=" " alt="" coords="340,1540,287,1494,222,1447,195,1432,193,1427,225,1443,291,1490,345,1539"/>
+<area shape="rect" id="Node000028" href="$structspecialized__spatial__constructor_3_01T_00_012_01_4.html#a462fce6be45c15051dc931b98fc5c4a6" title="operator() specialized for a mesh built from MFEM methods" alt="" coords="35,1457,194,1518"/>
+<area shape="poly" id="edge42_Node000023_Node000028" title=" " alt="" coords="289,1547,195,1516,194,1511,294,1544"/>
+<area shape="rect" id="Node000029" href="$structspecialized__spatial__constructor_3_01T_00_012_01_4.html#a22019b937d01ac49d51fc489d6c53c17" title="operator() specialized for a periodic mesh built from MFEM methods" alt="" coords="35,1542,194,1604"/>
+<area shape="poly" id="edge43_Node000023_Node000029" title=" " alt="" coords="260,1575,195,1575,193,1571,264,1571"/>
+<area shape="rect" id="Node000030" href="$structspecialized__spatial__constructor_3_01T_00_013_01_4.html#ac821ddb96346f53e756891aa81aec2bd" title="operator() specialized for a mesh built from GMSH file" alt="" coords="35,1628,194,1689"/>
+<area shape="poly" id="edge44_Node000023_Node000030" title=" " alt="" coords="290,1603,196,1635,193,1630,293,1599"/>
+<area shape="rect" id="Node000031" href="$structspecialized__spatial__constructor_3_01T_00_013_01_4.html#af81bafebddba3e19319f4e98a1c59175" title="operator() specialized for a mesh built from MFEM methods" alt="" coords="35,1713,194,1774"/>
+<area shape="poly" id="edge45_Node000023_Node000031" title=" " alt="" coords="341,1608,291,1656,225,1703,196,1718,192,1714,222,1699,287,1652,345,1604"/>
+<area shape="rect" id="Node000032" href="$structspecialized__spatial__constructor_3_01T_00_013_01_4.html#ae1d86d1f54fdba3804ec077a1f677bc1" title="operator() specialized for a periodic mesh built from MFEM methods" alt="" coords="35,1798,194,1860"/>
+<area shape="poly" id="edge46_Node000023_Node000032" title=" " alt="" coords="360,1607,338,1651,308,1698,270,1746,225,1788,196,1806,193,1802,222,1784,266,1743,303,1695,334,1648,357,1611"/>
+<area shape="rect" id="Node000033" href="$classSpatialDiscretization.html#a7f4c2160625fcd8182d0e152dfb8aeae" title=" " alt="" coords="5,1884,224,1945"/>
+<area shape="poly" id="edge47_Node000023_Node000033" title=" " alt="" coords="368,1608,350,1668,321,1738,280,1810,254,1844,225,1874,210,1885,207,1881,222,1870,250,1840,275,1807,316,1736,345,1666,365,1613"/>
+</map>
