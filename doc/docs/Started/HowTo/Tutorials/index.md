@@ -16,6 +16,9 @@ This section provides practical tutorials and tips for using specific features o
 - **Tutorial 4 - Using Adaptive Mesh Refinement**  
   Learn how to enable Adaptive Mesh Refinement.  
   → [Open the tutorial](AMR/index.md)
+- **Tutorial 5 - Running in Parallel**  
+  Learn how to run a simulation on several MPI processes: launching, distribution of the mesh, load balancing, solvers, outputs and restart.  
+  → [Open the tutorial](Parallel/index.md)
 
 !!! info "More tutorials coming soon"
     This list is not exhaustive and will be expanded as new SLOTH features are documented.

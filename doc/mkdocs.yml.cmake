@@ -102,6 +102,7 @@ nav:
         - Started/HowTo/Tutorials/Coefficients/index.md
         - Started/HowTo/Tutorials/SaveRestart/index.md
         - Started/HowTo/Tutorials/AMR/index.md
+        - Started/HowTo/Tutorials/Parallel/index.md
     - Examples:
       - Started/Examples/index.md
       - Cahn-Hilliard: 
