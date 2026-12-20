@@ -1014,6 +1014,8 @@
       
         
       
+        
+      
     
     
     
@@ -1165,6 +1167,34 @@
     
   
     Tutorial: Using Adaptive Mesh Refinement (AMR)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../Started/HowTo/Tutorials/Parallel/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Running in parallel
   
 
     
@@ -6415,6 +6445,14 @@ For <code>TransientOperator</code>, it is set to <code>false</code> by default.<
 <dl>
 <dd>Table 9 - parameters allowed with <code>DirectSolverType::MUMPS</code></dd>
 </dl>
+<div class="admonition warning">
+<p class="admonition-title">MPI processes and threads</p>
+<p><code>MUMPS</code> can also use threads: through OpenMP, if it has been built with OpenMP, and through the multithreaded BLAS library it is linked with (OpenBLAS, MKL...). With one MPI process per core, these threads oversubscribe the cores and can slow down the factorization considerably. Unless MPI and threads are combined on purpose, set the number of threads to one before launching the simulation:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="nb">export</span><span class="w"> </span><span class="nv">OMP_NUM_THREADS</span><span class="o">=</span><span class="m">1</span>
+</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="nb">export</span><span class="w"> </span><span class="nv">OPENBLAS_NUM_THREADS</span><span class="o">=</span><span class="m">1</span><span class="w">   </span><span class="c1"># OpenBLAS</span>
+</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="nb">export</span><span class="w"> </span><span class="nv">MKL_NUM_THREADS</span><span class="o">=</span><span class="m">1</span><span class="w">        </span><span class="c1"># MKL</span>
+</span></code></pre></div>
+</div>
 </div>
 </div>
 </div>

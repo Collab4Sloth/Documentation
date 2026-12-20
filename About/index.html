@@ -1012,6 +1012,8 @@
       
         
       
+        
+      
     
     
     
@@ -1163,6 +1165,34 @@
     
   
     Tutorial: Using Adaptive Mesh Refinement (AMR)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Started/HowTo/Tutorials/Parallel/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Running in parallel
   
 
     
@@ -5640,9 +5670,9 @@
 <h1 id="about-the-sloth-project">About the SLOTH project<a class="headerlink" href="#about-the-sloth-project" title="Permanent link">&para;</a></h1>
 <h2 id="project-summary">Project summary<a class="headerlink" href="#project-summary" title="Permanent link">&para;</a></h2>
 <p>Phase-field methods represent a versatile and effective approach to modelling the spatiotemporal evolution of complex physical systems that exhibit significant heterogeneities, such as phase transitions, coalescence, and cracking. These methods have found extensive application in the field of materials science, including in the modelling of the behaviour of nuclear fuels. </p>
-<p>The phase-field approach has also been employed in recent studies conducted with the multiphysics computational tools of the PLEIADES platform<sup id="fnref:pleiades"><a class="footnote-ref" href="#fn:pleiades">1</a></sup>. Broadly speaking, the <code>PLEIADES</code>/Fuel Performance Codes<sup id="fnref:alcyone"><a class="footnote-ref" href="#fn:alcyone">2</a></sup> aim at providing a state-of-the-art multiphysics multiscale description of the fuel under irradiated conditions. The inclusion of an advanced multiphysics and multiscale modelling such as phase-field, is a logical step forward.
+<p>The phase-field approach has also been employed in recent studies conducted with the multiphysics computational tools of the PLEIADES platform<sup id="fnref:pleiades"><a class="footnote-ref" href="#fn:pleiades">1</a></sup>. Broadly speaking, the <code>PLEIADES</code>/Fuel Performance Codes<sup id="fnref:alcyone"><a class="footnote-ref" href="#fn:alcyone">2</a></sup><sup id="fnref:germinal"><a class="footnote-ref" href="#fn:germinal">3</a></sup> aim at providing a state-of-the-art multiphysics multiscale description of the fuel under irradiated conditions. The inclusion of an advanced multiphysics and multiscale modelling such as phase-field, is a logical step forward.
 Consequently, the CEA is developing <strong>SLOTH</strong>, a <strong>multiphase-field multicomponent framework</strong>, dedicated to the study of fuel behaviour at different scales of description, from nominal operating conditions to severe accident conditions. </p>
-<p><code>PLEIADES/SLOTH</code> is developed at CEA under LPGL license (Version 3). It is based on the the <code>MFEM</code> Finite Element library<sup id="fnref:mfem"><a class="footnote-ref" href="#fn:mfem">3</a></sup>, which already includes the main features to have a robust, flexible and <strong>massively parallel</strong> implementation of the solution algorithms.</p>
+<p><code>PLEIADES/SLOTH</code> is developed at CEA under LPGL license (Version 3). It is based on the the <code>MFEM</code> Finite Element library<sup id="fnref:mfem"><a class="footnote-ref" href="#fn:mfem">4</a></sup>, which already includes the main features to have a robust, flexible and <strong>massively parallel</strong> implementation of the solution algorithms.</p>
 <div style="display: flex; justify-content: space-around; align-items: center;">
 
   <div style="text-align: center;">
@@ -5721,8 +5751,11 @@ If you have any questions, comments, suggestions or want to report a bug, please
 <li id="fn:alcyone">
 <p>C Introïni, I Ramière, J Sercombe, B Michel, T Helfer, and J Fauque. Alcyone: the fuel performance code of the pleiades platform dedicated to pwr fuel rods behavior. <em>Annals of Nuclear Energy</em>, 207:110711, 2024.&#160;<a class="footnote-backref" href="#fnref:alcyone" title="Jump back to footnote 2 in the text">&#8617;</a></p>
 </li>
+<li id="fn:germinal">
+<p>Marc Lainet, Bruno Michel, Jean-Christophe Dumas, Michel Pelletier, and Isabelle Ramière. Germinal, a fuel performance code of the pleiades platform to simulate the in-pile behaviour of mixed oxide fuel pins for sodium-cooled fast reactors. <em>Journal of Nuclear Materials</em>, 516:30–53, 2019.&#160;<a class="footnote-backref" href="#fnref:germinal" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
 <li id="fn:mfem">
-<p>Robert Anderson, Julian Andrej, Andrew Barker, Jamie Bramwell, Jean-Sylvain Camier, Jakub Cerveny, Veselin Dobrev, Yohann Dudouit, Aaron Fisher, Tzanio Kolev, and others. Mfem: a modular finite element methods library. <em>Computers &amp; Mathematics with Applications</em>, 81:42–74, 2021.&#160;<a class="footnote-backref" href="#fnref:mfem" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+<p>Robert Anderson, Julian Andrej, Andrew Barker, Jamie Bramwell, Jean-Sylvain Camier, Jakub Cerveny, Veselin Dobrev, Yohann Dudouit, Aaron Fisher, Tzanio Kolev, and others. Mfem: a modular finite element methods library. <em>Computers &amp; Mathematics with Applications</em>, 81:42–74, 2021.&#160;<a class="footnote-backref" href="#fnref:mfem" title="Jump back to footnote 4 in the text">&#8617;</a></p>
 </li>
 </ol>
 </div>
