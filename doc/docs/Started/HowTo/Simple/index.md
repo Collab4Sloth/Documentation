@@ -156,11 +156,11 @@ The main aliases involved by the namespace `Sloth1D` are:
 SLOTH's ambition is to be able to perform massively parallel computations 
 while logically retaining the ability to perform sequential computations.
 
-Only three lines of code must be defined in each test file for the MPI and HYPRE libraries, and two lines for the profiling.
+Only two lines of code must be defined in each test file for the MPI and HYPRE libraries (`Sloth::Init` and `mfem::Mpi::Finalize`), and two lines for the profiling.
 
 !!! example "Test file with headers, common aliases and parallelism features"
 
-    ```c++ hl_lines="12 13 23"
+    ```c++ hl_lines="12 30"
     //---------------------------------------
     // Headers
     //---------------------------------------
@@ -172,8 +172,7 @@ Only three lines of code must be defined in each test file for the MPI and HYPRE
         //---------------------------------------
         // Initialize MPI and HYPRE
         //---------------------------------------
-        mfem::Mpi::Init(argc, argv);
-        mfem::Hypre::Init();
+        Sloth::Init(argc, argv);
         //---------------------------------------
         // Profiling
         //---------------------------------------
@@ -260,7 +259,7 @@ Different type of boundary conditions can be mixed as detailed in the [Boundary 
 
 !!! example "Test file with the mesh and the boundary conditions"
 
-    ```c++ hl_lines="22-28"
+    ```c++ hl_lines="21-27"
     //---------------------------------------
     // Headers
     //---------------------------------------
@@ -272,8 +271,7 @@ Different type of boundary conditions can be mixed as detailed in the [Boundary 
         //---------------------------------------
         // Initialize MPI and HYPRE
         //---------------------------------------
-        mfem::Mpi::Init(argc, argv);
-        mfem::Hypre::Init();
+        Sloth::Init(argc, argv);
         //---------------------------------------
         // Profiling
         //---------------------------------------
@@ -416,7 +414,7 @@ This is illustrated in the following example (see `TransientPB` and  `Coupling("
 
 !!! example "Test file with Variables, Operators and Integrators and Post-Processing"
 
-    ```c++ hl_lines="45 52 69-73 78"
+    ```c++ hl_lines="44 51 68-72 77"
     //---------------------------------------
     // Headers
     //---------------------------------------
@@ -428,8 +426,7 @@ This is illustrated in the following example (see `TransientPB` and  `Coupling("
         //---------------------------------------
         // Initialize MPI and HYPRE
         //---------------------------------------
-        mfem::Mpi::Init(argc, argv);
-        mfem::Hypre::Init();
+        Sloth::Init(argc, argv);
         //---------------------------------------
         // Profiling
         //---------------------------------------
@@ -563,8 +560,7 @@ This is detailed in the [`Time` page of the user manual](../../../Documentation/
         //---------------------------------------
         // Initialize MPI and HYPRE
         //---------------------------------------
-        mfem::Mpi::Init(argc, argv);
-        mfem::Hypre::Init();
+        Sloth::Init(argc, argv);
         //---------------------------------------
         // Profiling
         //---------------------------------------

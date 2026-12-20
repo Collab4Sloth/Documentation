@@ -196,6 +196,15 @@ Selected with the enumeration `DirectSolverType`. **Direct solvers do not use a 
 
     : Table 9 - parameters allowed with `DirectSolverType::MUMPS`
 
+    !!! warning "MPI processes and threads"
+        `MUMPS` can also use threads: through OpenMP, if it has been built with OpenMP, and through the multithreaded BLAS library it is linked with (OpenBLAS, MKL...). With one MPI process per core, these threads oversubscribe the cores and can slow down the factorization considerably. Unless MPI and threads are combined on purpose, set the number of threads to one before launching the simulation:
+
+        ```bash
+        export OMP_NUM_THREADS=1
+        export OPENBLAS_NUM_THREADS=1   # OpenBLAS
+        export MKL_NUM_THREADS=1        # MKL
+        ```
+
 ## __Preconditioners__ {#preconditioners}
 
 ### __HYPRE preconditioners__ {#hypre-preconditioners}

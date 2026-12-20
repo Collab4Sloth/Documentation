@@ -52,8 +52,7 @@ Part 1 is identical from one simulation to the next: it opens and closes the sim
 #include "MyCoefficients.hpp"   // your Sympy-generated .hpp
 int main(int argc, char* argv[]) {
   setVerbosity(Verbosity::Normal);   // output level
-  mfem::Mpi::Init(argc, argv);       // MPI
-  mfem::Hypre::Init();               // Hypre solvers
+  Sloth::Init(argc, argv);           // MPI and Hypre
   Profiling::getInstance().enable();
   using namespace Sloth2D;           // dimension, aliases
 
