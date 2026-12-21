@@ -28,6 +28,28 @@ make lint
 
 ## Non-regression tests
 
+### Declaring a test {#create_test}
+
+A test is declared in the `CMakeLists.txt` of its folder with `create_test`, which compiles the `main.cpp` of the folder and runs it with a given number of MPI processes. The options passed after the number of processes are given to the executable. With `MAIN <file>`, another source file is compiled: several tests can then share the same `main.cpp` with different options, for instance a uniform mesh and its version with Adaptive Mesh Refinement:
+
+```cmake
+# tests/Studies/sintering/test1_amr/CMakeLists.txt: same main.cpp as test1, with AMR
+create_test("Sintering2Dtest1AMR" "Sintering2Dtest1AMR" FALSE "2D EXE CHAC AMR" 2
+            MAIN ../test1/main.cpp --amr -n 50 -al 2)
+```
+
+### Long simulations {#long_tests}
+
+The tests run by the continuous integration are short. The long simulations used to compare `SLOTH` with the literature (sintering, spinodal decomposition and Ostwald ripening benchmarks) are declared in the same `CMakeLists.txt`, but registered with CTest only with the CMake options `SINTERING_LONG_TESTS`, `SPINODAL_LONG_TESTS` and `OSTWALD_LONG_TESTS` (`OFF` by default). They have the label `LONG`, use 4 MPI processes each and run in their own directory:
+
+```bash
+cmake -DSPINODAL_LONG_TESTS=ON -DSINTERING_LONG_TESTS=ON -DOSTWALD_LONG_TESTS=ON ..
+ctest -L LONG -N     # list the long tests
+ctest -L LONG        # run them one after the other
+```
+
+The script `tests/tools/compare_runs.py`, copied in the build directory of these tests, summarizes the results (number of time-steps, final energy, number of degrees of freedom, wall time) and plots the energy versus time, with the published results if requested (`--refs ref/pfhub_references.json`). These published results are not stored in the `SLOTH` repository: they are downloaded on demand with `tests/tools/fetch_references.py`.
+
 ### Comparison of results {#col_compare}
 
 Most of the tests compare the `CSV` files written by a simulation (for instance `time_specialized.csv`) with reference files stored in the `ref` folder of the test. These comparisons are declared in the `CMakeLists.txt` of the test with `create_col_comparison` and run the script `tests/tools/col_compare.py`, column by column, with one of the following errors:

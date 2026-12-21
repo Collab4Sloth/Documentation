@@ -85,6 +85,7 @@ With `"adaptive_time_step"` set to `true`, the time-step is adapted during the s
 A time-step is rejected if it fails:
 
 - the Newton solver does not converge (maximum number of iterations reached);
+- the Newton solver diverges: its residual exceeds `divergence_factor` times the initial residual (parameter of the Newton solver, `0` by default: no check, see [Solvers](../../Solvers/index.md)). Setting it, for instance to `100`, avoids iterating up to the maximum number of iterations, or up to a non-finite residual, when the time-step is too large;
 - the residual norm of the Newton solver is not finite (requires MFEM built with `MFEM_USE_EXCEPTIONS`);
 - the projection of the algebraic variables of a split system (explicit schemes) does not converge.
 

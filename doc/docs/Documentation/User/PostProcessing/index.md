@@ -118,6 +118,7 @@ The `time_specialized.csv` file contains:
 - The interface energy of the problem (column `Sigma[J.m-3]`, for phase-field problems, see [Energies of the system](#energies));
 - The spatial average of the variable over the computational domain, if requested with the `"integral_to_compute"` parameter;
 - The integral over the domain of the coefficients registered with `set_integral_coefficients` (columns `<name>_integral[-]`, see [Problems](../MultiPhysicsCouplingScheme/Problems/PDEs/index.md#set-integral-coefficients)).
+- The number of degrees of freedom of the problem, summed over all its variables and all the MPI processes (column `DOFs[-]`), if requested with the `"enable_compute_dofs"` parameter. With Adaptive Mesh Refinement, it gives the evolution of the size of the problem.
 
 The parameters allowed with `PostProcessing` for exporting specialized values in the `time_specialized.csv` file are summarized in Table 2.
 
@@ -128,6 +129,7 @@ The parameters allowed with `PostProcessing` for exporting specialized values in
 | `"iso_val_to_compute"` | `MapStringDouble` | | Map of isovalues for each variable. The key must match the name of a `Variable` |
 | `"integral_to_compute"` | `MapString2Double` | | Map of lower and upper bounds used to compute the average value of each variable. The key must match the name of a `Variable` |
 | `"enable_compute_energies"` | `bool` | `true` | Indicates whether energies are calculated |
+| `"enable_compute_dofs"` | `bool` | `false` | Indicates whether the number of degrees of freedom of the problem is written (column `DOFs[-]`) |
 | `"iterations_list_save_gf"` | `std::vector<int>` | | Iterations at which variables are saved as MFEM `GridFunction` files |
 | `"csv_precision"` | `int` | `6` | Number of significant digits of the values written in the `CSV` files. Use `17` to write the values exactly, for instance to check a conservation law to the machine precision |
 

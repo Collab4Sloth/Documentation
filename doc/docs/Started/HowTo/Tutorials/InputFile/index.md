@@ -1,4 +1,4 @@
-# Tutorial: SLOTH Input Files in a Nutshell
+# SLOTH Input Files in a Nutshell
 
 This tutorial explains how a `SLOTH` simulation is built, independently of any application: the philosophy of the code, the structure of an input file in four parts, then each part in detail.
 
@@ -363,7 +363,8 @@ time.solve();    // runs the simulation
 
 Two useful options:
 
-- **Variable time step** (but not adaptive): a `std::function<double(double)>` replaces `time_step`;
+- **Variable time step**: a `std::function<double(double)>` replaces `time_step`;
+- **Adaptive time step**: with `Parameter("adaptive_time_step", true)`, the time step follows the number of Newton iterations (see [adaptive time-stepping](../../../../Documentation/User/MultiPhysicsCouplingScheme/Time/index.md#adaptive-time-stepping));
 - **Restart**: `initial_iteration` restarts from a saved state (see the [Save/Restart tutorial](../SaveRestart/index.md)).
 
 See the [Time](../../../../Documentation/User/MultiPhysicsCouplingScheme/Time/index.md) page of the User Manual for all the time-loop options.
