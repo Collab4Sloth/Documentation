@@ -1016,6 +1016,8 @@
       
         
       
+        
+      
     
     
     
@@ -1082,7 +1084,7 @@
   <span class="md-ellipsis">
     
   
-    Tutorial: SLOTH Input Files in a Nutshell
+    SLOTH Input Files in a Nutshell
   
 
     
@@ -1110,7 +1112,7 @@
   <span class="md-ellipsis">
     
   
-    Tutorial: Coefficients with Sympy
+    Coefficients with Sympy
   
 
     
@@ -1138,7 +1140,7 @@
   <span class="md-ellipsis">
     
   
-    Tutorial: Performing a Save/Restart Simulation
+    Performing a Save/Restart Simulation
   
 
     
@@ -1166,7 +1168,7 @@
   <span class="md-ellipsis">
     
   
-    Tutorial: Using Adaptive Mesh Refinement (AMR)
+    Using Adaptive Mesh Refinement (AMR)
   
 
     
@@ -1203,6 +1205,139 @@
   
 
       </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3_3_7" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../Started/HowTo/Tutorials/Benchmarks/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Benchmark cases, step by step
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_3_3_7" id="__nav_2_3_3_7_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_2_3_3_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_3_3_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Benchmark cases, step by step
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../Started/HowTo/Tutorials/Benchmarks/Spinodal/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Spinodal decomposition
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../Started/HowTo/Tutorials/Benchmarks/Sintering/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sintering of two crystallites
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
     </li>
   
 
@@ -2240,6 +2375,8 @@
       
         
       
+        
+      
     
     
     
@@ -2413,6 +2550,74 @@
             
   
     Example 2
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_4_4_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../Started/Examples/Multiphasefield/example3/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Example 3
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_2_4_4_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_4_4_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Example 3
   
 
           </label>
@@ -6034,6 +6239,7 @@ This example shows how to declare a <code>PST</code> object with the spatial dis
 <li>The interface energy of the problem (column <code>Sigma[J.m-3]</code>, for phase-field problems, see <a href="#energies">Energies of the system</a>);</li>
 <li>The spatial average of the variable over the computational domain, if requested with the <code>"integral_to_compute"</code> parameter;</li>
 <li>The integral over the domain of the coefficients registered with <code>set_integral_coefficients</code> (columns <code>&lt;name&gt;_integral[-]</code>, see <a href="../MultiPhysicsCouplingScheme/Problems/PDEs/index.html#set-integral-coefficients">Problems</a>).</li>
+<li>The number of degrees of freedom of the problem, summed over all its variables and all the MPI processes (column <code>DOFs[-]</code>), if requested with the <code>"enable_compute_dofs"</code> parameter. With Adaptive Mesh Refinement, it gives the evolution of the size of the problem.</li>
 </ul>
 <p>The parameters allowed with <code>PostProcessing</code> for exporting specialized values in the <code>time_specialized.csv</code> file are summarized in Table 2.</p>
 <table>
@@ -6075,6 +6281,12 @@ This example shows how to declare a <code>PST</code> object with the spatial dis
 <td><code>bool</code></td>
 <td><code>true</code></td>
 <td>Indicates whether energies are calculated</td>
+</tr>
+<tr>
+<td><code>"enable_compute_dofs"</code></td>
+<td><code>bool</code></td>
+<td><code>false</code></td>
+<td>Indicates whether the number of degrees of freedom of the problem is written (column <code>DOFs[-]</code>)</td>
 </tr>
 <tr>
 <td><code>"iterations_list_save_gf"</code></td>
