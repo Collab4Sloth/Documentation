@@ -103,6 +103,10 @@ nav:
         - Started/HowTo/Tutorials/SaveRestart/index.md
         - Started/HowTo/Tutorials/AMR/index.md
         - Started/HowTo/Tutorials/Parallel/index.md
+        - Benchmark cases, step by step:
+          - Started/HowTo/Tutorials/Benchmarks/index.md
+          - Spinodal decomposition: Started/HowTo/Tutorials/Benchmarks/Spinodal/index.md
+          - Sintering of two crystallites: Started/HowTo/Tutorials/Benchmarks/Sintering/index.md
     - Examples:
       - Started/Examples/index.md
       - Cahn-Hilliard: 
@@ -137,6 +141,8 @@ nav:
           - Started/Examples/Multiphasefield/example1/index.md
         - Example 2:
           - Started/Examples/Multiphasefield/example2/index.md
+        - Example 3:
+          - Started/Examples/Multiphasefield/example3/index.md
       - Mass Diffusion:
         - Started/Examples/MassDiffusion/index.md
         - Example 1:

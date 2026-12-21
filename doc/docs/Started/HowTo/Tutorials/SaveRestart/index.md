@@ -1,4 +1,4 @@
-# Tutorial: Performing a Save/Restart Simulation
+# Performing a Save/Restart Simulation
 
 This tutorial explains how to save the state of a simulation and restart it from a previously saved iteration.
 

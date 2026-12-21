@@ -2,11 +2,14 @@
 # **Example 3: spinodal decomposition**
 
 
+!!! tip "Step-by-step tutorial"
+    The input file of this example is built line by line in the tutorial [Spinodal Decomposition, Step by Step](../../../HowTo/Tutorials/Benchmarks/Spinodal/index.md) (also available as slides).
+
 ### __Files__ 
 
-- Comprehensive test file: [main.cpp](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/CahnHilliard/2D/test2/main.cpp)
-- Comprehensive test file with Adaptive Mesh Refinement (AMR): [main_amr.cpp](https://github.com/Collab4Sloth/SLOTH/blob/master/tests/CahnHilliard/2D/test2_amr/main.cpp)
-- Reference results for comparison: [time_specialized.csv](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/CahnHilliard/2D/test2/ref/time_specialized.csv)
+- Comprehensive test file: [main.cpp](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/CahnHilliard/2D/test2/main.cpp). The same file is used by the uniform test (`test2`) and by the test with Adaptive Mesh Refinement (`test2_amr`, option `--amr`); the time scheme and the time-step control are chosen with command-line options (`./CahnHilliard2Dtest2 --help`).
+- Reference results for comparison (regression tests, $`t\in[0,1]`$): [ref](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/CahnHilliard/2D/test2/ref)
+- PFHub reference results: listed in [pfhub_references.json](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/CahnHilliard/2D/test2/ref/pfhub_references.json). They are not stored in the SLOTH repository and are downloaded on demand with `python3 fetch_references.py -m ref/pfhub_references.json` (source: NIST PFHub).
 
 
 
@@ -80,11 +83,15 @@ Neumann boundary conditions are prescribed on the boundary of the domain:
 
 ### __Numerical scheme__
 
-- Time integration: Euler Implicit over the interval $`t\in[0,10]`$ (it could be extended further) with a time-step $`\delta t=1`$
-- Spatial discretization: uniform grid with $`N=100`$ elements in each spatial direction
-- Newton solver: relative tolerance $`10^{-12}`$, absolute tolerance $`10^{-12}`$
-- Iterative solver: HYPRE_GMRES 
-- Preconditioner: HYPRE_ILU
+- Spatial discretization: uniform grid with $`N=100`$ elements in each spatial direction ($`h=2`$), with $`\mathcal{Q}_1`$ finite elements (20402 degrees of freedom for $`(\phi,\mu)`$)
+- Time integration, three schemes are compared:
+    - Implicit Euler with an adaptive time-step,
+    - BDF2 with an adaptive time-step,
+    - Explicit Euler with a constant time-step $`\delta t=10^{-2}`$, below the stability limit of the scheme.
+- Adaptive time-step: initial time-step $`\delta t=0.1`$, $`\delta t\in[0.1,20]`$. The time-step is multiplied by $`1.25`$ when the Newton solver converges in at most $`5`$ iterations and divided by $`2`$ when it needs at least $`10`$ iterations.
+- Newton solver (implicit schemes): relative tolerance $`10^{-8}`$, absolute tolerance $`10^{-11}`$
+
+For the continuous integration, the three simulations are stopped at $`t=1`$. The long simulations up to $`t=10^4`$, compared below with the PFHub results, are registered with CTest with the CMake option `SPINODAL_LONG_TESTS=ON` (`ctest -L LONG`, 4 MPI processes for each simulation).
 
 
 ### __Results__ 
@@ -114,3 +121,22 @@ Figure 3 shows the time evolution of the normalized free-energy density, with sn
     <figcaption>Figure 3 : time evolution of the normalized density of free energy
     </figcaption>
 </figure>
+
+
+### __Comparison with the PFHub results__
+
+Figure 4 compares the time evolution of the total free energy computed with the three time schemes with results submitted to PFHub for this benchmark (variant 1b, square domain with no-flux boundary conditions): MOOSE (BDF2 with an adaptive time-step and AMR, [@jokisaari2017benchmark]), FEniCS and MEMPHIS (explicit Euler).
+
+<figure markdown="span">
+    ![SpinodalDecomposition](img/spinodal_pfhub.png){  width=500px}
+    <figcaption>Figure 4 : time evolution of the total free energy, comparison with PFHub results
+    </figcaption>
+</figure>
+
+| Time | Implicit Euler | BDF2 | Explicit Euler | MOOSE | MEMPHIS | FEniCS |
+| ---- | -------------- | ---- | -------------- | ----- | ------- | ------ |
+| $`100`$ | $`128.7`$ | $`129.0`$ | $`131.3`$ | $`131.6`$ | $`128.1`$ | $`133.6`$ |
+| $`1000`$ | $`74.8`$ | $`74.6`$ | $`75.6`$ | $`72.4`$ | $`72.8`$ | $`75.0`$ |
+| $`10000`$ | $`35.1`$ | $`39.3`$ | $`39.9`$ | $`36.4`$ | $`38.6`$ | $`34.9`$ |
+
+The three time schemes give the same evolution of the free energy and lie within the results of the PFHub codes. At late times, the differences between all the results come from the coarsening path (disappearance of domains), which is sensitive to small perturbations.

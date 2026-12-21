@@ -1,4 +1,4 @@
-# Tutorial: Using Adaptive Mesh Refinement (AMR)
+# Using Adaptive Mesh Refinement (AMR)
 
 This tutorial explains how to enable Adaptive Mesh Refinement (AMR) on a `SLOTH` simulation.
 
@@ -124,7 +124,9 @@ Enabling AMR on a `SLOTH` simulation consists of:
 
 A complete working example is available in the SLOTH repository:
 
-- **2D spinodal decomposition (Cahn-Hilliard) with AMR:** <https://github.com/Collab4Sloth/SLOTH/blob/master/tests/CahnHilliard/2D/test2_amr/main.cpp>
+- **2D spinodal decomposition (Cahn-Hilliard) with AMR:** <https://github.com/Collab4Sloth/SLOTH/blob/master/tests/CahnHilliard/2D/test2/main.cpp> (option `--amr`, used by the test `tests/CahnHilliard/2D/test2_amr`)
+- **2D sintering of two particles (Cahn-Hilliard + Allen-Cahn) with AMR and load balancing:** <https://github.com/Collab4Sloth/SLOTH/blob/master/tests/Studies/sintering/test1/main.cpp> (option `--amr`, used by the test `tests/Studies/sintering/test1_amr`, see the comparison with the uniform grid in [Example 1](../../../Examples/Multiphasefield/example1/index.md))
+- **2D Ostwald ripening (Cahn-Hilliard + 4 Allen-Cahn, periodic mesh) with AMR:** <https://github.com/Collab4Sloth/SLOTH/blob/master/tests/Studies/ostwald/test2/main.cpp> (option `--amr`, used by the test `tests/Studies/ostwald/test2_amr`, see [Example 3](../../../Examples/Multiphasefield/example3/index.md))
 - **2D rising bubble (Cahn-Hilliard + advection) with AMR and load balancing:** <https://github.com/Collab4Sloth/SLOTH/blob/master/tests/CahnHilliard/2D/test6/main.cpp>
 - **2D grain growth (one problem per grain, one AMR object per problem):** <https://github.com/Collab4Sloth/SLOTH/blob/master/tests/Studies/multigrains/test1_amr/main.cpp>
 

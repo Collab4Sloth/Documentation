@@ -20,5 +20,9 @@ This section provides practical tutorials and tips for using specific features o
   Learn how to run a simulation on several MPI processes: launching, distribution of the mesh, load balancing, solvers, outputs and restart.  
   → [Open the tutorial](Parallel/index.md)
 
+## Benchmark Cases, Step by Step
+
+Two tutorials build, line by line, the input file of a benchmark case of the [Examples](../../Examples/index.md): the [spinodal decomposition](Benchmarks/Spinodal/index.md) (PFHub benchmark 1) and the [sintering of two crystallites](Benchmarks/Sintering/index.md) (Biner, 2017). See [Benchmark cases, step by step](Benchmarks/index.md).
+
 !!! info "More tutorials coming soon"
     This list is not exhaustive and will be expanded as new SLOTH features are documented.

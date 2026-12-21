@@ -1,4 +1,4 @@
-# Tutorial: Coefficients with Sympy
+# Coefficients with Sympy
 
 This tutorial explains how the physics of a `SLOTH` problem is described with `Coefficient` objects, and how to write your own coefficients with the `Sympy` interface.
 

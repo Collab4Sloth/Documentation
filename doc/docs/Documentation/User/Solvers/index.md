@@ -91,6 +91,7 @@ Nonlinear solvers are selected with the enumeration `NLSolverType`.
     | `abs_tol` | `double` | 1.e-13 | absolute tolerance |
     | `iterative_mode` | `bool` | false | use the input vector as initial guess |
     | `print_level` | `int` | -1 | `MFEM` print level |
+    | `divergence_factor` | `double` | 0 | the solver stops as soon as the residual exceeds `divergence_factor` times the initial residual, or is not finite (`<= 0`: no check). With adaptive time-stepping, the time-step is then rejected and retried with a smaller time-step (see [Time](../MultiPhysicsCouplingScheme/Time/index.md#rejection-of-a-time-step)). Not used for steady problems |
     | `round_off_control` | `bool` | false | stop the iterations at the round-off floor of the residual (transient problems, see below) |
     | `round_off_factor` | `double` | 100 | last Newton correction accepted, in multiples of the rounding of the unknowns |
     | `round_off_residual_ratio` | `double` | 1.e-6 | minimal decrease of the residual, relative to the first iteration, before an early stop |
