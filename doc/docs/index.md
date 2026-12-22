@@ -37,11 +37,11 @@ icon: material/shield-home
 -   __Latest Release__
 
     ---
+    :octicons-tag-24: [__V2.3.0__](https://github.com/Collab4Sloth/SLOTH/releases/tag/v2.3.0)
+
     :octicons-tag-24: [__V2.2.0__](https://github.com/Collab4Sloth/SLOTH/releases/tag/v2.2.0)
 
     :octicons-tag-24: [__V2.1.0__](https://github.com/Collab4Sloth/SLOTH/releases/tag/v2.1.0)
-
-    :octicons-tag-24: [__V2.0.1__](https://github.com/Collab4Sloth/SLOTH/releases/tag/v2.0.1)
     
 <!--     
 -   __News__
