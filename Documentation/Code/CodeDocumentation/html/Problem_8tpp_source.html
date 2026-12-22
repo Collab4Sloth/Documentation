@@ -642,75 +642,79 @@ $(function() {
 <div class="line"><a id="l00558" name="l00558"></a><span class="lineno">  558</span>    if (this-&gt;get_pst().get_enable_compute_energies()) {</div>
 <div class="line"><a id="l00559" name="l00559"></a><span class="lineno">  559</span>      this-&gt;oper_.ComputeEnergies(iter, current_time, current_time_step, u_vect);</div>
 <div class="line"><a id="l00560" name="l00560"></a><span class="lineno">  560</span>    }</div>
-<div class="line"><a id="l00561" name="l00561"></a><span class="lineno">  561</span>    // Integrals of coefficients (set_integral_coefficients)</div>
-<div class="line"><a id="l00562" name="l00562"></a><span class="lineno">  562</span>    if (!this-&gt;vect_integral_coefficient_.empty()) {</div>
-<div class="line"><a id="l00563" name="l00563"></a><span class="lineno">  563</span>      this-&gt;oper_.ComputeCoefficientIntegrals(iter, current_time, current_time_step, u_vect,</div>
-<div class="line"><a id="l00564" name="l00564"></a><span class="lineno">  564</span>                                              this-&gt;vect_integral_coefficient_);</div>
-<div class="line"><a id="l00565" name="l00565"></a><span class="lineno">  565</span>    }</div>
-<div class="line"><a id="l00566" name="l00566"></a><span class="lineno">  566</span>  }</div>
-<div class="line"><a id="l00567" name="l00567"></a><span class="lineno">  567</span>  // // Save variables for visualization</div>
-<div class="line"><a id="l00568" name="l00568"></a><span class="lineno">  568</span>  // ProblemBase&lt;VAR, PST&gt;::post_processing(iter, current_time);</div>
-<div class="line"><a id="l00569" name="l00569"></a><span class="lineno">  569</span> </div>
-<div class="line"><a id="l00570" name="l00570"></a><span class="lineno">  570</span>  // Save specialized values at each time-step if required</div>
-<div class="line"><a id="l00571" name="l00571"></a><span class="lineno">  571</span>  if (this-&gt;has_pst()) {</div>
-<div class="line"><a id="l00572" name="l00572"></a><span class="lineno">  572</span>    bool must_be_saved = this-&gt;get_pst().get_enable_save_specialized_at_iter();</div>
-<div class="line"><a id="l00573" name="l00573"></a><span class="lineno">  573</span>    this-&gt;save_specialized(must_be_saved);</div>
-<div class="line"><a id="l00574" name="l00574"></a><span class="lineno">  574</span>  }</div>
-<div class="line"><a id="l00575" name="l00575"></a><span class="lineno">  575</span>}</div>
-<div class="line"><a id="l00576" name="l00576"></a><span class="lineno">  576</span> </div>
-<div class="line"><a id="l00577" name="l00577"></a><span class="lineno">  577</span>/**</div>
-<div class="line"><a id="l00578" name="l00578"></a><span class="lineno">  578</span> * @brief Do a time-step by calling Step method of the ODE</div>
-<div class="line"><a id="l00579" name="l00579"></a><span class="lineno">  579</span> *</div>
-<div class="line"><a id="l00580" name="l00580"></a><span class="lineno">  580</span> * @tparam OPE</div>
-<div class="line"><a id="l00581" name="l00581"></a><span class="lineno">  581</span> *   Operator type defining the nonlinear PDE.</div>
-<div class="line"><a id="l00582" name="l00582"></a><span class="lineno">  582</span> * @tparam VAR</div>
-<div class="line"><a id="l00583" name="l00583"></a><span class="lineno">  583</span> *   Primary variable container type.</div>
-<div class="line"><a id="l00584" name="l00584"></a><span class="lineno">  584</span> * @tparam PST</div>
-<div class="line"><a id="l00585" name="l00585"></a><span class="lineno">  585</span> *   PostProcessing.</div>
-<div class="line"><a id="l00586" name="l00586"></a><span class="lineno">  586</span> *</div>
-<div class="line"><a id="l00587" name="l00587"></a><span class="lineno">  587</span> * @param next_time Next time.</div>
-<div class="line"><a id="l00588" name="l00588"></a><span class="lineno">  588</span> * @param current_time Current time.</div>
-<div class="line"><a id="l00589" name="l00589"></a><span class="lineno">  589</span> * @param current_time_step Current time-step.</div>
-<div class="line"><a id="l00590" name="l00590"></a><span class="lineno">  590</span> * @param iter Current iteration.</div>
-<div class="line"><a id="l00591" name="l00591"></a><span class="lineno">  591</span> * @param vect_unk Vector of pointers towards the unknowns.</div>
-<div class="line"><a id="l00592" name="l00592"></a><span class="lineno">  592</span> * @param unks_info Vector containing information associated with the unknowns.</div>
-<div class="line"><a id="l00593" name="l00593"></a><span class="lineno">  593</span> */</div>
-<div class="line"><a id="l00594" name="l00594"></a><span class="lineno">  594</span>template &lt;class OPE, class VAR, class PST&gt;</div>
-<div class="line"><a id="l00595" name="l00595"></a><span class="lineno">  595</span>void Problem&lt;OPE, VAR, PST&gt;::do_time_step(</div>
-<div class="line"><a id="l00596" name="l00596"></a><span class="lineno">  596</span>    double&amp; next_time, const double&amp; current_time, double current_time_step, const int iter,</div>
-<div class="line"><a id="l00597" name="l00597"></a><span class="lineno">  597</span>    std::vector&lt;std::unique_ptr&lt;mfem::Vector&gt;&gt;&amp; vect_unk,</div>
-<div class="line"><a id="l00598" name="l00598"></a><span class="lineno">  598</span>    [[maybe_unused]] const std::vector&lt;std::vector&lt;std::string&gt;&gt;&amp; unks_info) {</div>
-<div class="line"><a id="l00599" name="l00599"></a><span class="lineno">  599</span>  const size_t unk_size = vect_unk.size();</div>
-<div class="line"><a id="l00600" name="l00600"></a><span class="lineno">  600</span> </div>
-<div class="line"><a id="l00601" name="l00601"></a><span class="lineno">  601</span>  // Time of the coefficients: end of the step. For a transient operator, the MFEM ODE solver</div>
-<div class="line"><a id="l00602" name="l00602"></a><span class="lineno">  602</span>  // then sets the time of each stage (TransientOperator::SetTime).</div>
-<div class="line"><a id="l00603" name="l00603"></a><span class="lineno">  603</span>  this-&gt;set_time_coefficients(next_time + current_time_step);</div>
+<div class="line"><a id="l00561" name="l00561"></a><span class="lineno">  561</span>    // Number of degrees of freedom if required (False by default)</div>
+<div class="line"><a id="l00562" name="l00562"></a><span class="lineno">  562</span>    if (this-&gt;get_pst().get_enable_compute_dofs()) {</div>
+<div class="line"><a id="l00563" name="l00563"></a><span class="lineno">  563</span>      this-&gt;oper_.ComputeDofs(iter, current_time, current_time_step);</div>
+<div class="line"><a id="l00564" name="l00564"></a><span class="lineno">  564</span>    }</div>
+<div class="line"><a id="l00565" name="l00565"></a><span class="lineno">  565</span>    // Integrals of coefficients (set_integral_coefficients)</div>
+<div class="line"><a id="l00566" name="l00566"></a><span class="lineno">  566</span>    if (!this-&gt;vect_integral_coefficient_.empty()) {</div>
+<div class="line"><a id="l00567" name="l00567"></a><span class="lineno">  567</span>      this-&gt;oper_.ComputeCoefficientIntegrals(iter, current_time, current_time_step, u_vect,</div>
+<div class="line"><a id="l00568" name="l00568"></a><span class="lineno">  568</span>                                              this-&gt;vect_integral_coefficient_);</div>
+<div class="line"><a id="l00569" name="l00569"></a><span class="lineno">  569</span>    }</div>
+<div class="line"><a id="l00570" name="l00570"></a><span class="lineno">  570</span>  }</div>
+<div class="line"><a id="l00571" name="l00571"></a><span class="lineno">  571</span>  // // Save variables for visualization</div>
+<div class="line"><a id="l00572" name="l00572"></a><span class="lineno">  572</span>  // ProblemBase&lt;VAR, PST&gt;::post_processing(iter, current_time);</div>
+<div class="line"><a id="l00573" name="l00573"></a><span class="lineno">  573</span> </div>
+<div class="line"><a id="l00574" name="l00574"></a><span class="lineno">  574</span>  // Save specialized values at each time-step if required</div>
+<div class="line"><a id="l00575" name="l00575"></a><span class="lineno">  575</span>  if (this-&gt;has_pst()) {</div>
+<div class="line"><a id="l00576" name="l00576"></a><span class="lineno">  576</span>    bool must_be_saved = this-&gt;get_pst().get_enable_save_specialized_at_iter();</div>
+<div class="line"><a id="l00577" name="l00577"></a><span class="lineno">  577</span>    this-&gt;save_specialized(must_be_saved);</div>
+<div class="line"><a id="l00578" name="l00578"></a><span class="lineno">  578</span>  }</div>
+<div class="line"><a id="l00579" name="l00579"></a><span class="lineno">  579</span>}</div>
+<div class="line"><a id="l00580" name="l00580"></a><span class="lineno">  580</span> </div>
+<div class="line"><a id="l00581" name="l00581"></a><span class="lineno">  581</span>/**</div>
+<div class="line"><a id="l00582" name="l00582"></a><span class="lineno">  582</span> * @brief Do a time-step by calling Step method of the ODE</div>
+<div class="line"><a id="l00583" name="l00583"></a><span class="lineno">  583</span> *</div>
+<div class="line"><a id="l00584" name="l00584"></a><span class="lineno">  584</span> * @tparam OPE</div>
+<div class="line"><a id="l00585" name="l00585"></a><span class="lineno">  585</span> *   Operator type defining the nonlinear PDE.</div>
+<div class="line"><a id="l00586" name="l00586"></a><span class="lineno">  586</span> * @tparam VAR</div>
+<div class="line"><a id="l00587" name="l00587"></a><span class="lineno">  587</span> *   Primary variable container type.</div>
+<div class="line"><a id="l00588" name="l00588"></a><span class="lineno">  588</span> * @tparam PST</div>
+<div class="line"><a id="l00589" name="l00589"></a><span class="lineno">  589</span> *   PostProcessing.</div>
+<div class="line"><a id="l00590" name="l00590"></a><span class="lineno">  590</span> *</div>
+<div class="line"><a id="l00591" name="l00591"></a><span class="lineno">  591</span> * @param next_time Next time.</div>
+<div class="line"><a id="l00592" name="l00592"></a><span class="lineno">  592</span> * @param current_time Current time.</div>
+<div class="line"><a id="l00593" name="l00593"></a><span class="lineno">  593</span> * @param current_time_step Current time-step.</div>
+<div class="line"><a id="l00594" name="l00594"></a><span class="lineno">  594</span> * @param iter Current iteration.</div>
+<div class="line"><a id="l00595" name="l00595"></a><span class="lineno">  595</span> * @param vect_unk Vector of pointers towards the unknowns.</div>
+<div class="line"><a id="l00596" name="l00596"></a><span class="lineno">  596</span> * @param unks_info Vector containing information associated with the unknowns.</div>
+<div class="line"><a id="l00597" name="l00597"></a><span class="lineno">  597</span> */</div>
+<div class="line"><a id="l00598" name="l00598"></a><span class="lineno">  598</span>template &lt;class OPE, class VAR, class PST&gt;</div>
+<div class="line"><a id="l00599" name="l00599"></a><span class="lineno">  599</span>void Problem&lt;OPE, VAR, PST&gt;::do_time_step(</div>
+<div class="line"><a id="l00600" name="l00600"></a><span class="lineno">  600</span>    double&amp; next_time, const double&amp; current_time, double current_time_step, const int iter,</div>
+<div class="line"><a id="l00601" name="l00601"></a><span class="lineno">  601</span>    std::vector&lt;std::unique_ptr&lt;mfem::Vector&gt;&gt;&amp; vect_unk,</div>
+<div class="line"><a id="l00602" name="l00602"></a><span class="lineno">  602</span>    [[maybe_unused]] const std::vector&lt;std::vector&lt;std::string&gt;&gt;&amp; unks_info) {</div>
+<div class="line"><a id="l00603" name="l00603"></a><span class="lineno">  603</span>  const size_t unk_size = vect_unk.size();</div>
 <div class="line"><a id="l00604" name="l00604"></a><span class="lineno">  604</span> </div>
-<div class="line"><a id="l00605" name="l00605"></a><span class="lineno">  605</span>  this-&gt;oper_.setGeometry(this-&gt;geometry_);</div>
-<div class="line"><a id="l00606" name="l00606"></a><span class="lineno">  606</span>  this-&gt;oper_.solve(vect_unk, next_time, current_time, current_time_step, iter);</div>
-<div class="line"><a id="l00607" name="l00607"></a><span class="lineno">  607</span> </div>
-<div class="line"><a id="l00608" name="l00608"></a><span class="lineno">  608</span>  // Store the solution into a temporary mfem::Vector that will be used during updating stage, if</div>
-<div class="line"><a id="l00609" name="l00609"></a><span class="lineno">  609</span>  // calculation converges</div>
-<div class="line"><a id="l00610" name="l00610"></a><span class="lineno">  610</span>  for (size_t i = 0; i &lt; unk_size; i++) {</div>
-<div class="line"><a id="l00611" name="l00611"></a><span class="lineno">  611</span>    this-&gt;unknown_.emplace_back(*(vect_unk[i]));</div>
-<div class="line"><a id="l00612" name="l00612"></a><span class="lineno">  612</span>  }</div>
-<div class="line"><a id="l00613" name="l00613"></a><span class="lineno">  613</span>}</div>
-<div class="line"><a id="l00614" name="l00614"></a><span class="lineno">  614</span> </div>
-<div class="line"><a id="l00615" name="l00615"></a><span class="lineno">  615</span>/**</div>
-<div class="line"><a id="l00616" name="l00616"></a><span class="lineno">  616</span> * @brief Call OperatorBase method to set the time to coefficients</div>
-<div class="line"><a id="l00617" name="l00617"></a><span class="lineno">  617</span> *</div>
-<div class="line"><a id="l00618" name="l00618"></a><span class="lineno">  618</span> * @tparam OPE</div>
-<div class="line"><a id="l00619" name="l00619"></a><span class="lineno">  619</span> *   Operator type defining the nonlinear PDE.</div>
-<div class="line"><a id="l00620" name="l00620"></a><span class="lineno">  620</span> * @tparam VAR</div>
-<div class="line"><a id="l00621" name="l00621"></a><span class="lineno">  621</span> *   Primary variable container type.</div>
-<div class="line"><a id="l00622" name="l00622"></a><span class="lineno">  622</span> * @tparam PST</div>
-<div class="line"><a id="l00623" name="l00623"></a><span class="lineno">  623</span> *</div>
-<div class="line"><a id="l00624" name="l00624"></a><span class="lineno">  624</span> * @param time current time</div>
-<div class="line"><a id="l00625" name="l00625"></a><span class="lineno">  625</span> */</div>
-<div class="line"><a id="l00626" name="l00626"></a><span class="lineno">  626</span>template &lt;class OPE, class VAR, class PST&gt;</div>
-<div class="line"><a id="l00627" name="l00627"></a><span class="lineno">  627</span>void Problem&lt;OPE, VAR, PST&gt;::set_time_coefficients(double time) {</div>
-<div class="line"><a id="l00628" name="l00628"></a><span class="lineno">  628</span>  this-&gt;oper_.set_time_coefficients(time);</div>
-<div class="line"><a id="l00629" name="l00629"></a><span class="lineno">  629</span>}</div>
+<div class="line"><a id="l00605" name="l00605"></a><span class="lineno">  605</span>  // Time of the coefficients: end of the step. For a transient operator, the MFEM ODE solver</div>
+<div class="line"><a id="l00606" name="l00606"></a><span class="lineno">  606</span>  // then sets the time of each stage (TransientOperator::SetTime).</div>
+<div class="line"><a id="l00607" name="l00607"></a><span class="lineno">  607</span>  this-&gt;set_time_coefficients(next_time + current_time_step);</div>
+<div class="line"><a id="l00608" name="l00608"></a><span class="lineno">  608</span> </div>
+<div class="line"><a id="l00609" name="l00609"></a><span class="lineno">  609</span>  this-&gt;oper_.setGeometry(this-&gt;geometry_);</div>
+<div class="line"><a id="l00610" name="l00610"></a><span class="lineno">  610</span>  this-&gt;oper_.solve(vect_unk, next_time, current_time, current_time_step, iter);</div>
+<div class="line"><a id="l00611" name="l00611"></a><span class="lineno">  611</span> </div>
+<div class="line"><a id="l00612" name="l00612"></a><span class="lineno">  612</span>  // Store the solution into a temporary mfem::Vector that will be used during updating stage, if</div>
+<div class="line"><a id="l00613" name="l00613"></a><span class="lineno">  613</span>  // calculation converges</div>
+<div class="line"><a id="l00614" name="l00614"></a><span class="lineno">  614</span>  for (size_t i = 0; i &lt; unk_size; i++) {</div>
+<div class="line"><a id="l00615" name="l00615"></a><span class="lineno">  615</span>    this-&gt;unknown_.emplace_back(*(vect_unk[i]));</div>
+<div class="line"><a id="l00616" name="l00616"></a><span class="lineno">  616</span>  }</div>
+<div class="line"><a id="l00617" name="l00617"></a><span class="lineno">  617</span>}</div>
+<div class="line"><a id="l00618" name="l00618"></a><span class="lineno">  618</span> </div>
+<div class="line"><a id="l00619" name="l00619"></a><span class="lineno">  619</span>/**</div>
+<div class="line"><a id="l00620" name="l00620"></a><span class="lineno">  620</span> * @brief Call OperatorBase method to set the time to coefficients</div>
+<div class="line"><a id="l00621" name="l00621"></a><span class="lineno">  621</span> *</div>
+<div class="line"><a id="l00622" name="l00622"></a><span class="lineno">  622</span> * @tparam OPE</div>
+<div class="line"><a id="l00623" name="l00623"></a><span class="lineno">  623</span> *   Operator type defining the nonlinear PDE.</div>
+<div class="line"><a id="l00624" name="l00624"></a><span class="lineno">  624</span> * @tparam VAR</div>
+<div class="line"><a id="l00625" name="l00625"></a><span class="lineno">  625</span> *   Primary variable container type.</div>
+<div class="line"><a id="l00626" name="l00626"></a><span class="lineno">  626</span> * @tparam PST</div>
+<div class="line"><a id="l00627" name="l00627"></a><span class="lineno">  627</span> *</div>
+<div class="line"><a id="l00628" name="l00628"></a><span class="lineno">  628</span> * @param time current time</div>
+<div class="line"><a id="l00629" name="l00629"></a><span class="lineno">  629</span> */</div>
+<div class="line"><a id="l00630" name="l00630"></a><span class="lineno">  630</span>template &lt;class OPE, class VAR, class PST&gt;</div>
+<div class="line"><a id="l00631" name="l00631"></a><span class="lineno">  631</span>void Problem&lt;OPE, VAR, PST&gt;::set_time_coefficients(double time) {</div>
+<div class="line"><a id="l00632" name="l00632"></a><span class="lineno">  632</span>  this-&gt;oper_.set_time_coefficients(time);</div>
+<div class="line"><a id="l00633" name="l00633"></a><span class="lineno">  633</span>}</div>
 </div><!-- fragment --></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
