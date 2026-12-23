@@ -7,9 +7,9 @@
 
 ### __Files__ 
 
-- Comprehensive test file: [main.cpp](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/CahnHilliard/2D/test2/main.cpp). The same file is used by the uniform test (`test2`) and by the test with Adaptive Mesh Refinement (`test2_amr`, option `--amr`); the time scheme and the time-step control are chosen with command-line options (`./CahnHilliard2Dtest2 --help`).
-- Reference results for comparison (regression tests, $`t\in[0,1]`$): [ref](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/CahnHilliard/2D/test2/ref)
-- PFHub reference results: listed in [pfhub_references.json](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/CahnHilliard/2D/test2/ref/pfhub_references.json). They are not stored in the SLOTH repository and are downloaded on demand with `python3 fetch_references.py -m ref/pfhub_references.json` (source: NIST PFHub).
+- Comprehensive test file: [main.cpp](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/CahnHilliard/2D/test2/main.cpp). The same file is used by the uniform test (`test2`) and by the test with Adaptive Mesh Refinement (`test2_amr`, option `--amr`); the time scheme and the time-step control are chosen with command-line options (`./CahnHilliard2Dtest2 --help`).
+- Reference results for comparison (regression tests, $`t\in[0,1]`$): [ref](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/CahnHilliard/2D/test2/ref)
+- PFHub reference results: listed in [pfhub_references.json](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/CahnHilliard/2D/test2/ref/pfhub_references.json). They are not stored in the SLOTH repository and are downloaded on demand with `python3 fetch_references.py -m ref/pfhub_references.json` (source: NIST PFHub).
 
 
 

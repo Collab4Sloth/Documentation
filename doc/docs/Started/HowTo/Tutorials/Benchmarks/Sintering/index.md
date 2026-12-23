@@ -2,7 +2,7 @@
 
 This tutorial builds the input file of a coupled multiphase case: the sintering of two particles of Biner (2017), with a Cahn-Hilliard problem for the density and an Allen-Cahn problem for the grains. It follows the tutorials [SLOTH Input Files in a Nutshell](../../InputFile/index.md) and [Spinodal Decomposition, Step by Step](../Spinodal/index.md).
 
-The case, its parameters and its results are described in [Example 1 of the multiphase-field examples](../../../../Examples/Multiphasefield/example1/index.md). The complete input file is [tests/Studies/sintering/test1/main.cpp](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/Studies/sintering/test1/main.cpp); the code shown here is a simplified version of it (the repository file adds command-line options and AMR).
+The case, its parameters and its results are described in [Example 1 of the multiphase-field examples](../../../../Examples/Multiphasefield/example1/index.md). The complete input file is [tests/Studies/sintering/test1/main.cpp](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/Studies/sintering/test1/main.cpp); the code shown here is a simplified version of it (the repository file adds command-line options and AMR).
 
 !!! tip "Slides"
     This tutorial is also available as a slide deck: [download the PDF](SLOTH_sintering_two_crystallites.pdf).

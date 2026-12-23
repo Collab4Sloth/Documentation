@@ -15,7 +15,7 @@ This page provides users with comprehensive information on installing and using 
 Before following these instructions, users are required to clone the code of SLOTH, which is available for download from [Github](https://github.com/Collab4Sloth/SLOTH.git). 
 
 ```bash
-git clone https://github.com/Collab4Sloth/SLOTH.git 
+git clone --branch v2.3.0 https://github.com/Collab4Sloth/SLOTH.git
 ```
 
 !!! info "SLOTH project"

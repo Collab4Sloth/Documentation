@@ -12,7 +12,7 @@ on:
       sloth_ref:
         description: "SLOTH ref to document (branch or tag)"
         required: false
-        default: "master"
+        default: "2.3.x"
 
 permissions:
   contents: write
@@ -35,7 +35,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: Collab4Sloth/SLOTH
-          ref: ${{ github.event.inputs.sloth_ref || 'master' }}
+          ref: ${{ github.event.inputs.sloth_ref || '2.3.x' }}
           path: SLOTH-src
 
       - name: Python config

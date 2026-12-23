@@ -3,8 +3,8 @@
 
 ### __Files__ 
 
-- Comprehensive test file: [main.cpp](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/Studies/DendriticGrowth/test1/main.cpp)
-- Free energy and relaxation time: [coefficients.json](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/Studies/DendriticGrowth/test1/coefficients.json)
+- Comprehensive test file: [main.cpp](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/Studies/DendriticGrowth/test1/main.cpp)
+- Free energy and relaxation time: [coefficients.json](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/Studies/DendriticGrowth/test1/coefficients.json)
 
 
 ### __Statement of the problem__ 

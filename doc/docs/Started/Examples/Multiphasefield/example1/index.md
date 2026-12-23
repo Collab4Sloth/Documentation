@@ -6,9 +6,9 @@
 
 ### __Files__ 
 
-- Comprehensive test file: [main.cpp](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/Studies/sintering/test1/main.cpp). The same file is used by the uniform test (`test1`) and by the test with Adaptive Mesh Refinement (`test1_amr`, option `--amr`); the numerical parameters can be changed with command-line options (`./Sintering2Dtest1 --help`).
-- Reference results for comparison (regression tests, $`t\in[0,2\cdot 10^{-4}]`$): [test1/ref](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/Studies/sintering/test1/ref) and [test1_amr/ref](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/Studies/sintering/test1_amr/ref)
-- Reference results for comparison (t=2): [time_specialized.csv](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/Studies/sintering/test1/resu/time_specialized.csv)
+- Comprehensive test file: [main.cpp](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/Studies/sintering/test1/main.cpp). The same file is used by the uniform test (`test1`) and by the test with Adaptive Mesh Refinement (`test1_amr`, option `--amr`); the numerical parameters can be changed with command-line options (`./Sintering2Dtest1 --help`).
+- Reference results for comparison (regression tests, $`t\in[0,2\cdot 10^{-4}]`$): [test1/ref](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/Studies/sintering/test1/ref) and [test1_amr/ref](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/Studies/sintering/test1_amr/ref)
+- Reference results for comparison (t=2): [time_specialized.csv](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/Studies/sintering/test1/resu/time_specialized.csv)
 
 
 ### __Statement of the problem__ 

@@ -3,10 +3,10 @@
 
 ### __Files__ 
 
-- Comprehensive test file: [main.cpp](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/Studies/sintering/test2/main.cpp)
-- Comprehensive test file extended in 3D: [main.cpp](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/Studies/sintering/test3/main.cpp)
-- Reference results for comparison (regression test) (t=0.0002): [time_specialized.csv](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/Studies/sintering/test2/ref/time_specialized.csv)
-- Reference results for comparison (t=0.25): [time_specialized.csv](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/Studies/sintering/test2/resu/time_specialized.csv)
+- Comprehensive test file: [main.cpp](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/Studies/sintering/test2/main.cpp)
+- Comprehensive test file extended in 3D: [main.cpp](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/Studies/sintering/test3/main.cpp)
+- Reference results for comparison (regression test) (t=0.0002): [time_specialized.csv](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/Studies/sintering/test2/ref/time_specialized.csv)
+- Reference results for comparison (t=0.25): [time_specialized.csv](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/Studies/sintering/test2/resu/time_specialized.csv)
 
 
 ### __Statement of the problem__ 

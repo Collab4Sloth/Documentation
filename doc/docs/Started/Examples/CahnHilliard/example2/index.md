@@ -4,8 +4,8 @@
 
 ### __Files__ 
 
-- Comprehensive test file: [main.cpp](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/CahnHilliard/2D/test3/main.cpp)
-- Reference results for comparison: [time_specialized.csv](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/CahnHilliard/2D/test3/ref/time_specialized.csv)
+- Comprehensive test file: [main.cpp](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/CahnHilliard/2D/test3/main.cpp)
+- Reference results for comparison: [time_specialized.csv](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/CahnHilliard/2D/test3/ref/time_specialized.csv)
 
 
 ### __Statement of the problem__ 

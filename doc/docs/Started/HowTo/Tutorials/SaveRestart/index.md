@@ -94,4 +94,4 @@ Provided that the mesh, Finite Element spaces, MPI decomposition, and variable n
 
 A complete working example is available in the SLOTH repository:
 
-- **Ostwald test case:** <https://github.com/Collab4Sloth/SLOTH/tree/master/tests/Studies/ostwald/test1/main.cpp>
+- **Ostwald test case:** <https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/Studies/ostwald/test1/main.cpp>

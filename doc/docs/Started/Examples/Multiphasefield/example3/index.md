@@ -3,9 +3,9 @@
 
 ### __Files__ 
 
-- Comprehensive test file: [main.cpp](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/Studies/ostwald/test2/main.cpp). The same file is used by the uniform test (`test2`) and by the test with Adaptive Mesh Refinement (`test2_amr`, option `--amr`); the numerical parameters can be changed with command-line options (`./Ostwald2Dtest2 --help`).
-- Reference results for comparison (regression tests, $`t\in[0,0.1]`$): [test2/ref](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/Studies/ostwald/test2/ref) and [test2_amr/ref](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/Studies/ostwald/test2_amr/ref)
-- MOOSE reference results: listed in [pfhub_references.json](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/Studies/ostwald/test2/ref/pfhub_references.json). They are not stored in the SLOTH repository and are downloaded on demand with `python3 fetch_references.py -m ref/pfhub_references.json` (source: NIST PFHub).
+- Comprehensive test file: [main.cpp](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/Studies/ostwald/test2/main.cpp). The same file is used by the uniform test (`test2`) and by the test with Adaptive Mesh Refinement (`test2_amr`, option `--amr`); the numerical parameters can be changed with command-line options (`./Ostwald2Dtest2 --help`).
+- Reference results for comparison (regression tests, $`t\in[0,0.1]`$): [test2/ref](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/Studies/ostwald/test2/ref) and [test2_amr/ref](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/Studies/ostwald/test2_amr/ref)
+- MOOSE reference results: listed in [pfhub_references.json](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/Studies/ostwald/test2/ref/pfhub_references.json). They are not stored in the SLOTH repository and are downloaded on demand with `python3 fetch_references.py -m ref/pfhub_references.json` (source: NIST PFHub).
 
 
 ### __Statement of the problem__ 

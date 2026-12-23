@@ -3,10 +3,10 @@
 
 ### __Files__ 
 
-- Multi-well model: [main.cpp](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/Studies/fissiongas/test0/main.cpp), [coefficients.json](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/Studies/fissiongas/test0/coefficients.json)
-- Grand-potential model: [main.cpp](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/Studies/fissiongas/test0gp/main.cpp), [coefficients.json](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/Studies/fissiongas/test0gp/coefficients.json)
-- Reference results for comparison: [time_specialized.csv](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/Studies/fissiongas/test0gp/ref/time_specialized.csv), [bdf2_time_specialized.csv](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/Studies/fissiongas/test0gp/ref/bdf2_time_specialized.csv)
-- Python file for the measurement of the dihedral angle: [dihedral_angle.py](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/Studies/fissiongas/test0gp/dihedral_angle.py)
+- Multi-well model: [main.cpp](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/Studies/fissiongas/test0/main.cpp), [coefficients.json](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/Studies/fissiongas/test0/coefficients.json)
+- Grand-potential model: [main.cpp](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/Studies/fissiongas/test0gp/main.cpp), [coefficients.json](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/Studies/fissiongas/test0gp/coefficients.json)
+- Reference results for comparison: [time_specialized.csv](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/Studies/fissiongas/test0gp/ref/time_specialized.csv), [bdf2_time_specialized.csv](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/Studies/fissiongas/test0gp/ref/bdf2_time_specialized.csv)
+- Python file for the measurement of the dihedral angle: [dihedral_angle.py](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/Studies/fissiongas/test0gp/dihedral_angle.py)
 
 
 ### __Statement of the problem__ 
@@ -152,7 +152,7 @@ Neumann boundary conditions are prescribed on the boundary of the domain:
     - Spatial discretization: uniform grid of $`80\times80`$ quadrangles ($`\delta x = 0.5`$)
 
 !!! note "Non-regression tests"
-    The CI runs a short simulation ($`t\in[0,3]`$, $`\delta t = 1`$) of each model. With the grand-potential model, the integrals of the order parameters and of the chemical potential are compared with the reference results (relative tolerance $`10^{-6}`$), with the implicit Euler and the conservative BDF2 schemes, and the inventory of the solute $`\int_\Omega\rho`$ must be constant (relative drift below $`10^{-11}`$, script [check_inventory.py](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/Studies/fissiongas/check_inventory.py)).
+    The CI runs a short simulation ($`t\in[0,3]`$, $`\delta t = 1`$) of each model. With the grand-potential model, the integrals of the order parameters and of the chemical potential are compared with the reference results (relative tolerance $`10^{-6}`$), with the implicit Euler and the conservative BDF2 schemes, and the inventory of the solute $`\int_\Omega\rho`$ must be constant (relative drift below $`10^{-11}`$, script [check_inventory.py](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/Studies/fissiongas/check_inventory.py)).
 
 ### __Results__ 
 

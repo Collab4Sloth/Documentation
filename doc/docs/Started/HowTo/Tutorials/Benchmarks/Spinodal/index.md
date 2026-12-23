@@ -2,7 +2,7 @@
 
 This tutorial builds, line by line, the input file of a spinodal decomposition: the PFHub benchmark 1 solved with an explicit Euler scheme. It is the first application of the tutorial [SLOTH Input Files in a Nutshell](../../InputFile/index.md), which should be read first.
 
-The case, its comparison with the PFHub results and the implicit and BDF2 versions with adaptive time step are described in [Example 3 of the Cahn-Hilliard examples](../../../../Examples/CahnHilliard/example3/index.md). The complete input file is [tests/CahnHilliard/2D/test2/main.cpp](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/CahnHilliard/2D/test2/main.cpp).
+The case, its comparison with the PFHub results and the implicit and BDF2 versions with adaptive time step are described in [Example 3 of the Cahn-Hilliard examples](../../../../Examples/CahnHilliard/example3/index.md). The complete input file is [tests/CahnHilliard/2D/test2/main.cpp](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/CahnHilliard/2D/test2/main.cpp).
 
 !!! tip "Slides"
     This tutorial is also available as a slide deck: [download the PDF](SLOTH_spinodal_decomposition.pdf).
@@ -185,7 +185,7 @@ The comparison with the results of MOOSE, MEMPHIS and FEniCS published on PFHub 
 
 ## 4. Going Further
 
-Each exercise changes one place of the input file. The solutions are options of the same `main.cpp` in [tests/CahnHilliard/2D/test2](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/CahnHilliard/2D/test2) (`./CahnHilliard2Dtest2 --help`).
+Each exercise changes one place of the input file. The solutions are options of the same `main.cpp` in [tests/CahnHilliard/2D/test2](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/CahnHilliard/2D/test2) (`./CahnHilliard2Dtest2 --help`).
 
 1. **Another mixture**: change the mean value of the initial condition (0.35, 0.4). Outside the spinodal region, the perturbation decays.
 2. **An implicit scheme**: `TimeScheme::EulerImplicit` or `TimeScheme::BDF2`. Each step needs a Newton solve, but the time step is no longer limited by stability (solution: `-s EulerImplicit`, `-s BDF2`).

@@ -3,9 +3,9 @@
 
 ### __Files__ 
 
-- Comprehensive test file: [main.cpp](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/Fracture/2D/test2/main.cpp)
-- JSON file to define the coefficients and the loading: [coefficients.json](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/Fracture/2D/test2/coefficients.json)
-- Python file for verification: [plot_results.py](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/Fracture/2D/test2/plot_results.py)
+- Comprehensive test file: [main.cpp](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/Fracture/2D/test2/main.cpp)
+- JSON file to define the coefficients and the loading: [coefficients.json](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/Fracture/2D/test2/coefficients.json)
+- Python file for verification: [plot_results.py](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/Fracture/2D/test2/plot_results.py)
 
 
 ### __Statement of the problem__ 

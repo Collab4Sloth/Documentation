@@ -3,10 +3,10 @@
 
 ### __Files__ 
 
-- Cahn-Hilliard equations: [main.cpp](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/CahnHilliard/2D/test5_bdf2/main.cpp), reference results: [convergence_output_ref.csv](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/CahnHilliard/2D/test5_bdf2/ref/convergence_output_ref.csv)
-- Allen-Cahn equation: [main.cpp](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/AllenCahn/2D_periodic/test3_bdf2/main.cpp), reference results: [convergence_output_ref.csv](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/AllenCahn/2D_periodic/test3_bdf2/ref/convergence_output_ref.csv)
-- Partitioned Allen-Cahn/Cahn-Hilliard coupling: [main.cpp](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/SimpleCoupling/2D/test2_bdf2/main.cpp), reference results: [time_convergence_c.csv](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/SimpleCoupling/2D/test2_bdf2/ref/time_convergence_c.csv) and [time_convergence_eta.csv](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/SimpleCoupling/2D/test2_bdf2/ref/time_convergence_eta.csv)
-- Post-processing script: [time_convergence.py](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/tools/time_convergence.py)
+- Cahn-Hilliard equations: [main.cpp](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/CahnHilliard/2D/test5_bdf2/main.cpp), reference results: [convergence_output_ref.csv](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/CahnHilliard/2D/test5_bdf2/ref/convergence_output_ref.csv)
+- Allen-Cahn equation: [main.cpp](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/AllenCahn/2D_periodic/test3_bdf2/main.cpp), reference results: [convergence_output_ref.csv](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/AllenCahn/2D_periodic/test3_bdf2/ref/convergence_output_ref.csv)
+- Partitioned Allen-Cahn/Cahn-Hilliard coupling: [main.cpp](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/SimpleCoupling/2D/test2_bdf2/main.cpp), reference results: [time_convergence_c.csv](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/SimpleCoupling/2D/test2_bdf2/ref/time_convergence_c.csv) and [time_convergence_eta.csv](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/SimpleCoupling/2D/test2_bdf2/ref/time_convergence_eta.csv)
+- Post-processing script: [time_convergence.py](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/tools/time_convergence.py)
 
 
 ### __Statement of the problem__ 

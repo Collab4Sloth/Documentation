@@ -3,10 +3,10 @@
 
 ### __Files__ 
 
-- Comprehensive test file: [main.cpp](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/CahnHilliard/2D/test1/main.cpp)
-- Reference results for comparison: [time_specialized.csv](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/CahnHilliard/2D/test1/ref/time_specialized.csv)
-- Variant with a [variational free energy](../../../../Documentation/User/Coefficients/index.md#variational) $`\frac{\lambda}{2}|\nabla\phi|^2`$ (JSON file) $`+ F(\phi)`$, without `Capillary` coefficient, compared with the same reference: [main.cpp](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/CahnHilliard/2D/test1_variational/main.cpp), [coefficients.json](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/CahnHilliard/2D/test1_variational/coefficients.json)
-- Variant with a time step defined by a user function of time ($`\delta t`$ from $`0.01`$ to $`0.05`$): [main.cpp](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/CahnHilliard/2D/test1_dt_variable/main.cpp)
+- Comprehensive test file: [main.cpp](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/CahnHilliard/2D/test1/main.cpp)
+- Reference results for comparison: [time_specialized.csv](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/CahnHilliard/2D/test1/ref/time_specialized.csv)
+- Variant with a [variational free energy](../../../../Documentation/User/Coefficients/index.md#variational) $`\frac{\lambda}{2}|\nabla\phi|^2`$ (JSON file) $`+ F(\phi)`$, without `Capillary` coefficient, compared with the same reference: [main.cpp](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/CahnHilliard/2D/test1_variational/main.cpp), [coefficients.json](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/CahnHilliard/2D/test1_variational/coefficients.json)
+- Variant with a time step defined by a user function of time ($`\delta t`$ from $`0.01`$ to $`0.05`$): [main.cpp](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/CahnHilliard/2D/test1_dt_variable/main.cpp)
 
 
 ### __Statement of the problem__ 

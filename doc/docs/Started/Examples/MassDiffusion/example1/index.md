@@ -4,12 +4,12 @@
 ### __Files__ 
 
 - Comprehensive test files: 
-    - explicit diffusion coefficient : [main.cpp](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/Diffusion/2D/test1/main.cpp)
-    - implicit diffusion coefficient : [main.cpp](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/Diffusion/2D/test2/main.cpp)
+    - explicit diffusion coefficient : [main.cpp](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/Diffusion/2D/test1/main.cpp)
+    - implicit diffusion coefficient : [main.cpp](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/Diffusion/2D/test2/main.cpp)
 
 - Reference results for comparison: 
-    - explicit diffusion coefficient :[time_specialized.csv](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/Diffusion/2D/test1/ref/time_specialized.csv)
-    - implicit diffusion coefficient :[time_specialized.csv](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/Diffusion/2D/test1/ref/time_specialized.csv)
+    - explicit diffusion coefficient :[time_specialized.csv](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/Diffusion/2D/test1/ref/time_specialized.csv)
+    - implicit diffusion coefficient :[time_specialized.csv](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/Diffusion/2D/test1/ref/time_specialized.csv)
 
 
 ### __Statement of the problem__ 

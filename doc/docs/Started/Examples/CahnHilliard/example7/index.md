@@ -3,9 +3,9 @@
 
 ### __Files__ 
 
-- Test file: [main.cpp](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/CahnHilliard/2D/test7/main.cpp)
-- Free energy: [coefficients.json](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/CahnHilliard/2D/test7/coefficients.json)
-- Post-processing script: [lens_postprocessing.py](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/CahnHilliard/2D/test7/lens_postprocessing.py)
+- Test file: [main.cpp](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/CahnHilliard/2D/test7/main.cpp)
+- Free energy: [coefficients.json](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/CahnHilliard/2D/test7/coefficients.json)
+- Post-processing script: [lens_postprocessing.py](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/CahnHilliard/2D/test7/lens_postprocessing.py)
 
 ### __Statement of the problem__ 
 

@@ -3,9 +3,9 @@
 
 ### __Files__ 
 
-- Comprehensive test file: [main.cpp](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/HeatTransfer/2D/test2/main.cpp)
-- JSON file to define the Robin coefficient: [coefficient.json](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/HeatTransfer/2D/test2/coefficient.json)
-- Python file for verification: [verify.py](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/HeatTransfer/2D/test2/verify.py)
+- Comprehensive test file: [main.cpp](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/HeatTransfer/2D/test2/main.cpp)
+- JSON file to define the Robin coefficient: [coefficient.json](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/HeatTransfer/2D/test2/coefficient.json)
+- Python file for verification: [verify.py](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/HeatTransfer/2D/test2/verify.py)
 
 ### __Statement of the problem__ 
 

@@ -250,7 +250,7 @@ if (mfem::Mpi::WorldRank() == 0) {
 }
 ```
 
-The script [plot_microstructure.py](https://github.com/Collab4Sloth/SLOTH/tree/master/scripts/plot_microstructure.py) draws the grains and the bubbles from these files: the whole box in 2D, one or several slices in 3D.
+The script [plot_microstructure.py](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/scripts/plot_microstructure.py) draws the grains and the bubbles from these files: the whole box in 2D, one or several slices in 3D.
 
 ```bash
 python3 plot_microstructure.py microstructure_seeds.txt --box 1200 1200 1200 \

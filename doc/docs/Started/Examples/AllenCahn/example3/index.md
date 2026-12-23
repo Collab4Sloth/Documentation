@@ -4,16 +4,16 @@
 ### __Files__ 
 
 - 30 grains
-    - Comprehensive test file (2D): [main.cpp](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/Studies/multigrains/test1/main.cpp)
-    - Comprehensive test file (3D): [main.cpp](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/Studies/multigrains/test2/main.cpp)
-    - 2D Reference results for comparison (regression test) (N=32, t=0.2): [time_specialized.csv](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/Studies/multigrains/test1/ref/time_specialized.csv)
-    - 2D Reference results for comparison (N=128, t=25): [time_specialized.csv](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/Studies/multigrains/test1/resu/time_specialized.csv)
-    - 3D Reference results for comparison (N=128, t=25): [time_specialized.csv](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/Studies/multigrains/test2/resu/time_specialized.csv)
+    - Comprehensive test file (2D): [main.cpp](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/Studies/multigrains/test1/main.cpp)
+    - Comprehensive test file (3D): [main.cpp](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/Studies/multigrains/test2/main.cpp)
+    - 2D Reference results for comparison (regression test) (N=32, t=0.2): [time_specialized.csv](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/Studies/multigrains/test1/ref/time_specialized.csv)
+    - 2D Reference results for comparison (N=128, t=25): [time_specialized.csv](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/Studies/multigrains/test1/resu/time_specialized.csv)
+    - 3D Reference results for comparison (N=128, t=25): [time_specialized.csv](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/Studies/multigrains/test2/resu/time_specialized.csv)
 - 102 grains
-    - Comprehensive test file (2D): [main.cpp](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/Studies/multigrains/test1/main.cpp), run with the seed file of 102 grains provided in the test directory: `-s <path>/initial-grain-102.txt`
+    - Comprehensive test file (2D): [main.cpp](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/Studies/multigrains/test1/main.cpp), run with the seed file of 102 grains provided in the test directory: `-s <path>/initial-grain-102.txt`
 - Variants with adaptive mesh refinement (partitioned scheme: one problem per grain, the other grains being auxiliary variables, one AMR object per problem)
-    - 2D: [main.cpp](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/Studies/multigrains/test1_amr/main.cpp)
-    - 3D: [main.cpp](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/Studies/multigrains/test2_amr/main.cpp)
+    - 2D: [main.cpp](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/Studies/multigrains/test1_amr/main.cpp)
+    - 3D: [main.cpp](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/Studies/multigrains/test2_amr/main.cpp)
     - See the [Adaptive Mesh Refinement](../../../../Documentation/User/AMR/index.md#derefinement) page of the user manual.
 
 

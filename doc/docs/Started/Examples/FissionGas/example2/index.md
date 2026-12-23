@@ -3,11 +3,11 @@
 
 ### __Files__ 
 
-- Comprehensive test file: [main.cpp](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/Studies/fissiongas/test0plate/main.cpp)
-- JSON file to define the coefficients: [coefficients.json](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/Studies/fissiongas/test0plate/coefficients.json)
-- Reference results for comparison: [time_specialized.csv](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/Studies/fissiongas/test0plate/ref/time_specialized.csv), [bdf2_time_specialized.csv](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/Studies/fissiongas/test0plate/ref/bdf2_time_specialized.csv)
-- Python file for the growth constant: [plate_growth.py](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/Studies/fissiongas/test0plate/plate_growth.py)
-- Python file for the conservation of the solute: [check_inventory.py](https://github.com/Collab4Sloth/SLOTH/tree/master/tests/Studies/fissiongas/check_inventory.py)
+- Comprehensive test file: [main.cpp](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/Studies/fissiongas/test0plate/main.cpp)
+- JSON file to define the coefficients: [coefficients.json](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/Studies/fissiongas/test0plate/coefficients.json)
+- Reference results for comparison: [time_specialized.csv](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/Studies/fissiongas/test0plate/ref/time_specialized.csv), [bdf2_time_specialized.csv](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/Studies/fissiongas/test0plate/ref/bdf2_time_specialized.csv)
+- Python file for the growth constant: [plate_growth.py](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/Studies/fissiongas/test0plate/plate_growth.py)
+- Python file for the conservation of the solute: [check_inventory.py](https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/Studies/fissiongas/check_inventory.py)
 
 
 ### __Statement of the problem__ 
