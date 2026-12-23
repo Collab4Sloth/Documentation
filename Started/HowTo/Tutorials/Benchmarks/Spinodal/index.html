@@ -6095,7 +6095,7 @@
 
 <h1 id="spinodal-decomposition-step-by-step">Spinodal Decomposition, Step by Step<a class="headerlink" href="#spinodal-decomposition-step-by-step" title="Permanent link">&para;</a></h1>
 <p>This tutorial builds, line by line, the input file of a spinodal decomposition: the PFHub benchmark 1 solved with an explicit Euler scheme. It is the first application of the tutorial <a href="../../InputFile/index.html">SLOTH Input Files in a Nutshell</a>, which should be read first.</p>
-<p>The case, its comparison with the PFHub results and the implicit and BDF2 versions with adaptive time step are described in <a href="../../../../Examples/CahnHilliard/example3/index.html">Example 3 of the Cahn-Hilliard examples</a>. The complete input file is <a href="https://github.com/Collab4Sloth/SLOTH/tree/master/tests/CahnHilliard/2D/test2/main.cpp">tests/CahnHilliard/2D/test2/main.cpp</a>.</p>
+<p>The case, its comparison with the PFHub results and the implicit and BDF2 versions with adaptive time step are described in <a href="../../../../Examples/CahnHilliard/example3/index.html">Example 3 of the Cahn-Hilliard examples</a>. The complete input file is <a href="https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/CahnHilliard/2D/test2/main.cpp">tests/CahnHilliard/2D/test2/main.cpp</a>.</p>
 <div class="admonition tip">
 <p class="admonition-title">Slides</p>
 <p>This tutorial is also available as a slide deck: <a href="SLOTH_spinodal_decomposition.pdf">download the PDF</a>.</p>
@@ -6270,7 +6270,7 @@ F = \int_{\Omega} \left( H\, f_{dw}(\phi) + \frac{\zeta}{2}|\nabla\phi|^2 \right
 <p><img alt="Spinodal decomposition" src="../../../../Examples/CahnHilliard/example3/img/spinodal.gif" width="400px" /></p>
 <p>The comparison with the results of MOOSE, MEMPHIS and FEniCS published on PFHub is given in <a href="../../../../Examples/CahnHilliard/example3/index.html#comparison-with-the-pfhub-results">Example 3</a>.</p>
 <h2 id="4-going-further">4. Going Further<a class="headerlink" href="#4-going-further" title="Permanent link">&para;</a></h2>
-<p>Each exercise changes one place of the input file. The solutions are options of the same <code>main.cpp</code> in <a href="https://github.com/Collab4Sloth/SLOTH/tree/master/tests/CahnHilliard/2D/test2">tests/CahnHilliard/2D/test2</a> (<code>./CahnHilliard2Dtest2 --help</code>).</p>
+<p>Each exercise changes one place of the input file. The solutions are options of the same <code>main.cpp</code> in <a href="https://github.com/Collab4Sloth/SLOTH/tree/2.3.x/tests/CahnHilliard/2D/test2">tests/CahnHilliard/2D/test2</a> (<code>./CahnHilliard2Dtest2 --help</code>).</p>
 <ol>
 <li><strong>Another mixture</strong>: change the mean value of the initial condition (0.35, 0.4). Outside the spinodal region, the perturbation decays.</li>
 <li><strong>An implicit scheme</strong>: <code>TimeScheme::EulerImplicit</code> or <code>TimeScheme::BDF2</code>. Each step needs a Newton solve, but the time step is no longer limited by stability (solution: <code>-s EulerImplicit</code>, <code>-s BDF2</code>).</li>
